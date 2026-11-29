@@ -156,3 +156,11 @@
   }
   #picker.offline-deity-picker .pk-slot { width: 100%; min-width: 0; }
 }
+
+@media (pointer: coarse) {
+  #expedition-speed {
+    min-width: 44px;
+    min-height: 40px;
+    touch-action: manipulation;
+  }
+}

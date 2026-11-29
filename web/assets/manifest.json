@@ -14106,6 +14106,24 @@
         "防禦力 1。"
       ]
     },
+    "1474": {
+      "name": "Gae Bolg",
+      "slots": 0,
+      "icon": "items/1474.png",
+      "art": "items/1474_art.png",
+      "description": [
+        "攻擊力 160。對頭目與菁英的傷害增加。"
+      ]
+    },
+    "2513": {
+      "name": "Heavenly Maiden Robe",
+      "slots": 1,
+      "icon": "items/2513.png",
+      "art": "items/2513_art.png",
+      "description": [
+        "防禦力 3。質地輕薄的圍巾，可鑲嵌一張披肩卡片。"
+      ]
+    },
     "1720": {
       "name": "Rudra Bow",
       "slots": 0,

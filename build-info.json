@@ -1,9 +1,9 @@
 {
-  "version": "e5ff69d7d0a6a3582a8c",
-  "releaseVersion": "2.8.0",
-  "buildNumber": 33,
-  "fileCount": 10889,
-  "totalBytes": 345064032,
+  "version": "bf98f35f409ab396b368",
+  "releaseVersion": "2.9.0",
+  "buildNumber": 34,
+  "fileCount": 10894,
+  "totalBytes": 345077810,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9303,
-      "sha256": "0f4495473cdd8974ef8b8667e1abc86c6fe0674c037dada51da65cf5b0617f2c"
+      "bytes": 10282,
+      "sha256": "a145140e75ec400d6d594b7053162c1dd0357be3e8e2cdabd9dc68190bbca74b"
     },
     {
       "path": "app-manifest.json",
@@ -10136,6 +10136,16 @@
       "sha256": "21ceca9dedb22f11743d52014a66a68bedf991119a367b4a23d4c1a320009b27"
     },
     {
+      "path": "web/assets/items/1474.png",
+      "bytes": 356,
+      "sha256": "c2bb6746dfb577b78cfcc530385f7d7e040e4d8d0f4aa06d89a2200eb107a6f3"
+    },
+    {
+      "path": "web/assets/items/1474_art.png",
+      "bytes": 2951,
+      "sha256": "cd133b7bea8ecfad1135c800d1fdc224901b7aa17a569f0370ed8e6a44a78392"
+    },
+    {
       "path": "web/assets/items/1477.png",
       "bytes": 333,
       "sha256": "7b72be64eb99990baee7bec3b6a145c24a5008af5f6ec85ef85b0871c06e4a3a"
@@ -12176,6 +12186,16 @@
       "sha256": "948496b8f165a520e04c2b63cd44d009aed9805e5963290014d4e6814b75520f"
     },
     {
+      "path": "web/assets/items/2513.png",
+      "bytes": 380,
+      "sha256": "5ed65c2730660742934bf369618b8abeef9d926464ba98f4863f3068b6df782e"
+    },
+    {
+      "path": "web/assets/items/2513_art.png",
+      "bytes": 3768,
+      "sha256": "710e6bb709e4c4c20b9e25fc81855e8a7f2d8a9b716da93aff80caa2631ab8ee"
+    },
+    {
       "path": "web/assets/items/2515.png",
       "bytes": 383,
       "sha256": "f04b975defc4242c5a81619f02f652b8356a69e8642082e9eb26d62dae492334"
@@ -13497,8 +13517,8 @@
     },
     {
       "path": "web/assets/manifest.json",
-      "bytes": 706018,
-      "sha256": "890d0db82db6519c90e7b7e501c8218312050df93e30121b9d4b555e6b30fbbf"
+      "bytes": 706498,
+      "sha256": "22bd1047b8540f7948a4286c7abdfc8734c904d3b3812c33cddcf39bd197b1fa"
     },
     {
       "path": "web/assets/maps/byalan/altitude.bin",
@@ -54052,8 +54072,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1389854,
-      "sha256": "8b2b3d97db3bc65e83e43ae9b930f0181c7deb9b8c66548427417ca41136632f"
+      "bytes": 1391479,
+      "sha256": "a1ea81f0b5bc7ffa73a4cab92d1815be4007929b37aff5c48c6c651f48d39295"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -54062,8 +54082,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2827636,
-      "sha256": "380217d176a1193fc8c6fee65a5e3576afcbdd6098ca07a28d79c805006bcd07"
+      "bytes": 2829577,
+      "sha256": "46034bf6fa9667b4d2148a719b30ba90af917b028ae9a075bb9b9021026dcd32"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -54367,8 +54387,8 @@
     },
     {
       "path": "web/offline/locales/zh-TW-manifest.json",
-      "bytes": 25834,
-      "sha256": "aa28c5ae94d6a2ea3bdd9c093a533dea17c86b80f774a0fc372670d624f5c0f1"
+      "bytes": 25903,
+      "sha256": "caa63cbf3e0e9932a9a583665d81aaa55177e254455c215c204cc4a43a114287"
     },
     {
       "path": "web/offline/locales/zh-TW-resources.json",
@@ -54384,6 +54404,11 @@
       "path": "web/offline/localization.css",
       "bytes": 3949,
       "sha256": "d65e4a370e24b8943870317e03f07208c202196c8c114a53204d73ea61e0a2ff"
+    },
+    {
+      "path": "web/offline/map-gear.js",
+      "bytes": 1210,
+      "sha256": "3d26d3aba4972b381628e6c218af16cf21c45c18ec81d2bd24fda5727d9c93bb"
     },
     {
       "path": "web/offline/skill-glyphs/asura1.png",
@@ -54422,8 +54447,8 @@
     },
     {
       "path": "web/offline/tower-rewards.js",
-      "bytes": 4632,
-      "sha256": "ed0e3bdd2354058432ebeb88995fd81d24942c832002e71886eaa4a47c83f22b"
+      "bytes": 4651,
+      "sha256": "5a23a2213b45f835f777ecbd20f8c190f33d181317c62ab671c2c806a7ed8a5c"
     },
     {
       "path": "web/offline/tower-weapon-hits.js",

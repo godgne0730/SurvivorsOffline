@@ -10,6 +10,11 @@
 .offline-card-shop .ore-buy { grid-column:2; }
 .offline-card-shop .ro-btn, .offline-card-shop .inv-chip { min-height:40px; }
 
+.tower-reward-item { min-width:0; overflow-wrap:anywhere; }
+.tower-reward-item .item-tip { max-width:none; }
+.tower-redeem { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; margin-top:4px; }
+.tower-redeem .ro-btn { min-height:44px; }
+
 /* Switching pets keeps the collection, description and action in the same slots. */
 #charpanel .panel-body:has(> #cp-tab-pets:not(.hidden)) {
   display: flex;

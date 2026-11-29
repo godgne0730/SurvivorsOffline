@@ -1,9 +1,9 @@
 {
-  "version": "965d6811bce0ffc66e8b",
-  "releaseVersion": "2.5.2",
-  "buildNumber": 30,
-  "fileCount": 10845,
-  "totalBytes": 344742108,
+  "version": "c3b436714e694f10ac2c",
+  "releaseVersion": "2.6.0",
+  "buildNumber": 31,
+  "fileCount": 10868,
+  "totalBytes": 344897928,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6720,
-      "sha256": "7a949a6ad63112bce75d4192575dc5584735d45a2c56b5889a3f060752942307"
+      "bytes": 7716,
+      "sha256": "56c66bd0a7a6862f07cf5ff9c906eab8e4cc815825947bc9b81cf5ba5cca526b"
     },
     {
       "path": "app-manifest.json",
@@ -10571,6 +10571,16 @@
       "sha256": "3fd2b170b150df42ee5d7d75fd9e3be56a63ea064f821eb14547c4fecbb2638c"
     },
     {
+      "path": "web/assets/items/1720.png",
+      "bytes": 368,
+      "sha256": "6581ef5f79ca2561ae476a15ab61c23522e42c6fe438a36978f5310692ef9470"
+    },
+    {
+      "path": "web/assets/items/1720_art.png",
+      "bytes": 2633,
+      "sha256": "eeffc5fc0c1d280e011b799a1cfba1270bbc8a161080ab2671e956624cbee611"
+    },
+    {
       "path": "web/assets/items/1722.png",
       "bytes": 381,
       "sha256": "895be4f0d5d7110462edbbe61c77bd4be1f74f97a74485554798281d304e76ae"
@@ -12581,6 +12591,16 @@
       "sha256": "4409181649f897952eb75fbf8a5f1ac706a2bd8e8be393e972587cb22980225f"
     },
     {
+      "path": "web/assets/items/5022.png",
+      "bytes": 516,
+      "sha256": "7d5dc5f8368505bac5ff2a196c7343b9510edd5985f9987236e004cc33d85c4b"
+    },
+    {
+      "path": "web/assets/items/5022_art.png",
+      "bytes": 10537,
+      "sha256": "6abb625c57617cad57f5da7a5cdfe631d371dfa5cbc28b7dbdb774f500c198ff"
+    },
+    {
       "path": "web/assets/items/502_art.png",
       "bytes": 4495,
       "sha256": "7d8518738adc24819bdc28576c1d396fcae65302a7b62d7188ff5c0c357afff4"
@@ -13407,8 +13427,8 @@
     },
     {
       "path": "web/assets/manifest.json",
-      "bytes": 703520,
-      "sha256": "9cdb13e7b0181df82507737ac86879612836471883f8cfc52ed47ff0a4aff1ad"
+      "bytes": 704309,
+      "sha256": "427b2deb75cc4b6cd28bd4be5f63c99342a8c9d798acbbf626547754aef678ae"
     },
     {
       "path": "web/assets/maps/byalan/altitude.bin",
@@ -30961,6 +30981,36 @@
       "sha256": "215f1977bc13439885d342c566969a1c69b1c4d0e8644c48f6aa7a41bb4e7992"
     },
     {
+      "path": "web/assets/parts/equip/pc_head_f_5022.json",
+      "bytes": 6406,
+      "sha256": "4270a14019f797d5d284bf49cbaec0a71049f28bb58ec93dee9fe80bcaf41555"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_head_f_5022.pal.png",
+      "bytes": 520,
+      "sha256": "86474877e600f05c492dd9b5e572921140921b8c80c8f6e06668c1f487bdaefa"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_head_f_5022.png",
+      "bytes": 15416,
+      "sha256": "51840f38ff0c196cb28440b2bfcd1380ea253e3b7f851a4b7e7261b2c003cf1f"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_head_m_5022.json",
+      "bytes": 6255,
+      "sha256": "ebdf901d583b42e01ce056b7b968533b7972c77908d84ffd82a397a6ccc59a7b"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_head_m_5022.pal.png",
+      "bytes": 520,
+      "sha256": "86474877e600f05c492dd9b5e572921140921b8c80c8f6e06668c1f487bdaefa"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_head_m_5022.png",
+      "bytes": 14633,
+      "sha256": "328fb78dac9a31dd73dd80d418fdaaea231d0e2e5d590637b533f8e9e818b436"
+    },
+    {
       "path": "web/assets/parts/equip/pc_hunter_f_1710.json",
       "bytes": 6188,
       "sha256": "1f413ae1cde064b1e62d986ce0fc0f65a764c1f47c82eecd1cae1c62cd44ca59"
@@ -30991,6 +31041,21 @@
       "sha256": "ce1acd59c95de4ce0d6ff35f34c826b7b78e941c00f7ac36cc4b23a2aa9ab5c9"
     },
     {
+      "path": "web/assets/parts/equip/pc_hunter_f_1720.json",
+      "bytes": 6193,
+      "sha256": "007e14cdb5a45237b241077124a2af99849cb7258bd85c744fb468a9b240c9e2"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_hunter_f_1720.pal.png",
+      "bytes": 553,
+      "sha256": "319138a84f8bf4f95ac61fc85717ced82afa4ed634ca5bab4b77974f89bd8580"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_hunter_f_1720.png",
+      "bytes": 11450,
+      "sha256": "1e85b0367ba0a875b486e8c694f3fd826705048a95859271eb2dd9b08fdee598"
+    },
+    {
       "path": "web/assets/parts/equip/pc_hunter_m_1710.json",
       "bytes": 6030,
       "sha256": "5661a374e67deb16dbaf3f7ea94c7c4b396a85e16d4482f2e5b4c3d5cc9854b9"
@@ -31019,6 +31084,21 @@
       "path": "web/assets/parts/equip/pc_hunter_m_1715.png",
       "bytes": 11278,
       "sha256": "511c398ac9fa8050463f7856e9c59b37259fcfcd2086d0f6cd7fea1b64e6f4a4"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_hunter_m_1720.json",
+      "bytes": 6103,
+      "sha256": "2a5f863133084630bc661367846e358113685faf647c5ecbbe3ccab1f1b128b6"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_hunter_m_1720.pal.png",
+      "bytes": 553,
+      "sha256": "319138a84f8bf4f95ac61fc85717ced82afa4ed634ca5bab4b77974f89bd8580"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_hunter_m_1720.png",
+      "bytes": 19049,
+      "sha256": "473d73ddd691f3ba148374f1def5c28a5a9e2ee07bc527c8d1b2f511c71032f7"
     },
     {
       "path": "web/assets/parts/equip/pc_knight_f_1116.json",
@@ -31591,6 +31671,21 @@
       "sha256": "bf306a07660be6af7c69533cf157fd449861000102a8c90e2b4f244620ca83da"
     },
     {
+      "path": "web/assets/parts/equip/pc_rogue_f_1720.json",
+      "bytes": 5965,
+      "sha256": "b60f67efbc3099543c7d8a91cea1c656552e49c0e36f4911b9a613f844cc0186"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_rogue_f_1720.pal.png",
+      "bytes": 553,
+      "sha256": "319138a84f8bf4f95ac61fc85717ced82afa4ed634ca5bab4b77974f89bd8580"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_rogue_f_1720.png",
+      "bytes": 17841,
+      "sha256": "0082bda0e00d62718df12ca6f620ac013f8f9ff73f4f39b19da12e69d4654a37"
+    },
+    {
       "path": "web/assets/parts/equip/pc_rogue_m_1710.json",
       "bytes": 5934,
       "sha256": "29c861c94da68d2fcaebd8c6dcbc31ce6189447fcc0ca0b8d02ea9dcf6ccf0fa"
@@ -31619,6 +31714,21 @@
       "path": "web/assets/parts/equip/pc_rogue_m_1715.png",
       "bytes": 9448,
       "sha256": "9a887f9a564f61d41a2c0b308a16e5de33cd74d67dd3705ee1c49702549369f2"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_rogue_m_1720.json",
+      "bytes": 5994,
+      "sha256": "ce777130431de08348cdcc1a81473b05558f0c7ebac13720c1004a1f69575715"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_rogue_m_1720.pal.png",
+      "bytes": 553,
+      "sha256": "319138a84f8bf4f95ac61fc85717ced82afa4ed634ca5bab4b77974f89bd8580"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_rogue_m_1720.png",
+      "bytes": 10394,
+      "sha256": "2ebdccf43603e7c67095070c26f2b3d5e96d34c976b5e3a2c4a3738f39e01fbe"
     },
     {
       "path": "web/assets/parts/equip/pc_sage_f_1551.json",
@@ -53842,8 +53952,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1384488,
-      "sha256": "2a4e148ded433f78fb2cc0374659d981b755eeb180d0341bcba28dee966a656b"
+      "bytes": 1388946,
+      "sha256": "60c2c6d1cfff0a9805bbf41913f458d635e1b63c9cee17033365fba3776042a5"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -53852,8 +53962,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2821769,
-      "sha256": "2d6c667f04bc329bcc0d98ff006e680259c2cf56d4481ccbea5b8a9793430f85"
+      "bytes": 2824348,
+      "sha256": "383dcf0267362a698410a2fc26834e717ce45af9a08b5c4cf909cb246e2e9b50"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -54157,8 +54267,8 @@
     },
     {
       "path": "web/offline/locales/zh-TW-manifest.json",
-      "bytes": 25500,
-      "sha256": "0bcc0631af33561c2ffbba5ff0115d2d7189771ae2dd3c2fa9f8745850687226"
+      "bytes": 25577,
+      "sha256": "01d1e6c3c260d1281ccee39e1e90c799d89a2439a867fbf36eaf78b8ed0c4ed2"
     },
     {
       "path": "web/offline/locales/zh-TW-resources.json",
@@ -54172,8 +54282,8 @@
     },
     {
       "path": "web/offline/localization.css",
-      "bytes": 3572,
-      "sha256": "f71ca0f0656c8e4d30cc34a21dfc343b6bf28b37619a9b538c16220c47dca882"
+      "bytes": 3849,
+      "sha256": "bda2e99a6a556f5135ccc43652608928f291d45ed1a21e81710de92faec8c981"
     },
     {
       "path": "web/offline/skill-glyphs/asura1.png",
@@ -54209,6 +54319,11 @@
       "path": "web/offline/start.js",
       "bytes": 654,
       "sha256": "442ca1af2f0e29b0383d2a72e4e567ce5a9c167e5a8d400442c5d4c44e96ba48"
+    },
+    {
+      "path": "web/offline/tower-rewards.js",
+      "bytes": 3639,
+      "sha256": "dfa40032e00280d82678fb84767e54a4c479dc4da1b8b8b2d1e31235a86f59e1"
     },
     {
       "path": "web/offline/video-kicks.js",

@@ -14105,6 +14105,24 @@
       "description": [
         "防禦力 1。"
       ]
+    },
+    "1720": {
+      "name": "Rudra Bow",
+      "slots": 0,
+      "icon": "items/1720.png",
+      "art": "items/1720_art.png",
+      "description": [
+        "蘊含神聖之力的雙手弓。"
+      ]
+    },
+    "5022": {
+      "name": "Hat of the Sun God",
+      "slots": 0,
+      "icon": "items/5022.png",
+      "art": "items/5022_art.png",
+      "description": [
+        "以太陽紋章打造、有金色雙翼的頭飾。"
+      ]
     }
   },
   "cards": {
@@ -16460,6 +16478,10 @@
       "2259": {
         "m": "parts/equip/acc_2259_m.json",
         "f": "parts/equip/acc_2259_f.json"
+      },
+      "5022": {
+        "m": "parts/equip/pc_head_m_5022.json",
+        "f": "parts/equip/pc_head_f_5022.json"
       }
     },
     "weapons": {
@@ -19735,11 +19757,13 @@
         "hunter": {
           "m": {
             "1710": "parts/equip/pc_hunter_m_1710.json",
-            "1715": "parts/equip/pc_hunter_m_1715.json"
+            "1715": "parts/equip/pc_hunter_m_1715.json",
+            "1720": "parts/equip/pc_hunter_m_1720.json"
           },
           "f": {
             "1710": "parts/equip/pc_hunter_f_1710.json",
-            "1715": "parts/equip/pc_hunter_f_1715.json"
+            "1715": "parts/equip/pc_hunter_f_1715.json",
+            "1720": "parts/equip/pc_hunter_f_1720.json"
           }
         },
         "bard": {
@@ -19760,11 +19784,13 @@
         "rogue": {
           "m": {
             "1710": "parts/equip/pc_rogue_m_1710.json",
-            "1715": "parts/equip/pc_rogue_m_1715.json"
+            "1715": "parts/equip/pc_rogue_m_1715.json",
+            "1720": "parts/equip/pc_rogue_m_1720.json"
           },
           "f": {
             "1710": "parts/equip/pc_rogue_f_1710.json",
-            "1715": "parts/equip/pc_rogue_f_1715.json"
+            "1715": "parts/equip/pc_rogue_f_1715.json",
+            "1720": "parts/equip/pc_rogue_f_1720.json"
           }
         },
         "monk": {

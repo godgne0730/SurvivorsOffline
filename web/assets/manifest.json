@@ -14123,6 +14123,60 @@
       "description": [
         "以太陽紋章打造、有金色雙翼的頭飾。"
       ]
+    },
+    "2383": {
+      "name": "Brynhild",
+      "slots": 0,
+      "icon": "items/2383.png",
+      "art": "items/2383_art.png",
+      "description": [
+        "以女武神為名的戰甲。"
+      ]
+    },
+    "2541": {
+      "name": "Asprika",
+      "slots": 0,
+      "icon": "items/2541.png",
+      "art": "items/2541_art.png",
+      "description": [
+        "匯聚眾神之光的披肩。"
+      ]
+    },
+    "2020": {
+      "name": "Jormungand",
+      "slots": 0,
+      "icon": "items/2020.png",
+      "art": "items/2020_art.png",
+      "description": [
+        "蘊藏巨蛇之力的雙手法杖。"
+      ]
+    },
+    "2021": {
+      "name": "Ganbantein",
+      "slots": 0,
+      "icon": "items/2021.png",
+      "art": "items/2021_art.png",
+      "description": [
+        "由耶夢加得法杖覺醒而成的雙手法杖。"
+      ]
+    },
+    "2181": {
+      "name": "Hervor",
+      "slots": 0,
+      "icon": "items/2181.png",
+      "art": "items/2181_art.png",
+      "description": [
+        "以女武神為名的城戰神盾。"
+      ]
+    },
+    "2182": {
+      "name": "Hervor Alvitr",
+      "slots": 0,
+      "icon": "items/2182.png",
+      "art": "items/2182_art.png",
+      "description": [
+        "由海爾伯樂神盾覺醒而成的盾牌。"
+      ]
     }
   },
   "cards": {
@@ -19854,7 +19908,9 @@
         "2116": 2101,
         "2122": 2107,
         "2124": 2103,
-        "2125": 2107
+        "2125": 2107,
+        "2181": 2103,
+        "2182": 2103
       }
     }
   },

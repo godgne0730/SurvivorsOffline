@@ -1,9 +1,9 @@
 {
-  "version": "d15a460b89ad42d26f1f",
-  "releaseVersion": "2.7.0",
-  "buildNumber": 32,
-  "fileCount": 10880,
-  "totalBytes": 344993570,
+  "version": "e5ff69d7d0a6a3582a8c",
+  "releaseVersion": "2.8.0",
+  "buildNumber": 33,
+  "fileCount": 10889,
+  "totalBytes": 345064032,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8525,
-      "sha256": "b13d6b0719aa37abb878961f3b1ac230254febc8e22d1df846af8cba87aafa23"
+      "bytes": 9303,
+      "sha256": "0f4495473cdd8974ef8b8667e1abc86c6fe0674c037dada51da65cf5b0617f2c"
     },
     {
       "path": "app-manifest.json",
@@ -9896,6 +9896,16 @@
       "sha256": "656d9c6e1916cb2af8c4209c7cedb6b5481a086cee26235d05f117c05cc36462"
     },
     {
+      "path": "web/assets/items/13158.png",
+      "bytes": 446,
+      "sha256": "86a6c9622e19e09bb0fd18592605e77fe76eba52013f02dfcac7a7e90efe363b"
+    },
+    {
+      "path": "web/assets/items/13158_art.png",
+      "bytes": 9310,
+      "sha256": "f2a16b97c55cc635f7b2aa123258ca83fa2b0efe98091fa1a0533557c067b858"
+    },
+    {
       "path": "web/assets/items/13160.png",
       "bytes": 450,
       "sha256": "d1d3b38f4beb234ed951a0f85ae4701c91106b33d4d7a80c7da3a48795fa8192"
@@ -13487,8 +13497,8 @@
     },
     {
       "path": "web/assets/manifest.json",
-      "bytes": 705631,
-      "sha256": "e2eed3a9cc195e49063dec5e30ae224543424592b769fb9bd8519fa829e3242b"
+      "bytes": 706018,
+      "sha256": "890d0db82db6519c90e7b7e501c8218312050df93e30121b9d4b555e6b30fbbf"
     },
     {
       "path": "web/assets/maps/byalan/altitude.bin",
@@ -30996,6 +31006,21 @@
       "sha256": "728a17b6e5fd51423546aaca7d32dd7fe99e444365240b048986730150d6ab10"
     },
     {
+      "path": "web/assets/parts/equip/pc_gunslinger_f_gatling.json",
+      "bytes": 6125,
+      "sha256": "73466b1858543231ddc36af2c81d05ef2414d50fd1e5c60e904e5120954b9e4a"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_gunslinger_f_gatling.pal.png",
+      "bytes": 554,
+      "sha256": "9eb371260a386673552859c24050616503c9ae66b280265dd377bd5ed8cd5831"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_gunslinger_f_gatling.png",
+      "bytes": 20000,
+      "sha256": "31d8c65ec815afa009c2192aad4e350ccea3942d2528981b57cb217f5b206647"
+    },
+    {
       "path": "web/assets/parts/equip/pc_gunslinger_m_13152.json",
       "bytes": 6018,
       "sha256": "9cc4c93373381f58ea34afc40d685f0f44b1bc519dd43179410596e21e0b277d"
@@ -31039,6 +31064,21 @@
       "path": "web/assets/parts/equip/pc_gunslinger_m_13155.png",
       "bytes": 8075,
       "sha256": "215f1977bc13439885d342c566969a1c69b1c4d0e8644c48f6aa7a41bb4e7992"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_gunslinger_m_gatling.json",
+      "bytes": 6139,
+      "sha256": "5564544462853ec3533ea117c893594551b228c2c49d4b8f2129b044e0822a97"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_gunslinger_m_gatling.pal.png",
+      "bytes": 554,
+      "sha256": "9eb371260a386673552859c24050616503c9ae66b280265dd377bd5ed8cd5831"
+    },
+    {
+      "path": "web/assets/parts/equip/pc_gunslinger_m_gatling.png",
+      "bytes": 16708,
+      "sha256": "0cd670b5de5712cb3cbfe80609f66b2f124d8cfca25c6183492e4bf59949bb24"
     },
     {
       "path": "web/assets/parts/equip/pc_head_f_5022.json",
@@ -54012,8 +54052,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1389145,
-      "sha256": "e1d73089e2718c698f5574694e023075bbd59bd5d047be9a84aa8a8f3a096b76"
+      "bytes": 1389854,
+      "sha256": "8b2b3d97db3bc65e83e43ae9b930f0181c7deb9b8c66548427417ca41136632f"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -54022,8 +54062,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2826992,
-      "sha256": "b7e5a954a7ff97c20ee6508293fc78462fc770da8d952795e1ad175787f8ed07"
+      "bytes": 2827636,
+      "sha256": "380217d176a1193fc8c6fee65a5e3576afcbdd6098ca07a28d79c805006bcd07"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -54077,8 +54117,8 @@
     },
     {
       "path": "web/offline/classic-procedural.js",
-      "bytes": 54449,
-      "sha256": "a51c7f9eea3be10c93f5a0e6516e0237bc239504c934dc8ee9cef2765f9b16a3"
+      "bytes": 55108,
+      "sha256": "7a3919695bab373aa4b33afa716b62047114798ede20faef1b9a7b7f1a097d66"
     },
     {
       "path": "web/offline/classic-procedural/acid-bottle.png",
@@ -54282,8 +54322,8 @@
     },
     {
       "path": "web/offline/classic-skill-data.js",
-      "bytes": 10390,
-      "sha256": "7854c11651d0b752a7c5bc0458e09d74f3f33f98fd2d672b221bb317582c1a2e"
+      "bytes": 10594,
+      "sha256": "27babf8ad60f6e69745ebb0d57027b8ed38e9ab9325672c1785842fbc6005ee8"
     },
     {
       "path": "web/offline/classic-skills.js",
@@ -54327,8 +54367,8 @@
     },
     {
       "path": "web/offline/locales/zh-TW-manifest.json",
-      "bytes": 25796,
-      "sha256": "f50b5eb591d2dc2f5ce4ad3f51694b8bad466ae24f59d1a709c65711a897f3a7"
+      "bytes": 25834,
+      "sha256": "aa28c5ae94d6a2ea3bdd9c093a533dea17c86b80f774a0fc372670d624f5c0f1"
     },
     {
       "path": "web/offline/locales/zh-TW-resources.json",
@@ -54384,6 +54424,11 @@
       "path": "web/offline/tower-rewards.js",
       "bytes": 4632,
       "sha256": "ed0e3bdd2354058432ebeb88995fd81d24942c832002e71886eaa4a47c83f22b"
+    },
+    {
+      "path": "web/offline/tower-weapon-hits.js",
+      "bytes": 7207,
+      "sha256": "5993453fb2ca341486796f8f69537d14364ed3f7201f214287534b194c2e2b88"
     },
     {
       "path": "web/offline/video-kicks.js",

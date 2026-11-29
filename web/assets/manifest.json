@@ -14177,6 +14177,15 @@
       "description": [
         "由海爾伯樂神盾覺醒而成的盾牌。"
       ]
+    },
+    "13158": {
+      "name": "Butcher",
+      "slots": 0,
+      "icon": "items/13158.png",
+      "art": "items/13158_art.png",
+      "description": [
+        "神槍手使用的電動旋轉式格林機槍，能以強勁火力連續射擊。"
+      ]
     }
   },
   "cards": {
@@ -19859,12 +19868,14 @@
           "m": {
             "13152": "parts/equip/pc_gunslinger_m_13152.json",
             "13153": "parts/equip/pc_gunslinger_m_13153.json",
-            "13155": "parts/equip/pc_gunslinger_m_13155.json"
+            "13155": "parts/equip/pc_gunslinger_m_13155.json",
+            "13158": "parts/equip/pc_gunslinger_m_gatling.json"
           },
           "f": {
             "13152": "parts/equip/pc_gunslinger_f_13152.json",
             "13153": "parts/equip/pc_gunslinger_f_13153.json",
-            "13155": "parts/equip/pc_gunslinger_f_13155.json"
+            "13155": "parts/equip/pc_gunslinger_f_13155.json",
+            "13158": "parts/equip/pc_gunslinger_f_gatling.json"
           }
         }
       },

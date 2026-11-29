@@ -185,3 +185,6 @@ export const layers = {
   "ef_sj_fallingstar": [{"keys":["pc_falling_star_falling_star"]}],
   "ef_sl_stun": [{"keys":["pc_stun"]}]
 };
+// Tower procs play the desktop STR at impact, independently of a cast or its recorded actor gesture.
+layers.tower_axe_impact=layers.ef_nc_axeboomerang_hit;
+layers.tower_axe_spin=layers.ef_nc_axetornado;

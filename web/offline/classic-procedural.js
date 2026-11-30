@@ -135,8 +135,9 @@
     game.cylinder(anchor.x+dx,anchor.y+dy,opts);
   }
   // Archived desktop songs cover nine cells and their symbols face the camera.
-  function performance(game,row,duration){
+  function performance(game,row,duration,step=renderer().unit){
     const R=renderer(),owner=game.player,unit=R.unit,view=R.container(),icons=[];
+    const projected=Boolean(game.screenPos && game.pixelScale);
     const texture=lookup(row.images[0]),beam=row.song==='dissonance'||row.song==='siegfried',lightning=row.song==='lokis_veil';
     for(let y=-4;y<=4;y++)for(let x=-4;x<=4;x++){
       const image=R.sprite(texture),phase=Math.random()*Math.PI*2;
@@ -145,15 +146,19 @@
       view.addChild(image);icons.push({x,y,image,phase});
     }
     let elapsed=0;
-    const effect={view,anchor:owner,upright:true,update(ms){
+    const effect={view,anchor:owner,upright:projected,update(ms){
       elapsed+=ms;if(owner.dead||elapsed>=duration)return true;
-      const cx=owner.x,cy=owner.y,center=game.screenPos(cx,cy,0),scale=game.pixelScale(cx,cy);
-      if(!(scale>0))return false;
-      const u=game.screenPos(cx+unit,cy,0),v=game.screenPos(cx,cy+unit,0);
-      const xx=(u.x-center.x)/scale,xy=(u.y-center.y)/scale,yx=(v.x-center.x)/scale,yy=(v.y-center.y)/scale;
+      let xx=step,xy=0,yx=0,yy=step;
+      if(projected){
+        const cx=owner.x,cy=owner.y,center=game.screenPos(cx,cy,0),scale=game.pixelScale(cx,cy);
+        if(!(scale>0))return false;
+        const u=game.screenPos(cx+step,cy,0),v=game.screenPos(cx,cy+step,0);
+        xx=(u.x-center.x)/scale;xy=(u.y-center.y)/scale;yx=(v.x-center.x)/scale;yy=(v.y-center.y)/scale;
+      }
       for(const {x,y,image,phase} of icons){
         const wave=Math.sin(elapsed/(lightning?110:230)+phase);
-        image.position.set(x*xx+y*yx,x*xy+y*yy-(beam?0:unit*(.2+.16*wave)));
+        image.x=x*xx+y*yx;
+        image.y=x*xy+y*yy-(beam?0:unit*(.2+.16*wave));
         image.alpha=(beam?.24:.76)+(beam?.12:.2)*wave;
         if(lightning)image.rotation=phase+Math.floor(elapsed/140)*Math.PI/2;
       }
@@ -162,6 +167,11 @@
     effect.update(0);game.addFx(effect);
   }
   function tile(game,row,target,duration){
+    if(row.song==='dissonance'){
+      // Spread the nine cells across the cast diameter without stretching the light texture.
+      const step=Number.isFinite(target.radius)&&target.radius>0?target.radius/4.5:renderer().unit;
+      return performance(game,row,duration,step);
+    }
     if(row.song && game.screenPos && game.pixelScale && !(game.runItems?.deityLevel?.(row.song)>0))return performance(game,row,duration);
     const R=renderer(),unit=R.unit;
     const center=point(target,false),tiles=R.graphic(),view=R.container(),texture=lookup(row.images[0]);
@@ -406,7 +416,7 @@
 "ef_spear_projectile": [{"type":"3D","alphaMax":1,"angle":180,"attachedEntity":true,"duration":140,"fadeIn":true,"fadeOut":true,"toSrc":true,"rotateToTarget":true,"rotateWithCamera":true,"size":100,"zOffset":1,"zIndex":1,"sheet":"fx_spear"}],
 "ef_shield_projectile": [{"type":"3D","alphaMax":1,"angle":180,"attachedEntity":true,"duration":140,"fadeIn":true,"fadeOut":true,"toSrc":true,"rotateToTarget":true,"rotateWithCamera":true,"rotate":true,"nbOfRotation":1,"size":50,"zOffset":1,"zIndex":1,"images":["shield_boomerang.png"]}],
 "315": [{"alphaMax":0.4,"animation":0,"attachedEntity":true,"blendMode":2,"blue":0.5,"bottomSize":0.6,"duration":50000,"fade":true,"green":0.1,"height":7,"red":0.5,"rotate":true,"topSize":0.6,"type":"CYLINDER","images":["@tex_alpha_down"]},{"alphaMax":0.4,"animation":0,"attachedEntity":true,"blendMode":2,"blue":0.5,"bottomSize":0.65,"duration":50000,"delayOffset":50,"fade":true,"green":0.1,"height":6,"red":0.5,"rotate":true,"topSize":0.65,"type":"CYLINDER","images":["@tex_alpha_down"]},{"alphaMax":0.4,"animation":0,"attachedEntity":true,"blendMode":2,"blue":0.5,"bottomSize":0.7,"duration":50000,"delayOffset":100,"fade":true,"green":0.1,"height":7,"red":0.5,"rotate":true,"topSize":0.7,"type":"CYLINDER","images":["@tex_alpha_down"]}],
-"277_ground": [{"type":"tile","song":"dissonance","tint":16759515,"color":16777215,"images":["lens_w.png"],"duration":3000}],
+"277_ground": [{"type":"tile","song":"dissonance","tint":16759515,"color":16777215,"images":["dissonance-beam.png"],"duration":3000}],
 "278_ground": [{"type":"tile","song":"lullaby","tint":16755192,"color":15572735,"images":["zz.png"],"duration":3000}],
 "281_ground": [{"type":"tile","song":"drum_battlefield","tint":16750812,"color":15558140,"images":["melody_b.png"],"duration":3000}],
 "283_ground": [{"type":"tile","song":"lokis_veil","tint":15180287,"color":14444028,"images":["safeline.png"],"duration":3000}],

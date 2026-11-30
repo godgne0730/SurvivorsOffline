@@ -218,7 +218,8 @@ function cast(game,weapon,frame,aim) {
   if(!(weapon.cfg?.view&&weapon.cfg.speed&&globalThis.ROClassicProcedural?.isProjectile?.(s.beforeHitEffectId)))
     emit(game,s.beforeHitEffectId,target,actor);
   if(weapon.id!=='fire_wall') {
-    emit(game,s.groundEffectId,spot,actor);
+    const ground=frame.songRadius===undefined?spot:{x:actor.x,y:actor.y,radius:frame.songRadius};
+    emit(game,s.groundEffectId,ground,actor);
     const levels=s.groundEffectIdByLevel;
     if(levels?.length)emit(game,levels[Math.min(levels.length-1,Math.max(0,weapon.level-1))],spot,actor);
   }
@@ -234,7 +235,11 @@ function bind(weapon) {
     warm(game,this);
     // A projectile or zone may also carry collision/damage work. Keep its update alive.
     const frame={id:this.id,first:new WeakSet(),mask:(unenhanced(game,this)&&magicMask(this.id))||uiStages.some(k=>canPlay(s[k]))};
-    const original=this.cfg,changes=original&&magicConfig(this.id,game);
+    const original=this.cfg;
+    // The pulse engine computes the final radius once. Its cast hook replaces the legacy halo.
+    const changes=this.id==='dissonance' && globalThis.ROClassicProcRenderer && globalThis.ROClassicProcedural?.supports(s.groundEffectId)
+      ? {cast:(_game,radius)=>{frame.songRadius=radius;},fx:()=>null}
+      : original&&magicConfig(this.id,game);
     let fired;
     if(changes)this.cfg={...original,...changes};
     try {fired=scope(game,frame,()=>fire.call(this,game,aim));}

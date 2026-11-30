@@ -1,9 +1,9 @@
 {
-  "version": "37a9226e484d13ccb877",
-  "releaseVersion": "2.10.3",
-  "buildNumber": 38,
-  "fileCount": 10894,
-  "totalBytes": 345083054,
+  "version": "b585b5a0d62beeea1dbc",
+  "releaseVersion": "2.10.4",
+  "buildNumber": 39,
+  "fileCount": 10895,
+  "totalBytes": 345090040,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11282,
-      "sha256": "21a18b049cb9e8464a599d9562ee4abb11e377bcb61fe6ee4f3f89984f7aada9"
+      "bytes": 11463,
+      "sha256": "f56f3b250b106c45a513b0c0de71b9edf4665dc2beb711634a4a6da419d40f64"
     },
     {
       "path": "app-manifest.json",
@@ -54073,7 +54073,7 @@
     {
       "path": "web/build/main-2n_YvaNQ.js",
       "bytes": 1392918,
-      "sha256": "bb197a7029eefc10fb3852ce717de8e02e825fb2608a7d5ccd084a9b07fe504d"
+      "sha256": "d674310ba5f30bbb7427f60e140f99480f399ba2da247c293e8a7627003b1d74"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -54137,8 +54137,8 @@
     },
     {
       "path": "web/offline/classic-procedural.js",
-      "bytes": 55108,
-      "sha256": "7a3919695bab373aa4b33afa716b62047114798ede20faef1b9a7b7f1a097d66"
+      "bytes": 55563,
+      "sha256": "e725f8c65f8730dc21c0ada4402debed2439ab644ac5fc325df6f4df171853c8"
     },
     {
       "path": "web/offline/classic-procedural/acid-bottle.png",
@@ -54184,6 +54184,11 @@
       "path": "web/offline/classic-procedural/demonstration-4.png",
       "bytes": 7262,
       "sha256": "11063b1879ab77b2147bd267d6cc7a0e6a630820111ea12fb44ff4f826dd7408"
+    },
+    {
+      "path": "web/offline/classic-procedural/dissonance-beam.png",
+      "bytes": 5944,
+      "sha256": "2fedfef97d091e7a4f57340732e74e4799375ac916615af3b8f9bb721bba41f7"
     },
     {
       "path": "web/offline/classic-procedural/endure.png",
@@ -54347,8 +54352,8 @@
     },
     {
       "path": "web/offline/classic-skills.js",
-      "bytes": 14356,
-      "sha256": "79005ed3e88c7bd69be692210fa9afe259c79cf83abf29806376da9b6ce093d9"
+      "bytes": 14762,
+      "sha256": "9f24aeec8d783be71b143c13814a4218041d51ac24430724b5c8118584df0e35"
     },
     {
       "path": "web/offline/desktop-martial.js",

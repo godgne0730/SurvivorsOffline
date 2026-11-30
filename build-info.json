@@ -1,9 +1,9 @@
 {
-  "version": "516568538e3fef2404ae",
-  "releaseVersion": "2.10.2",
-  "buildNumber": 37,
+  "version": "37a9226e484d13ccb877",
+  "releaseVersion": "2.10.3",
+  "buildNumber": 38,
   "fileCount": 10894,
-  "totalBytes": 345079716,
+  "totalBytes": 345083054,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10948,
-      "sha256": "5b9ff9581fd37313dc925732ee8674e9bfb27d22b9de4c85a12da9d314011638"
+      "bytes": 11282,
+      "sha256": "21a18b049cb9e8464a599d9562ee4abb11e377bcb61fe6ee4f3f89984f7aada9"
     },
     {
       "path": "app-manifest.json",
@@ -54072,8 +54072,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1392422,
-      "sha256": "1c9eba88e6fb3faa034343636dd26d110bd48f8a7bf4a7fdb23b1849c707a1d8"
+      "bytes": 1392918,
+      "sha256": "bb197a7029eefc10fb3852ce717de8e02e825fb2608a7d5ccd084a9b07fe504d"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -54097,8 +54097,8 @@
     },
     {
       "path": "web/index.html",
-      "bytes": 39342,
-      "sha256": "225d71cc864cd1dec976e550654735ca365cc3f442dc6dbc915494946e3d9190"
+      "bytes": 39582,
+      "sha256": "2733b3c9ac62fb4647e8d2c4bbd5c333034220e9716ca6be808e38151cab92d9"
     },
     {
       "path": "web/offline/branding.css",
@@ -54357,8 +54357,8 @@
     },
     {
       "path": "web/offline/landscape.css",
-      "bytes": 5093,
-      "sha256": "f741025f0d64cb944166ba4bb17737212fc2affcd6b2177898f9fb506c3380a5"
+      "bytes": 7361,
+      "sha256": "2747a1ecbe77d4666f246356af6f53b84184c0d76c59f0d81a3b551171e78e61"
     },
     {
       "path": "web/offline/level-aura.js",

@@ -1,9 +1,9 @@
 {
-  "version": "39d4932d99f20adc0a6c",
-  "releaseVersion": "2.10.5",
-  "buildNumber": 40,
-  "fileCount": 10895,
-  "totalBytes": 345090411,
+  "version": "b9ed987bf56e219d13e7",
+  "releaseVersion": "2.11.0",
+  "buildNumber": 41,
+  "fileCount": 11036,
+  "totalBytes": 355973096,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11783,
-      "sha256": "5fd855e9bbeefc521c14f45f1922a82c4b7677d242f1aa833c31879431901f60"
+      "bytes": 12163,
+      "sha256": "aad9f774ffa558f7e28350e086b4271350b5b1c4c18f77ebe17a56d4d84ec79a"
     },
     {
       "path": "app-manifest.json",
@@ -86,6 +86,11 @@
       "sha256": "814a8484603741406bdb5ad0f16f4b9d4bca6218f8c23d88cbf6983e6c6da58e"
     },
     {
+      "path": "web/assets/bgm/geffen.mp3",
+      "bytes": 2445312,
+      "sha256": "1e76c86f63387bcdd69b884330808d0c8d506c6852986272a415d8dd61d5bffb"
+    },
+    {
       "path": "web/assets/bgm/glast.mp3",
       "bytes": 1685504,
       "sha256": "20ad3740614ebd391c08daca355c81fc60911cbab2273aa7ec5c0b4ac102d61d"
@@ -154,6 +159,11 @@
       "path": "web/assets/bgm/xmas.mp3",
       "bytes": 2746368,
       "sha256": "70f3630090fac0ff61ea3330219a734e14831630dc9ae5477429647980d45b7f"
+    },
+    {
+      "path": "web/assets/cards/300297.png",
+      "bytes": 86572,
+      "sha256": "6d1aa6f791ed1dea6d313572c031af15af530b6a2ad0a884733fe35a555a774b"
     },
     {
       "path": "web/assets/cards/4001.png",
@@ -316,6 +326,11 @@
       "sha256": "f3d9633c93111c5492a348bdd5ebee9adc3327139d8ceeb1eae036a4f5289855"
     },
     {
+      "path": "web/assets/cards/4041.png",
+      "bytes": 58952,
+      "sha256": "3d9a7e8a3689a43df4941639bcc9dd09c895c887ed2aa883d6fc01115f07691f"
+    },
+    {
       "path": "web/assets/cards/4044.png",
       "bytes": 71322,
       "sha256": "7f1870ca4bad84069dab429fdba0e7f4de75006e79a0d2ab579b1df887d91e4a"
@@ -391,9 +406,19 @@
       "sha256": "9187a8b5dc81eb68c246a966b3256a4d53d4c0af1d49a27bb195618212ec1a36"
     },
     {
+      "path": "web/assets/cards/4075.png",
+      "bytes": 52292,
+      "sha256": "9f6984038b577bf42a4557ab4b34d62c85ff708b01f832d88c8c66ae56a35ecc"
+    },
+    {
       "path": "web/assets/cards/4077.png",
       "bytes": 49233,
       "sha256": "997936af7e19e34c3cbca84c2b65cab7af868f87af33d8ae22b209509981501d"
+    },
+    {
+      "path": "web/assets/cards/4080.png",
+      "bytes": 66496,
+      "sha256": "979a6bc95e57d4a217ce2c7d36c6bf01f3fe4e3b9a256752693baf668c94e0d2"
     },
     {
       "path": "web/assets/cards/4084.png",
@@ -506,6 +531,16 @@
       "sha256": "9a66a13dfa236713b3e98d6cc02a10b2ff4e3de4eed0c071923b660994ad0549"
     },
     {
+      "path": "web/assets/cards/4118.png",
+      "bytes": 50737,
+      "sha256": "373ef35976393edbc509a2e5fb83481d0bb419e914f92ec946ce5b5a1a5fd5fd"
+    },
+    {
+      "path": "web/assets/cards/4120.png",
+      "bytes": 43409,
+      "sha256": "39574a305b1677b5738e91db0bcc65f4c6fdc88e06146005ef1a2fcd0d8ed8b9"
+    },
+    {
       "path": "web/assets/cards/4123.png",
       "bytes": 65973,
       "sha256": "99cf078ebff83b9d11d13644740b7130434027d2779d8bc060383d41776fd28d"
@@ -584,6 +619,11 @@
       "path": "web/assets/cards/4155.png",
       "bytes": 185765,
       "sha256": "a62d1d6aee8ba3020758196bb43a469f602d6f90019bcd653d660dc52a9c5de6"
+    },
+    {
+      "path": "web/assets/cards/4156.png",
+      "bytes": 74997,
+      "sha256": "4ec91760d4de43d5e59b875a811a219d35637e3d001c3adffbf5527a64cd1784"
     },
     {
       "path": "web/assets/cards/4157.png",
@@ -814,6 +854,11 @@
       "path": "web/assets/cards/4291.png",
       "bytes": 142391,
       "sha256": "352ff33ccbbfd495adb1c9794882df672adb596b8d55e4170a31f564684c366d"
+    },
+    {
+      "path": "web/assets/cards/4292.png",
+      "bytes": 76420,
+      "sha256": "b79eb8c3b15afddbbe2da0d2266d1e4ab3581bdd9e82d264d07c0fbe7360f409"
     },
     {
       "path": "web/assets/cards/4293.png",
@@ -1064,6 +1109,11 @@
       "path": "web/assets/fxtex/tex_firebolt6.png",
       "bytes": 5296,
       "sha256": "e793cb388fd1875ff3988e56ee5a7b0d029cff69a385d31a5b22076907100239"
+    },
+    {
+      "path": "web/assets/fxtex/tex_goblin_trident.png",
+      "bytes": 476,
+      "sha256": "4072df32ea8cef689eea879b660db5f139532e00f34d43836db8933fdae6ebb3"
     },
     {
       "path": "web/assets/fxtex/tex_grid.png",
@@ -10091,6 +10141,16 @@
       "sha256": "84ce7d4fe2fe92fbdba4e0d46b11da31fe223a5d9568c8de1f40d7e5421cfb7c"
     },
     {
+      "path": "web/assets/items/1416.png",
+      "bytes": 323,
+      "sha256": "e9ae87b8d5b42b10526b2ef6f9c0615aca0d43ed3285dbf3913af6010a085f46"
+    },
+    {
+      "path": "web/assets/items/1416_art.png",
+      "bytes": 2633,
+      "sha256": "262906f704e4dd9014b62c0cc9a828212352f4411a051e7fe336624f778f38a1"
+    },
+    {
       "path": "web/assets/items/1417.png",
       "bytes": 468,
       "sha256": "51576e317d070b5452c97bedbefbcba5d8b7340320bca4a710d58c6dbda4e9ba"
@@ -10204,6 +10264,16 @@
       "path": "web/assets/items/1506.png",
       "bytes": 316,
       "sha256": "36382891b6edf8113401683a687f0e0722ab2f9a593e9aaaf7f59673d9734238"
+    },
+    {
+      "path": "web/assets/items/1508.png",
+      "bytes": 295,
+      "sha256": "55163acd540e5ddb0319b3a49c3a3f317bc312da7f1e596558448a5964493aee"
+    },
+    {
+      "path": "web/assets/items/1508_art.png",
+      "bytes": 4253,
+      "sha256": "5801e14942e0599dc97628a210bfedb9a29b3fe4eacb23d91378ee94b62c2d8b"
     },
     {
       "path": "web/assets/items/1511.png",
@@ -11371,6 +11441,16 @@
       "sha256": "32e314d025d3b781c9390f68484589b854165c3bcbf33502537cc43e45f83ee5"
     },
     {
+      "path": "web/assets/items/2253.png",
+      "bytes": 463,
+      "sha256": "8a48ba045f0a090e232a3c1f47fd99aa9681341a70cba0fb67cc5b238de426f5"
+    },
+    {
+      "path": "web/assets/items/2253_art.png",
+      "bytes": 3146,
+      "sha256": "10aeeec745d9a74cc977a14e6f97a7d924fc533db94ebd910a04eb947699a6e7"
+    },
+    {
       "path": "web/assets/items/2254.png",
       "bytes": 302,
       "sha256": "313b9822aa902b47c7c5502670f5ca287cb484815ac6883330657c438d733663"
@@ -11451,6 +11531,16 @@
       "sha256": "b699c347c5926c0d16f737835c1799e66fbb614473d6de76258d349080de6b92"
     },
     {
+      "path": "web/assets/items/2265.png",
+      "bytes": 345,
+      "sha256": "b67852547fb04e8b002a10d8ae758e6acda5f4ba34efc2fc3a0136604b1b8ce0"
+    },
+    {
+      "path": "web/assets/items/2265_art.png",
+      "bytes": 2494,
+      "sha256": "f03987ddfb73aa173aabbb1442142f490c31633630e7a1404e336314773c57f9"
+    },
+    {
       "path": "web/assets/items/2266.png",
       "bytes": 340,
       "sha256": "6fe9ba40eab613cf8c71a82a05ab32882f74d5e3e366fa00f9c1a4a163e89429"
@@ -11509,6 +11599,16 @@
       "path": "web/assets/items/2274_art.png",
       "bytes": 2485,
       "sha256": "5641559ab338b1832684b255044703bf37fa3e4dfb9529a39037cc8e5b8e0290"
+    },
+    {
+      "path": "web/assets/items/2276.png",
+      "bytes": 299,
+      "sha256": "df8250a9bdb2890ff442842835ff038718b654168d4829db14da7f631b72dcb2"
+    },
+    {
+      "path": "web/assets/items/2276_art.png",
+      "bytes": 2953,
+      "sha256": "68e3997f2ef8ee80460438b6c44082479ad80ba682b832a38da76fa9e6aa3161"
     },
     {
       "path": "web/assets/items/2277.png",
@@ -11996,6 +12096,16 @@
       "sha256": "c093877dfa963bff406811951c5d8df3cf1cb100efbb7ba3f1817df9a3eddf42"
     },
     {
+      "path": "web/assets/items/2402.png",
+      "bytes": 303,
+      "sha256": "e9b79ca421d99b636f420ec9eb9eb017f6bede37a016d015d90fa59dbe0151fc"
+    },
+    {
+      "path": "web/assets/items/2402_art.png",
+      "bytes": 6219,
+      "sha256": "8063eff6481c3ef8f2e74e05a2098e038a7410ba0038c01bc1710bbc0cfdf8e2"
+    },
+    {
       "path": "web/assets/items/2403.png",
       "bytes": 319,
       "sha256": "6931a155fcb9b13949251b3e83b9ae8b30b134394dc5a95a10414b9ef4699b4a"
@@ -12109,6 +12219,16 @@
       "path": "web/assets/items/2501_art.png",
       "bytes": 9771,
       "sha256": "41d514175429678e88557e0129c40ab2caf9f5669d3ce62f021230da540bd2e8"
+    },
+    {
+      "path": "web/assets/items/2502.png",
+      "bytes": 303,
+      "sha256": "482efb9f560062759bc82be39b164ee8607799e40e485cb40b35b14333dc03b7"
+    },
+    {
+      "path": "web/assets/items/2502_art.png",
+      "bytes": 9286,
+      "sha256": "a40f7a888e0b97d8df5f6ea3dd9f683f2de4619429063ea87c258eba0bfb65e2"
     },
     {
       "path": "web/assets/items/2503.png",
@@ -13517,8 +13637,8 @@
     },
     {
       "path": "web/assets/manifest.json",
-      "bytes": 706498,
-      "sha256": "22bd1047b8540f7948a4286c7abdfc8734c904d3b3812c33cddcf39bd197b1fa"
+      "bytes": 717476,
+      "sha256": "cf099c9478ef98b0e8b80f11203019309814914ffd84aa3c252ea3926c71aab2"
     },
     {
       "path": "web/assets/maps/byalan/altitude.bin",
@@ -16674,6 +16794,251 @@
       "path": "web/assets/maps/gl_chyard/walls.bin",
       "bytes": 513600,
       "sha256": "d4f6e111a705946168869cce5be55517ab23b3c387bfe48bd8d0553f8ed7714a"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/altitude.bin",
+      "bytes": 409600,
+      "sha256": "959ee950adf8824ae788b56a568ceee409e4c24b3ffe8b4f988ba02375f954bd"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/ambient.json",
+      "bytes": 2127,
+      "sha256": "cc75cb2244075c3f78b15e8b1d61af2d8b1f1c4e37200fd62fe47eb407b1ffc0"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/atlas.png",
+      "bytes": 1898547,
+      "sha256": "c16c44e9d17253f4e6af698f34bc5ca9d9e13efb6208496d5535e2fcb0307f92"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/cells.bin",
+      "bytes": 204800,
+      "sha256": "72eef76974fb85a6e64b1361538b80616499af00bf30df476a2b5307d0be3cb8"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/heights.bin",
+      "bytes": 102400,
+      "sha256": "de2e0cc460bac34866d34d40d9f75a24c7e836d9a9133acf7a7bed51fb51ee95"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/light.png",
+      "bytes": 1578,
+      "sha256": "ef278a06cbc3b49348db4216091cd286a5fc5942ac1eac21666923f81a72e9e2"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/map.json",
+      "bytes": 523,
+      "sha256": "8f3132022a6ebcf72b9d23e35d427536d26dcaaf5a33abe020cf1670ada63db9"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/minimap.png",
+      "bytes": 198852,
+      "sha256": "21b0e888e5caa837544140360c4819b173a4641a52320eb33a35ee20925917e4"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models.bin",
+      "bytes": 126180,
+      "sha256": "bee72be127efed1cad040624d386f3c95b947a68b57bf63b0bff97d86bf5bbdc"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models.json",
+      "bytes": 65997,
+      "sha256": "4f3f9da70c5e9f5c9adf158f2c185059760a498d909d412e1f45a45aaa997fab"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t0.png",
+      "bytes": 71501,
+      "sha256": "365d4bf3674c17233b0851c35fe7508b9e277404847e8115cde202f49c2702b2"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t1.png",
+      "bytes": 42345,
+      "sha256": "f4cced243ea14329a66afc37ae7b915adc20e706b3d75a2b163529f38227bdc8"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t10.png",
+      "bytes": 64485,
+      "sha256": "53b6de8b77d35d5058ef4d4ac511b920e2db3750dff154e2d1562268748ca55c"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t11.png",
+      "bytes": 8987,
+      "sha256": "ea170f66769457cf789e471c6f1beedf479424b4094a54be144b73c3906ec20a"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t12.png",
+      "bytes": 25579,
+      "sha256": "e2fddb4c9934b23cc7904f6977f1921adadabc9a7342aea23dfbd140bb30fbf7"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t13.png",
+      "bytes": 12294,
+      "sha256": "f085fdc9c5701e3d37be5319ef33e3008214f0e6a4eba2de303070c16f43ce53"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t14.png",
+      "bytes": 78015,
+      "sha256": "94fb538127d930a3dba2beb9c4f54ff18d5fedbdd80cac0bfd1a0465bca86fc4"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t15.png",
+      "bytes": 72992,
+      "sha256": "bc17f6cd01ce17740d011ea1e0eaa7269dd697a21c0e2a8b57c06193bc2b35a2"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t16.png",
+      "bytes": 72723,
+      "sha256": "3e200a189858b58c9d14c24d044892dc39318426945d8893eae9c08349553c2d"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t17.png",
+      "bytes": 59941,
+      "sha256": "4f9b1af089dd488e9190b116a9b6c6b88829d4677339197b14ff861897f8987f"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t18.png",
+      "bytes": 7015,
+      "sha256": "5ecdae2a093665df3f08b31ca0d2ee54c668191405d3a7b856bcd04d87828178"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t19.png",
+      "bytes": 72039,
+      "sha256": "b27944ad97f3d86f39114ff6892a341aa5053c8ef1b903513d9eeec6dbf6537f"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t2.png",
+      "bytes": 10235,
+      "sha256": "194b16a228516a11c6bba2211eff5fec0edd557b20d0b2643b6c17a0858a8948"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t20.png",
+      "bytes": 74762,
+      "sha256": "2fbf95b258a0c0615558f9b284ed79bc4e8aa5ab66a9f0f89c138da201a78dcf"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t21.png",
+      "bytes": 85829,
+      "sha256": "3de8cb78aa0c0a41a3a40b83ef5a79d5c2f325bbe8264c1652b5b3da741b9166"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t22.png",
+      "bytes": 54264,
+      "sha256": "a4972ac08110d8f270c3add2771b59e5c57811db324d3f301b08b193ac0dc765"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t23.png",
+      "bytes": 50110,
+      "sha256": "7a9a1c9b06d4f477b43a14e5dde80ed69cbcaab8dd1e78742bf4f53f5e61f85d"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t24.png",
+      "bytes": 69448,
+      "sha256": "e7fccdcf0ab63c2734264c91693f5fe8281309f3b505df4a31f21576374e1661"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t25.png",
+      "bytes": 100,
+      "sha256": "7ccd9cbf5af1a1aedae5f9e094b023affb7bbc38bf4c78a8218c5a7e9e11c5a2"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t26.png",
+      "bytes": 33271,
+      "sha256": "cf86f547ae68cbbb061ccd204e63959f11aa8b9c069ad04cb64395386843a035"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t27.png",
+      "bytes": 4014,
+      "sha256": "02592732417ccff6ec9e9e3e82cc8d4035df3d1988a48c0c03e8df44cbd3a55f"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t28.png",
+      "bytes": 11619,
+      "sha256": "4a180f35e9a7a1b301183b6df99571c27031edbc6a0cafc4aa2ee4fd8a255954"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t29.png",
+      "bytes": 4273,
+      "sha256": "dd0d8d8e16c3390bda96749eea5df954af1b74ec1fe6c417898e5a7b029a251c"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t3.png",
+      "bytes": 6135,
+      "sha256": "4cf600cfbdefac59b5c341ea9c3a4c8eaa43bf7e81f71ddcb56b271f944802e9"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t30.png",
+      "bytes": 69024,
+      "sha256": "42a778a9aecf95e2ccb18cd4432bd4fd7a6ba2c05c0c7b49efaed7b47f7c8561"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t4.png",
+      "bytes": 2812,
+      "sha256": "16ba3f37ee3fc777593ab80bb49fe1d42dc9c979ccf48a553bb84218aa1874f5"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t5.png",
+      "bytes": 46661,
+      "sha256": "e429d3cf42478fe2ec53940766c7ac8b14d4779207005fcc16778c29b81245ee"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t6.png",
+      "bytes": 40309,
+      "sha256": "dbc14d1e9cc1b427238238f9340720a8538deab39fe38f8dab5900e514ab96ef"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t7.png",
+      "bytes": 9747,
+      "sha256": "8b2c2cd550ca84f6d4a752cb234d82e1f25bbc147a4c756b2157f91d2b5cb93b"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t8.png",
+      "bytes": 45841,
+      "sha256": "9a6d2746d25c75148e5197da50d2574040876f9a187c8c7b9ef48c661cc9c140"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/models/t9.png",
+      "bytes": 36377,
+      "sha256": "2794e13a39415dab6b6fdf30f45b43aedd48ef312058a663a7409d08dfc6352d"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/shadow.png",
+      "bytes": 125563,
+      "sha256": "a5dd4300d84978c8901a8117b37ff77634ac069ba16d04020fed0e4680ac2a54"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/sounds/a0.wav",
+      "bytes": 204958,
+      "sha256": "01fb09826ced10f61e55882b3c573fabf3fb21b152c1ee71e247b8e13421e8cd"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/sounds/a1.wav",
+      "bytes": 101552,
+      "sha256": "80a1bcf6bd03812a7d27574951c2cb2498d9e5bc1d30eceac0fc80ec1fc7d8b5"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/sounds/a2.wav",
+      "bytes": 127160,
+      "sha256": "46af8295be2d1645be2700783d704e067f9d486477ccc455f5ba0f3947b5ebd4"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/sounds/a3.wav",
+      "bytes": 213092,
+      "sha256": "6adadbaaccd6e0f899d9d78a7380dec1f39da6efda8b879e7a02556414a92ae7"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/sounds/a4.wav",
+      "bytes": 87216,
+      "sha256": "6a7b5b1d87d542fd0cec9bb5a4fecee30b996331a2d703924b4a7dfd4facafe8"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/walk.bin",
+      "bytes": 25600,
+      "sha256": "d438f7faf78798e113e408ea23f0027f33b69c53d53778d9a64f953ca8a3ac4c"
+    },
+    {
+      "path": "web/assets/maps/goblin_pit/walls.bin",
+      "bytes": 16640,
+      "sha256": "3fcbd415d6babb3b0bf215c19b5e54204551bd27b1066250df211d4bb1cb8550"
     },
     {
       "path": "web/assets/maps/moc_pryd04/altitude.bin",
@@ -27456,6 +27821,36 @@
       "sha256": "e7f6d686e16cfee5a2bdcdd7919174aaf1631a30683a4f93f7d5b00c2a82f9b6"
     },
     {
+      "path": "web/assets/parts/equip/acc_2253_f.json",
+      "bytes": 10291,
+      "sha256": "72f08286607d7e4f14b9610702fcfb32e2e8fa56c1789b7371b505e308e9412c"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2253_f.pal.png",
+      "bytes": 520,
+      "sha256": "86474877e600f05c492dd9b5e572921140921b8c80c8f6e06668c1f487bdaefa"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2253_f.png",
+      "bytes": 26237,
+      "sha256": "45155b60b4a31b1f06436add8f2c9ecc33668d16e4f7d1b3a8ae7e10f5c11079"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2253_m.json",
+      "bytes": 10312,
+      "sha256": "f504d0b1d0664e262e04fe91fb5fe694bacef62eaedd54c92e4347fb125ce019"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2253_m.pal.png",
+      "bytes": 524,
+      "sha256": "f965918a836f90b73bb5281c9f95066604c53e4c92e374893425a3a6085a9ec5"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2253_m.png",
+      "bytes": 28879,
+      "sha256": "312d2fb0a26d8f06101643e165eb6bce021941033c31bf0851877b4de35faa6c"
+    },
+    {
       "path": "web/assets/parts/equip/acc_2254_f.json",
       "bytes": 10457,
       "sha256": "d4d70e1f4591c86a10235cf282d2e37fea145b9e7bb142859ad374ec43d2b026"
@@ -27696,6 +28091,36 @@
       "sha256": "0535b2f2e329558b1a1d30b8a16bcb013810cf7abd7b783069ca649ad4f43b53"
     },
     {
+      "path": "web/assets/parts/equip/acc_2265_f.json",
+      "bytes": 8279,
+      "sha256": "317a2dac71bfb198495fc803d2aaae09547b7ec682b4c425bff63e61b626fa90"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2265_f.pal.png",
+      "bytes": 637,
+      "sha256": "3dc10d870d233acd7fa2dde39119d0768b526bfcce16a02cdc24cf4959d3e564"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2265_f.png",
+      "bytes": 918,
+      "sha256": "914361fe174c7e2697a2e6c0715a8e6f7209ccbc14c21b8b8a50adbf231529b3"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2265_m.json",
+      "bytes": 8079,
+      "sha256": "4cce829f339ac94602ad91bfba400deca8a3da09c165c276deb2e7bb51ee1cac"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2265_m.pal.png",
+      "bytes": 637,
+      "sha256": "3dc10d870d233acd7fa2dde39119d0768b526bfcce16a02cdc24cf4959d3e564"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2265_m.png",
+      "bytes": 871,
+      "sha256": "60ae7eb27033ab962cab10e07cea3bdac1334957fc6b4fe98dc49aff1aa53cce"
+    },
+    {
       "path": "web/assets/parts/equip/acc_2266_f.json",
       "bytes": 7997,
       "sha256": "a7a3a0c3cde855b94322c95c37c23a289fcd6bfdc019e5f21196adffbfe106a7"
@@ -27874,6 +28299,36 @@
       "path": "web/assets/parts/equip/acc_2274_m.png",
       "bytes": 6346,
       "sha256": "69ff2dbc9a397aa47723b9d965043f2a3624267abfc488c1e8dd68bd9c80ba68"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2276_f.json",
+      "bytes": 8431,
+      "sha256": "f654972bad6e92d76652e11749b9e8956611c42233d56d5b8c3e95c4d96d07c3"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2276_f.pal.png",
+      "bytes": 637,
+      "sha256": "3dc10d870d233acd7fa2dde39119d0768b526bfcce16a02cdc24cf4959d3e564"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2276_f.png",
+      "bytes": 1559,
+      "sha256": "190b8b299703e556d97b43707e08635c411f4efea2adf921661ed93e66979009"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2276_m.json",
+      "bytes": 8250,
+      "sha256": "3cb9956aa1f8a4330a1a225c336395a11af1e531fd03ffd7bc9e16430058f93b"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2276_m.pal.png",
+      "bytes": 637,
+      "sha256": "3dc10d870d233acd7fa2dde39119d0768b526bfcce16a02cdc24cf4959d3e564"
+    },
+    {
+      "path": "web/assets/parts/equip/acc_2276_m.png",
+      "bytes": 1646,
+      "sha256": "dff6d2df52b4ac4714fd6550dcdb0b17cf87b69886d748c106e4038dc6d0399e"
     },
     {
       "path": "web/assets/parts/equip/acc_2277_f.json",
@@ -45131,6 +45586,16 @@
       "sha256": "36cd3166ca3b7759d91cdd14c4da365400cdb412969ca5b63612d058db34fd3d"
     },
     {
+      "path": "web/assets/sounds/argos_attack.wav",
+      "bytes": 18326,
+      "sha256": "abb654c3be46c7758b42698324163d3cd8badb32acc128a38885ff1ebe8e9b4d"
+    },
+    {
+      "path": "web/assets/sounds/argos_move.wav",
+      "bytes": 11032,
+      "sha256": "a01c4d7424c732951f28a2c07315c41eb05cb8e5ba3bd6692a70ac7489b478b9"
+    },
+    {
       "path": "web/assets/sounds/arrowstorm.wav",
       "bytes": 18828,
       "sha256": "fb5360cdd638725db127efee1008187ccca0437abb92890e86e6401ac4e622b6"
@@ -45334,6 +45799,26 @@
       "path": "web/assets/sounds/cloaking.wav",
       "bytes": 69392,
       "sha256": "341df282c76afe63d7237ba136f01bc2dc4a2a9dc62815798523acd4affc497f"
+    },
+    {
+      "path": "web/assets/sounds/coco_attack.wav",
+      "bytes": 9132,
+      "sha256": "73395132afa94a9433d055a26ab99c5f4a9cfc118e1c3a3b91b62d6fe84bc949"
+    },
+    {
+      "path": "web/assets/sounds/coco_die.wav",
+      "bytes": 6158,
+      "sha256": "c4492424c50b3f3ab933a185fc4b0e38b115b57bbe2fc8c7cfa39be38b655f8e"
+    },
+    {
+      "path": "web/assets/sounds/coco_die2.wav",
+      "bytes": 22598,
+      "sha256": "d3ad0ddfc7984b39c4ff9aa4328d1eb585b332538139c4506f1eb27da3e498e4"
+    },
+    {
+      "path": "web/assets/sounds/coco_move.wav",
+      "bytes": 4684,
+      "sha256": "d8619472b45670e84579f4d0b54381df1252fabc26d15d6dba630cb5dddfa19d"
     },
     {
       "path": "web/assets/sounds/condor_damage.wav",
@@ -45866,6 +46351,16 @@
       "sha256": "40f769faa184d2acd70f592c3d74d5dea0c13cd96dce1864be9150906409980b"
     },
     {
+      "path": "web/assets/sounds/flora_damage.wav",
+      "bytes": 11440,
+      "sha256": "7ba1d10ef627631400f60e911e04b146321882fcdf39adb41db57c57fd47c561"
+    },
+    {
+      "path": "web/assets/sounds/flora_die.wav",
+      "bytes": 31622,
+      "sha256": "20d91ae047fdbb17aafb8d046d86f3aa646c9308d9c770df14140c33eda4857d"
+    },
+    {
       "path": "web/assets/sounds/freezer_attack.wav",
       "bytes": 30596,
       "sha256": "6132cec8b3c066340120c324392f177bbcfa656c0dd41efc745effec7436ef4d"
@@ -45999,6 +46494,31 @@
       "path": "web/assets/sounds/goblin_die.wav",
       "bytes": 10560,
       "sha256": "fcaed5aa61e49bddf9bd908b1491be2431b1bcdaf52edb8e18ef358c8a3db7bf"
+    },
+    {
+      "path": "web/assets/sounds/goblin_king_attack.wav",
+      "bytes": 18038,
+      "sha256": "92d893c16f0bfd48dfe6ae4cba3e0e211f4ca06302ac36a323ba6547776b0ee3"
+    },
+    {
+      "path": "web/assets/sounds/goblin_king_damage.wav",
+      "bytes": 12114,
+      "sha256": "8d067b0384ff5091580b3b80f1fedbdce799e1c4413481b8e3852c6fc98b0fe2"
+    },
+    {
+      "path": "web/assets/sounds/goblin_king_die1.wav",
+      "bytes": 38996,
+      "sha256": "8b2c8d7b49c93f6ca3eda62bc1fda2ffecdec567a18b3b856bdde7dc2ab5d1fc"
+    },
+    {
+      "path": "web/assets/sounds/goblin_king_die2.wav",
+      "bytes": 23368,
+      "sha256": "72a4afede8a2b12c0dcd8a42353cbc5b669a602c4ff9af8f3558fc8e72876ebd"
+    },
+    {
+      "path": "web/assets/sounds/goblin_king_stand.wav",
+      "bytes": 71380,
+      "sha256": "d3d4ed091f7b77f3074f5f348fdf4e99082bf9154564e66a659b722768e1506d"
     },
     {
       "path": "web/assets/sounds/greatest_general_attack.wav",
@@ -46616,6 +47136,11 @@
       "sha256": "0290a64adcd5546fbd0baec0abbbc34dfe6c3223e2d8df9a8f1358939112b74f"
     },
     {
+      "path": "web/assets/sounds/monster_plant.wav",
+      "bytes": 9392,
+      "sha256": "f79dd581ef603c369fdf032524cddd54eaf7c0a6e3bee0609424e91abd705bb0"
+    },
+    {
       "path": "web/assets/sounds/monster_poring.wav",
       "bytes": 16336,
       "sha256": "bdc3e5bc1331ef233ccf8753bce0f5ac0120d6fd75ffea9e1d772ef4970a525f"
@@ -46906,6 +47431,26 @@
       "sha256": "391d56a351182cde710f5d4c618701d689e0a481b3a0027dac07d04b87b58854"
     },
     {
+      "path": "web/assets/sounds/petit__move.wav",
+      "bytes": 19568,
+      "sha256": "78a95b30d9b27be39d9ae1eb80bce9734313c9a8649fb2c73c01d61faf1e58be"
+    },
+    {
+      "path": "web/assets/sounds/petit_attack.wav",
+      "bytes": 10736,
+      "sha256": "50e283a0c80f67ccaae8e96215904de3e18bd15290e8fc29b9c5b6c41a3406cb"
+    },
+    {
+      "path": "web/assets/sounds/petit_die.wav",
+      "bytes": 18686,
+      "sha256": "b8385814d56baec8655439970297f7f199d6d66067c35210107f56b1b51f8c99"
+    },
+    {
+      "path": "web/assets/sounds/petit_move.wav",
+      "bytes": 4362,
+      "sha256": "6824428d9974992195ed9bba0ca512779c168139aab0f694ff6658abd9eb70a2"
+    },
+    {
       "path": "web/assets/sounds/phen_attack.wav",
       "bytes": 8304,
       "sha256": "ad875a21d5d90a3e64958d033efa9fe3b13c12b046bb5f8d6b3cb8ded9994289"
@@ -47174,6 +47719,16 @@
       "path": "web/assets/sounds/spring_rabbit_die.wav",
       "bytes": 22972,
       "sha256": "b99c1983519d2e4b335d48e9621e9be5f9d8063c3655f9fd55dd53b19328e3ab"
+    },
+    {
+      "path": "web/assets/sounds/steam_goblin_move.wav",
+      "bytes": 66604,
+      "sha256": "5cdbe809a481686505cfe20b11dae84c5525e122a11ea9f0176982ad203d92f5"
+    },
+    {
+      "path": "web/assets/sounds/steam_goblin_stand.wav",
+      "bytes": 19976,
+      "sha256": "8b3e43dab4c0525dee33336e14066c61509263a69c6c800ca59147527c918075"
     },
     {
       "path": "web/assets/sounds/sting_attack.wav",
@@ -47621,6 +48176,16 @@
       "sha256": "2a357928e023c846330fe985689e24f4f1f902ac7b6d0f9e64dad571c3cbf871"
     },
     {
+      "path": "web/assets/sprites/argos.json",
+      "bytes": 7756,
+      "sha256": "1050304a83d4d9780741e627d8db847a05d8f91a457411a06295e2c35b63157e"
+    },
+    {
+      "path": "web/assets/sprites/argos.png",
+      "bytes": 140176,
+      "sha256": "ea76e79f04b586ba4d35ded90eeb250e649a25cedb292043f9ef497b372789e3"
+    },
+    {
       "path": "web/assets/sprites/assulter.json",
       "bytes": 6242,
       "sha256": "cebc69aba9c78c39447484771f534d809cb546b6fdacc882b12f14108eead179"
@@ -47829,6 +48394,16 @@
       "path": "web/assets/sprites/chung_e.png",
       "bytes": 204863,
       "sha256": "594439447fae3172cb199e345f1ff3944bee4013abdb41efb52c4edc2b37b9f5"
+    },
+    {
+      "path": "web/assets/sprites/coco.json",
+      "bytes": 9407,
+      "sha256": "7989e285f438fa87d103558c4db87134bc622fb25d0b7ad0e17802d5fecdff87"
+    },
+    {
+      "path": "web/assets/sprites/coco.png",
+      "bytes": 47219,
+      "sha256": "d5d49d702d7a701dd0ef9068e53f7ebb12b54328ade843e9457af91e073de321"
     },
     {
       "path": "web/assets/sprites/condor.json",
@@ -48159,6 +48734,16 @@
       "path": "web/assets/sprites/familiar_pet.png",
       "bytes": 4768,
       "sha256": "d1e5ebe922a3cfff808eec1cd37687e54a58d090aaf82822224eda4b6cfc2b45"
+    },
+    {
+      "path": "web/assets/sprites/flora.json",
+      "bytes": 6153,
+      "sha256": "1d308d3ba4bd567d9f0235533dd640a882114caee821fc1c156e2167f9897fe9"
+    },
+    {
+      "path": "web/assets/sprites/flora.png",
+      "bytes": 93229,
+      "sha256": "70017f9c2c4e7cfb86ece5946542053f33dc73158a2ebe1cc61dcd8ba9ea90a5"
     },
     {
       "path": "web/assets/sprites/freezer.json",
@@ -48601,6 +49186,46 @@
       "sha256": "4f844a88cc356074f98b6564d53d084f1fab374c7d129472fe06081e11aaae17"
     },
     {
+      "path": "web/assets/sprites/goblin_2.json",
+      "bytes": 6659,
+      "sha256": "53bd2d263cbe514bae1eabfaccfdde0a1367aa52577122f005d0eb189f6da96a"
+    },
+    {
+      "path": "web/assets/sprites/goblin_2.png",
+      "bytes": 68356,
+      "sha256": "51aa1a0c232abaaaac0a589f1ad349f81ae42723cb5649c2e0a9e2f667152d03"
+    },
+    {
+      "path": "web/assets/sprites/goblin_3.json",
+      "bytes": 6621,
+      "sha256": "df95988392f4ebe22064e475fa36362a8f6605f1055991e8efee6caa40aead11"
+    },
+    {
+      "path": "web/assets/sprites/goblin_3.png",
+      "bytes": 73783,
+      "sha256": "49932311adda16b378928409760b25fd2cae8fd20d03ba81963018b68c8a9f8e"
+    },
+    {
+      "path": "web/assets/sprites/goblin_4.json",
+      "bytes": 6587,
+      "sha256": "ca2c093b8cdbc0057588fb7e50b428f14f9e02601472f6e56082969f00a1a4f0"
+    },
+    {
+      "path": "web/assets/sprites/goblin_4.png",
+      "bytes": 96737,
+      "sha256": "c7bf8ac84ae5ab95e2c71bcd49507d9a1e4527e64d5a874acd2b1fa7e80628e6"
+    },
+    {
+      "path": "web/assets/sprites/goblin_5.json",
+      "bytes": 6620,
+      "sha256": "b7c59dc9b4f079117ce1e3aa1612805bd44eee1c87588426f70a31a114ca3a42"
+    },
+    {
+      "path": "web/assets/sprites/goblin_5.png",
+      "bytes": 93749,
+      "sha256": "70e61440861a6c912b68cc08caa014f02f4f3c9e850f397a8e2581eab4d27043"
+    },
+    {
       "path": "web/assets/sprites/goblin_archer.json",
       "bytes": 6840,
       "sha256": "0751c1d53c828fceedd4e9ebf3da7dd60f662f5a90d912ddc5f2a9c94bfac857"
@@ -48609,6 +49234,16 @@
       "path": "web/assets/sprites/goblin_archer.png",
       "bytes": 136819,
       "sha256": "d1741a9baaec6c2c5864a71e2855af6bc10ac747cdbc49706347afb044dd45a9"
+    },
+    {
+      "path": "web/assets/sprites/goblin_king.json",
+      "bytes": 7996,
+      "sha256": "69c30dff5e8fb563d781b30528c1336595e77cac9c6481f971ee1ad51f2fa517"
+    },
+    {
+      "path": "web/assets/sprites/goblin_king.png",
+      "bytes": 185972,
+      "sha256": "fbe52a23da8bd172e9f63d752d3e23b85b1f93a69614b75e4c92a96d265594e2"
     },
     {
       "path": "web/assets/sprites/goblin_leader.json",
@@ -48829,6 +49464,36 @@
       "path": "web/assets/sprites/kobold.png",
       "bytes": 35477,
       "sha256": "6e40b87169498df5f48827ef477eb428d25f46e14568dfabc8af33f34facb2be"
+    },
+    {
+      "path": "web/assets/sprites/kobold_2.json",
+      "bytes": 3946,
+      "sha256": "2290edf3f6501e93ffd3aca689662e7b2ef9c0333916050360344edc6bd84ae7"
+    },
+    {
+      "path": "web/assets/sprites/kobold_2.png",
+      "bytes": 53003,
+      "sha256": "eb69605ed03695447a99195f16f328b56351bf23c9f13bac41ffa76213042b83"
+    },
+    {
+      "path": "web/assets/sprites/kobold_3.json",
+      "bytes": 4009,
+      "sha256": "4f3890d7e42095ce3c4cd27ba2a9a6ef9adb3c5d289b29976e80366a80a0a41f"
+    },
+    {
+      "path": "web/assets/sprites/kobold_3.png",
+      "bytes": 36905,
+      "sha256": "fc97133078f48c3f265182adba773591dd2ddd3454d92fddb467b4ef0123e0bd"
+    },
+    {
+      "path": "web/assets/sprites/kobold_archer.json",
+      "bytes": 8555,
+      "sha256": "648c6a4eefa3c4b9bbbdef15e9f4adf4cf2b58626d70e465ce3739700205e00e"
+    },
+    {
+      "path": "web/assets/sprites/kobold_archer.png",
+      "bytes": 63730,
+      "sha256": "743f67f8136ee626c39b805e17e1dd15d4a0c9f57bce9b7ce0351c8f1b2d4155"
     },
     {
       "path": "web/assets/sprites/kobold_leader.json",
@@ -49641,6 +50306,26 @@
       "sha256": "e559eaac44ab5d38e1ceb5065884ac9427a1bbd9270af2eccbba7c482daa9419"
     },
     {
+      "path": "web/assets/sprites/petite.json",
+      "bytes": 4411,
+      "sha256": "1a1ff821206b8de821035095c8598b83afdb71f1aab72a905821b9b7cf77e305"
+    },
+    {
+      "path": "web/assets/sprites/petite.png",
+      "bytes": 27202,
+      "sha256": "e85323fd9acb77f69328416687d7d8153667bbfdad8d56d81f2e8dcd1fe7da14"
+    },
+    {
+      "path": "web/assets/sprites/petite_sky.json",
+      "bytes": 6286,
+      "sha256": "b7943ef3f922566fd297ad8b49fe2ff9372d43ac69a69b169a49c56258361d71"
+    },
+    {
+      "path": "web/assets/sprites/petite_sky.png",
+      "bytes": 36182,
+      "sha256": "362cb09b586a8aa48e27408a9aa4cc8cecc7b3a0b854b34199eb614140a44de4"
+    },
+    {
       "path": "web/assets/sprites/phen.json",
       "bytes": 8008,
       "sha256": "c8c42fbf782ec80763749a56f299d16f4cb0ea82aa864b2c541e59e8438da2f7"
@@ -50111,6 +50796,16 @@
       "sha256": "5f9ba8eff5776c74e9a32aa2ca314a63007d00ceec09990f2ec51679400880bc"
     },
     {
+      "path": "web/assets/sprites/steam_goblin.json",
+      "bytes": 14702,
+      "sha256": "a5f43f9b4eb9e83347576937b7bf08fb3534df1489e79eef1c4275c6dabb5753"
+    },
+    {
+      "path": "web/assets/sprites/steam_goblin.png",
+      "bytes": 683896,
+      "sha256": "927a77c36fca7df58c59ef3ea9d69ea9ad424eecf35c7539ec69c219d256c823"
+    },
+    {
       "path": "web/assets/sprites/sting.json",
       "bytes": 5370,
       "sha256": "e8347d9605b3a40650e82a8886685fa2caa8f43b66eddc1f817ebf143e83ead2"
@@ -50494,6 +51189,11 @@
       "path": "web/assets/stages/glast_heim.jpg",
       "bytes": 538047,
       "sha256": "3e35140e7c279b67f34d052854e92a3752f05bab69165114e3319eb83999afcb"
+    },
+    {
+      "path": "web/assets/stages/goblin_throne.jpg",
+      "bytes": 327368,
+      "sha256": "4d8bebd0f7c9b777616592e3556190c169644d9da379350e6ea1c001bb2a08e1"
     },
     {
       "path": "web/assets/stages/louyang.jpg",
@@ -54072,8 +54772,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1392805,
-      "sha256": "60434da6b7e244d4174079b234ce1de74f7ed2c60a20633b72ad50f26e668cdc"
+      "bytes": 1394672,
+      "sha256": "adfba5985d2905bcf109db02f38ecbd722a5316950678661ef23debd352c98d5"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -54082,8 +54782,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2829590,
-      "sha256": "16908613ae9d47a893665bd3a30991807146159120a5053ed361f5296c6e231d"
+      "bytes": 2837860,
+      "sha256": "c9607d0f75c6e519950a03526c786b798fd0e893d0db4192d5db044750d7d6b3"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -54361,6 +55061,11 @@
       "sha256": "f3160b1e7ffe1e9b5c32a9858c8624461f24c093a6c0c84585fb4febbfd4c726"
     },
     {
+      "path": "web/offline/goblin-throne.js",
+      "bytes": 43504,
+      "sha256": "94d1684c4c1d65d30cbfa4c24b2fb6a3b737cf434748b5e2cf3e4e369cab20d2"
+    },
+    {
       "path": "web/offline/landscape.css",
       "bytes": 7361,
       "sha256": "2747a1ecbe77d4666f246356af6f53b84184c0d76c59f0d81a3b551171e78e61"
@@ -54392,8 +55097,8 @@
     },
     {
       "path": "web/offline/locales/zh-TW-manifest.json",
-      "bytes": 25903,
-      "sha256": "caa63cbf3e0e9932a9a583665d81aaa55177e254455c215c204cc4a43a114287"
+      "bytes": 26708,
+      "sha256": "7695de3298b20f2cf09f2cabbc0f782c28e8e27b8f3d8f80b982e1c64f4be985"
     },
     {
       "path": "web/offline/locales/zh-TW-resources.json",

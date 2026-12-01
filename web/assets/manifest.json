@@ -294,7 +294,21 @@
     "mysteltainn": "sprites/mysteltainn.json",
     "bloody_knight": "sprites/bloody_knight.json",
     "thara_frog": "sprites/thara_frog.json",
-    "pest": "sprites/pest.json"
+    "pest": "sprites/pest.json",
+    "coco": "sprites/coco.json",
+    "petite": "sprites/petite.json",
+    "petite_sky": "sprites/petite_sky.json",
+    "flora": "sprites/flora.json",
+    "argos": "sprites/argos.json",
+    "goblin_2": "sprites/goblin_2.json",
+    "goblin_3": "sprites/goblin_3.json",
+    "goblin_4": "sprites/goblin_4.json",
+    "goblin_5": "sprites/goblin_5.json",
+    "steam_goblin": "sprites/steam_goblin.json",
+    "goblin_king": "sprites/goblin_king.json",
+    "kobold_2": "sprites/kobold_2.json",
+    "kobold_3": "sprites/kobold_3.json",
+    "kobold_archer": "sprites/kobold_archer.json"
   },
   "icons": {
     "job_knight": "icons/job_knight.png",
@@ -2321,7 +2335,27 @@
     "khalitzburg_attack": "sounds/khalitzburg_attack.wav",
     "_attack_dagger": "sounds/_attack_dagger.wav",
     "anolian_die": "sounds/anolian_die.wav",
-    "sting_attack": "sounds/sting_attack.wav"
+    "sting_attack": "sounds/sting_attack.wav",
+    "argos_move": "sounds/argos_move.wav",
+    "argos_attack": "sounds/argos_attack.wav",
+    "coco_move": "sounds/coco_move.wav",
+    "coco_attack": "sounds/coco_attack.wav",
+    "coco_die2": "sounds/coco_die2.wav",
+    "coco_die": "sounds/coco_die.wav",
+    "flora_damage": "sounds/flora_damage.wav",
+    "monster_plant": "sounds/monster_plant.wav",
+    "flora_die": "sounds/flora_die.wav",
+    "goblin_king_stand": "sounds/goblin_king_stand.wav",
+    "goblin_king_attack": "sounds/goblin_king_attack.wav",
+    "goblin_king_damage": "sounds/goblin_king_damage.wav",
+    "goblin_king_die1": "sounds/goblin_king_die1.wav",
+    "goblin_king_die2": "sounds/goblin_king_die2.wav",
+    "petit_move": "sounds/petit_move.wav",
+    "petit_attack": "sounds/petit_attack.wav",
+    "petit_die": "sounds/petit_die.wav",
+    "petit__move": "sounds/petit__move.wav",
+    "steam_goblin_stand": "sounds/steam_goblin_stand.wav",
+    "steam_goblin_move": "sounds/steam_goblin_move.wav"
   },
   "bgm": {
     "field": "bgm/field.mp3",
@@ -2341,7 +2375,8 @@
     "pyramid": "bgm/pyramid.mp3",
     "xmas": "bgm/xmas.mp3",
     "turtle_island": "bgm/turtle_island.mp3",
-    "glast_heim": "bgm/glast_heim.mp3"
+    "glast_heim": "bgm/glast_heim.mp3",
+    "geffen": "bgm/geffen.mp3"
   },
   "maps": {
     "prt_fild08": "maps/prt_fild08/map.json",
@@ -2361,7 +2396,8 @@
     "prt_maze02": "maps/prt_maze02/map.json",
     "xmas": "maps/xmas/map.json",
     "tur_dun04": "maps/tur_dun04/map.json",
-    "gl_chyard": "maps/gl_chyard/map.json"
+    "gl_chyard": "maps/gl_chyard/map.json",
+    "goblin_pit": "maps/goblin_pit/map.json"
   },
   "characters": {
     "bodies": {
@@ -14124,6 +14160,137 @@
         "防禦力 3。質地輕薄的圍巾，可鑲嵌一張披肩卡片。"
       ]
     },
+    "2402": {
+      "name": "Sandals",
+      "slots": 1,
+      "icon": "items/2402.png",
+      "description": [
+        "Cute, feminine shoes that are a part of the standard schoolgirl's uniform.",
+        "Fortunately, these are unisex.",
+        "_______________________",
+        "Type: Shoes",
+        "Defense: 5",
+        "Weight: 20",
+        "Armor Level: 1",
+        "_______________________",
+        "Requirement: None"
+      ],
+      "art": "items/2402_art.png"
+    },
+    "2502": {
+      "name": "Hood",
+      "slots": 1,
+      "icon": "items/2502.png",
+      "description": [
+        "A simple, soft garment that covers the head and neck.",
+        "_______________________",
+        "Type: Garment",
+        "Defense: 4",
+        "Weight: 20",
+        "Armor Level: 1",
+        "_______________________",
+        "Requirement: None"
+      ],
+      "art": "items/2502_art.png"
+    },
+    "2253": {
+      "name": "Sunflower",
+      "slots": 0,
+      "icon": "items/2253.png",
+      "description": [
+        "Peculiar headgear designed to look like a sunflower.",
+        "_______________________",
+        "Decreases damage taken from Insect race by 10%.",
+        "_______________________",
+        "Type: Headgear",
+        "Defense: 1",
+        "Position: Upper",
+        "Weight: 10",
+        "Armor Level: 1",
+        "Refineable: No",
+        "_______________________",
+        "Requirement: None"
+      ],
+      "art": "items/2253_art.png"
+    },
+    "1508": {
+      "name": "Smasher",
+      "slots": 3,
+      "icon": "items/1508.png",
+      "description": [
+        "Basically a big hammer with spikes, this mace is excellent for breaking all sorts of things.",
+        "_______________________",
+        "Type: Mace",
+        "Attack: 54",
+        "Weight: 100",
+        "Weapon Level: 2",
+        "_______________________",
+        "Requirement:",
+        "Base Level 14",
+        "Novice, Swordsman, Acolyte and Merchant"
+      ],
+      "art": "items/1508_art.png"
+    },
+    "1416": {
+      "name": "Tjungkuletti",
+      "slots": 0,
+      "icon": "items/1416.png",
+      "description": [
+        "A spear with the power to drain the souls of enemies it has defeated.",
+        "_______________________",
+        "Regains 1 SP with each attack and 5 SP each time an enemy is killed.",
+        "_______________________",
+        "Type: One-Handed Spear",
+        "Attack: 100",
+        "Weight: 100",
+        "Weapon Level: 4",
+        "Can be enchanted by:",
+        "<NAVI>[Mayomayo]<INFO>malangdo,213,167,0,100,0,0</INFO></NAVI>",
+        "_______________________",
+        "Requirement:",
+        "Base Level 48",
+        "Swordman classes"
+      ],
+      "art": "items/1416_art.png"
+    },
+    "2276": {
+      "name": "Eagle Eyes",
+      "slots": 0,
+      "icon": "items/2276.png",
+      "description": [
+        "A pair of glasses with lenses that are angled up and outward.",
+        "_______________________",
+        "Type: Headgear",
+        "Defense: 2",
+        "Position: Middle",
+        "Weight: 10",
+        "Armor Level: 1",
+        "Refineable: No",
+        "_______________________",
+        "Requirement: None"
+      ],
+      "art": "items/2276_art.png"
+    },
+    "2265": {
+      "name": "Gangster Mask",
+      "slots": 0,
+      "icon": "items/2265.png",
+      "description": [
+        "This mask marked with an \\\"X\\\" is a popular fashion item for bonafide street toughs.",
+        "_______________________",
+        "Increases resistance against Silence status by 15%.",
+        "_______________________",
+        "Type: Headgear",
+        "Defense: 0",
+        "Position: Lower",
+        "Weight: 10",
+        "Armor Level: 1",
+        "Refineable: No",
+        "_______________________",
+        "Requirement: None"
+      ],
+      "art": "items/2265_art.png"
+    },
     "1720": {
       "name": "Rudra Bow",
       "slots": 0,
@@ -15936,6 +16103,131 @@
       "description": [
         "命中時有 3% 機率擊暈敵人。"
       ]
+    },
+    "4041": {
+      "name": "Coco Card",
+      "image": "cards/4041.png",
+      "description": [
+        "DEF +1",
+        "_______________________",
+        "Increases resistance against Sleep status by 20%.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Headgear",
+        "Weight: 1"
+      ]
+    },
+    "4118": {
+      "name": "Earth Petite Card",
+      "image": "cards/4118.png",
+      "description": [
+        "Increases Physical Damage against enemies of Dragon race by 20%.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Weapon",
+        "Weight: 1"
+      ]
+    },
+    "4120": {
+      "name": "Sky Petite Card",
+      "image": "cards/4120.png",
+      "description": [
+        "Decreases damage taken from Dragon race by 30%.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Shield",
+        "Weight: 1"
+      ]
+    },
+    "4080": {
+      "name": "Flora Card",
+      "image": "cards/4080.png",
+      "description": [
+        "Increases Physical Damage against enemies of Fish race by 20%.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Weapon",
+        "Weight: 1"
+      ]
+    },
+    "4075": {
+      "name": "Argos Card",
+      "image": "cards/4075.png",
+      "description": [
+        "DEF +1",
+        "_______________________",
+        "Increases resistance against Stone Curse status by 20%.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Shield",
+        "Weight: 1"
+      ]
+    },
+    "4292": {
+      "name": "Kobold Archer Card",
+      "image": "cards/4292.png",
+      "description": [
+        "Increases Critical Damage by 10%.",
+        "Critical +7 when attacking Plant monster.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Weapon",
+        "Weight: 1"
+      ]
+    },
+    "4156": {
+      "name": "Goblin Steamrider Card",
+      "image": "cards/4156.png",
+      "description": [
+        "Increases Critical Damage by 10%.",
+        "Critical +7 when attacking Formless monster.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Weapon",
+        "Weight: 1"
+      ]
+    },
+    "300297": {
+      "name": "Goblin King Card",
+      "image": "cards/300297.png",
+      "description": [
+        "ATK +10%",
+        "_______________________",
+        "Increases Physical Damage against monsters of Brute race by 35%.",
+        "Increases Damage taken from monsters of Brute race by 10%.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Shoes",
+        "Weight: 1"
+      ]
+    },
+    "95061": {
+      "name": "Goblin Card I",
+      "image": "cards/4060.png"
+    },
+    "95062": {
+      "name": "Goblin Card II",
+      "image": "cards/4060.png"
+    },
+    "95063": {
+      "name": "Goblin Card III",
+      "image": "cards/4060.png"
+    },
+    "95064": {
+      "name": "Goblin Card IV",
+      "image": "cards/4060.png"
+    },
+    "95065": {
+      "name": "Goblin Card V",
+      "image": "cards/4060.png"
+    },
+    "95092": {
+      "name": "Kobold Card II",
+      "image": "cards/4091.png"
+    },
+    "95093": {
+      "name": "Kobold Card III",
+      "image": "cards/4091.png"
     }
   },
   "equipment": {
@@ -16560,6 +16852,18 @@
         "m": "parts/equip/acc_2259_m.json",
         "f": "parts/equip/acc_2259_f.json"
       },
+      "2265": {
+        "m": "parts/equip/acc_2265_m.json",
+        "f": "parts/equip/acc_2265_f.json"
+      },
+      "2276": {
+        "m": "parts/equip/acc_2276_m.json",
+        "f": "parts/equip/acc_2276_f.json"
+      },
+      "2253": {
+        "m": "parts/equip/acc_2253_m.json",
+        "f": "parts/equip/acc_2253_f.json"
+      },
       "5022": {
         "m": "parts/equip/pc_head_m_5022.json",
         "f": "parts/equip/pc_head_f_5022.json"
@@ -16619,7 +16923,9 @@
           "39004": "parts/equip/wpn_swordsman_m_1220.json",
           "39007": "parts/equip/wpn_swordsman_m_axe.json",
           "39010": "parts/equip/wpn_swordsman_m_spear.json",
-          "39011": "parts/equip/wpn_swordsman_m_2hspear.json"
+          "39011": "parts/equip/wpn_swordsman_m_2hspear.json",
+          "1416": "parts/equip/wpn_swordsman_m_spear.json",
+          "1508": "parts/equip/wpn_swordsman_m_mace.json"
         },
         "f": {
           "1101": "parts/equip/wpn_swordsman_f_sword.json",
@@ -16673,7 +16979,9 @@
           "39004": "parts/equip/wpn_swordsman_f_1220.json",
           "39007": "parts/equip/wpn_swordsman_f_axe.json",
           "39010": "parts/equip/wpn_swordsman_f_spear.json",
-          "39011": "parts/equip/wpn_swordsman_f_2hspear.json"
+          "39011": "parts/equip/wpn_swordsman_f_2hspear.json",
+          "1416": "parts/equip/wpn_swordsman_f_spear.json",
+          "1508": "parts/equip/wpn_swordsman_f_mace.json"
         }
       },
       "knight": {
@@ -16729,7 +17037,9 @@
           "39004": "parts/equip/wpn_knight_m_1220.json",
           "39007": "parts/equip/wpn_knight_m_axe.json",
           "39010": "parts/equip/wpn_knight_m_spear.json",
-          "39011": "parts/equip/wpn_knight_m_2hspear.json"
+          "39011": "parts/equip/wpn_knight_m_2hspear.json",
+          "1416": "parts/equip/wpn_knight_m_spear.json",
+          "1508": "parts/equip/wpn_knight_m_mace.json"
         },
         "f": {
           "1101": "parts/equip/wpn_knight_f_sword.json",
@@ -16783,7 +17093,9 @@
           "39004": "parts/equip/wpn_knight_f_1220.json",
           "39007": "parts/equip/wpn_knight_f_axe.json",
           "39010": "parts/equip/wpn_knight_f_spear.json",
-          "39011": "parts/equip/wpn_knight_f_2hspear.json"
+          "39011": "parts/equip/wpn_knight_f_2hspear.json",
+          "1416": "parts/equip/wpn_knight_f_spear.json",
+          "1508": "parts/equip/wpn_knight_f_mace.json"
         }
       },
       "knight_peco": {
@@ -16839,7 +17151,9 @@
           "39004": "parts/equip/wpn_knight_peco_m_1220.json",
           "39007": "parts/equip/wpn_knight_peco_m_axe.json",
           "39010": "parts/equip/wpn_knight_peco_m_spear.json",
-          "39011": "parts/equip/wpn_knight_peco_m_2hspear.json"
+          "39011": "parts/equip/wpn_knight_peco_m_2hspear.json",
+          "1416": "parts/equip/wpn_knight_peco_m_spear.json",
+          "1508": "parts/equip/wpn_knight_peco_m_mace.json"
         },
         "f": {
           "1101": "parts/equip/wpn_knight_peco_f_sword.json",
@@ -16893,7 +17207,9 @@
           "39004": "parts/equip/wpn_knight_peco_f_1220.json",
           "39007": "parts/equip/wpn_knight_peco_f_axe.json",
           "39010": "parts/equip/wpn_knight_peco_f_spear.json",
-          "39011": "parts/equip/wpn_knight_peco_f_2hspear.json"
+          "39011": "parts/equip/wpn_knight_peco_f_2hspear.json",
+          "1416": "parts/equip/wpn_knight_peco_f_spear.json",
+          "1508": "parts/equip/wpn_knight_peco_f_mace.json"
         }
       },
       "crusader": {
@@ -16949,7 +17265,9 @@
           "39004": "parts/equip/wpn_crusader_m_1220.json",
           "39007": "parts/equip/wpn_crusader_m_axe.json",
           "39010": "parts/equip/wpn_crusader_m_spear.json",
-          "39011": "parts/equip/wpn_crusader_m_2hspear.json"
+          "39011": "parts/equip/wpn_crusader_m_2hspear.json",
+          "1416": "parts/equip/wpn_crusader_m_spear.json",
+          "1508": "parts/equip/wpn_crusader_m_mace.json"
         },
         "f": {
           "1101": "parts/equip/wpn_crusader_f_sword.json",
@@ -17003,7 +17321,9 @@
           "39004": "parts/equip/wpn_crusader_f_1220.json",
           "39007": "parts/equip/wpn_crusader_f_axe.json",
           "39010": "parts/equip/wpn_crusader_f_spear.json",
-          "39011": "parts/equip/wpn_crusader_f_2hspear.json"
+          "39011": "parts/equip/wpn_crusader_f_2hspear.json",
+          "1416": "parts/equip/wpn_crusader_f_spear.json",
+          "1508": "parts/equip/wpn_crusader_f_mace.json"
         }
       },
       "crusader_peco": {
@@ -17059,7 +17379,9 @@
           "39004": "parts/equip/wpn_crusader_peco_m_1220.json",
           "39007": "parts/equip/wpn_crusader_peco_m_axe.json",
           "39010": "parts/equip/wpn_crusader_peco_m_spear.json",
-          "39011": "parts/equip/wpn_crusader_peco_m_2hspear.json"
+          "39011": "parts/equip/wpn_crusader_peco_m_2hspear.json",
+          "1416": "parts/equip/wpn_crusader_peco_m_spear.json",
+          "1508": "parts/equip/wpn_crusader_peco_m_mace.json"
         },
         "f": {
           "1101": "parts/equip/wpn_crusader_peco_f_sword.json",
@@ -17113,7 +17435,9 @@
           "39004": "parts/equip/wpn_crusader_peco_f_1220.json",
           "39007": "parts/equip/wpn_crusader_peco_f_axe.json",
           "39010": "parts/equip/wpn_crusader_peco_f_spear.json",
-          "39011": "parts/equip/wpn_crusader_peco_f_2hspear.json"
+          "39011": "parts/equip/wpn_crusader_peco_f_2hspear.json",
+          "1416": "parts/equip/wpn_crusader_peco_f_spear.json",
+          "1508": "parts/equip/wpn_crusader_peco_f_mace.json"
         }
       },
       "merchant": {
@@ -17164,7 +17488,8 @@
           "39008": "parts/equip/wpn_merchant_m_2haxe.json",
           "39009": "parts/equip/wpn_merchant_m_2haxe.json",
           "39012": "parts/equip/wpn_merchant_m_mace.json",
-          "39013": "parts/equip/wpn_merchant_m_mace.json"
+          "39013": "parts/equip/wpn_merchant_m_mace.json",
+          "1508": "parts/equip/wpn_merchant_m_mace.json"
         },
         "f": {
           "1104": "parts/equip/wpn_merchant_f_sword.json",
@@ -17213,7 +17538,8 @@
           "39008": "parts/equip/wpn_merchant_f_2haxe.json",
           "39009": "parts/equip/wpn_merchant_f_2haxe.json",
           "39012": "parts/equip/wpn_merchant_f_mace.json",
-          "39013": "parts/equip/wpn_merchant_f_mace.json"
+          "39013": "parts/equip/wpn_merchant_f_mace.json",
+          "1508": "parts/equip/wpn_merchant_f_mace.json"
         }
       },
       "thief": {
@@ -17550,7 +17876,8 @@
           "39008": "parts/equip/wpn_blacksmith_m_2haxe.json",
           "39009": "parts/equip/wpn_blacksmith_m_2haxe.json",
           "39012": "parts/equip/wpn_blacksmith_m_mace.json",
-          "39013": "parts/equip/wpn_blacksmith_m_mace.json"
+          "39013": "parts/equip/wpn_blacksmith_m_mace.json",
+          "1508": "parts/equip/wpn_blacksmith_m_mace.json"
         },
         "f": {
           "1104": "parts/equip/wpn_blacksmith_f_sword.json",
@@ -17599,7 +17926,8 @@
           "39008": "parts/equip/wpn_blacksmith_f_2haxe.json",
           "39009": "parts/equip/wpn_blacksmith_f_2haxe.json",
           "39012": "parts/equip/wpn_blacksmith_f_mace.json",
-          "39013": "parts/equip/wpn_blacksmith_f_mace.json"
+          "39013": "parts/equip/wpn_blacksmith_f_mace.json",
+          "1508": "parts/equip/wpn_blacksmith_f_mace.json"
         }
       },
       "alchemist": {
@@ -17650,7 +17978,8 @@
           "39008": "parts/equip/wpn_alchemist_m_2haxe.json",
           "39009": "parts/equip/wpn_alchemist_m_2haxe.json",
           "39012": "parts/equip/wpn_alchemist_m_mace.json",
-          "39013": "parts/equip/wpn_alchemist_m_mace.json"
+          "39013": "parts/equip/wpn_alchemist_m_mace.json",
+          "1508": "parts/equip/wpn_alchemist_m_mace.json"
         },
         "f": {
           "1104": "parts/equip/wpn_alchemist_f_sword.json",
@@ -17699,7 +18028,8 @@
           "39008": "parts/equip/wpn_alchemist_f_2haxe.json",
           "39009": "parts/equip/wpn_alchemist_f_2haxe.json",
           "39012": "parts/equip/wpn_alchemist_f_mace.json",
-          "39013": "parts/equip/wpn_alchemist_f_mace.json"
+          "39013": "parts/equip/wpn_alchemist_f_mace.json",
+          "1508": "parts/equip/wpn_alchemist_f_mace.json"
         }
       },
       "ninja": {
@@ -18111,7 +18441,8 @@
           "39012": "parts/equip/wpn_acolyte_m_mace.json",
           "39013": "parts/equip/wpn_acolyte_m_mace.json",
           "39016": "parts/equip/wpn_acolyte_m_rod.json",
-          "39017": "parts/equip/wpn_acolyte_m_rod.json"
+          "39017": "parts/equip/wpn_acolyte_m_rod.json",
+          "1508": "parts/equip/wpn_acolyte_m_mace.json"
         },
         "f": {
           "1501": "parts/equip/wpn_acolyte_f_mace.json",
@@ -18141,7 +18472,8 @@
           "39012": "parts/equip/wpn_acolyte_f_mace.json",
           "39013": "parts/equip/wpn_acolyte_f_mace.json",
           "39016": "parts/equip/wpn_acolyte_f_rod.json",
-          "39017": "parts/equip/wpn_acolyte_f_rod.json"
+          "39017": "parts/equip/wpn_acolyte_f_rod.json",
+          "1508": "parts/equip/wpn_acolyte_f_mace.json"
         }
       },
       "priest": {
@@ -18181,7 +18513,8 @@
           "39014": "parts/equip/wpn_priest_m_1555.json",
           "39015": "parts/equip/wpn_priest_m_book.json",
           "39016": "parts/equip/wpn_priest_m_rod.json",
-          "39017": "parts/equip/wpn_priest_m_rod.json"
+          "39017": "parts/equip/wpn_priest_m_rod.json",
+          "1508": "parts/equip/wpn_priest_m_mace.json"
         },
         "f": {
           "1501": "parts/equip/wpn_priest_f_mace.json",
@@ -18219,7 +18552,8 @@
           "39014": "parts/equip/wpn_priest_f_1555.json",
           "39015": "parts/equip/wpn_priest_f_book.json",
           "39016": "parts/equip/wpn_priest_f_rod.json",
-          "39017": "parts/equip/wpn_priest_f_rod.json"
+          "39017": "parts/equip/wpn_priest_f_rod.json",
+          "1508": "parts/equip/wpn_priest_f_mace.json"
         }
       },
       "monk": {
@@ -18259,7 +18593,8 @@
           "39016": "parts/equip/wpn_monk_m_rod.json",
           "39017": "parts/equip/wpn_monk_m_rod.json",
           "39020": "parts/equip/wpn_monk_m_1809.json",
-          "39021": "parts/equip/wpn_monk_m_1803.json"
+          "39021": "parts/equip/wpn_monk_m_1803.json",
+          "1508": "parts/equip/wpn_monk_m_mace.json"
         },
         "f": {
           "1501": "parts/equip/wpn_monk_f_mace.json",
@@ -18297,7 +18632,8 @@
           "39016": "parts/equip/wpn_monk_f_rod.json",
           "39017": "parts/equip/wpn_monk_f_rod.json",
           "39020": "parts/equip/wpn_monk_f_1809.json",
-          "39021": "parts/equip/wpn_monk_f_1803.json"
+          "39021": "parts/equip/wpn_monk_f_1803.json",
+          "1508": "parts/equip/wpn_monk_f_mace.json"
         }
       },
       "soul_linker": {
@@ -20108,6 +20444,7 @@
     "tex_torch10": "fxtex/tex_torch10.png",
     "tex_torch11": "fxtex/tex_torch11.png",
     "tex_torch12": "fxtex/tex_torch12.png",
-    "tex_torch13": "fxtex/tex_torch13.png"
+    "tex_torch13": "fxtex/tex_torch13.png",
+    "tex_goblin_trident": "fxtex/tex_goblin_trident.png"
   }
 }

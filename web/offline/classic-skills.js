@@ -236,9 +236,12 @@ function bind(weapon) {
     // A projectile or zone may also carry collision/damage work. Keep its update alive.
     const frame={id:this.id,first:new WeakSet(),mask:(unenhanced(game,this)&&magicMask(this.id))||uiStages.some(k=>canPlay(s[k]))};
     const original=this.cfg;
-    // The pulse engine computes the final radius once. Its cast hook replaces the legacy halo.
+    // Use the pulse engine’s cast radius for both the beam field and the original expanding ring.
     const changes=this.id==='dissonance' && globalThis.ROClassicProcRenderer && globalThis.ROClassicProcedural?.supports(s.groundEffectId)
-      ? {cast:(_game,radius)=>{frame.songRadius=radius;},fx:()=>null}
+      ? {cast:(_game,radius)=>{frame.songRadius=radius;},
+         fx:(game,_x,_y,radius)=>{
+           if(game.fxRoom())globalThis.ROClassicProcRenderer.pulseRing(game,game.player,radius,original.halo);
+         }}
       : original&&magicConfig(this.id,game);
     let fired;
     if(changes)this.cfg={...original,...changes};

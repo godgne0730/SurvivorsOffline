@@ -5431,7 +5431,7 @@ y&&a.addFx(y),this.zones.push(zone)}}update(a,o){super.update(a,o),this.tickZone
     const mesh=new Be(geometry,material);mesh.frustumCulled=false;mesh.renderOrder=3;
     return {mesh,position};
   },
-  texture:name=>xa.fxTextures.get(name),load:url=>Vr(url),sprite:texture=>new Tt(texture),
+  pulseRing:et,texture:name=>xa.fxTextures.get(name),load:url=>Vr(url),sprite:texture=>new Tt(texture),
   sheet:(name,dir)=>new Bo(xa.sheet(name),"a"+(dir??0)),
   prepareSheet:name=>xa.sheetInfo(name)?.loaded?null:xa.loadSheets([name]),container:()=>new he,graphic:()=>new aa,
   model(game,row,ground,texture,duration){

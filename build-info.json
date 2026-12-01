@@ -1,9 +1,9 @@
 {
-  "version": "b585b5a0d62beeea1dbc",
-  "releaseVersion": "2.10.4",
-  "buildNumber": 39,
+  "version": "39d4932d99f20adc0a6c",
+  "releaseVersion": "2.10.5",
+  "buildNumber": 40,
   "fileCount": 10895,
-  "totalBytes": 345090040,
+  "totalBytes": 345090411,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11463,
-      "sha256": "f56f3b250b106c45a513b0c0de71b9edf4665dc2beb711634a4a6da419d40f64"
+      "bytes": 11783,
+      "sha256": "5fd855e9bbeefc521c14f45f1922a82c4b7677d242f1aa833c31879431901f60"
     },
     {
       "path": "app-manifest.json",
@@ -54072,8 +54072,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1392918,
-      "sha256": "d674310ba5f30bbb7427f60e140f99480f399ba2da247c293e8a7627003b1d74"
+      "bytes": 1392805,
+      "sha256": "60434da6b7e244d4174079b234ce1de74f7ed2c60a20633b72ad50f26e668cdc"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -54082,8 +54082,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2829577,
-      "sha256": "46034bf6fa9667b4d2148a719b30ba90af917b028ae9a075bb9b9021026dcd32"
+      "bytes": 2829590,
+      "sha256": "16908613ae9d47a893665bd3a30991807146159120a5053ed361f5296c6e231d"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -54352,8 +54352,8 @@
     },
     {
       "path": "web/offline/classic-skills.js",
-      "bytes": 14762,
-      "sha256": "9f24aeec8d783be71b143c13814a4218041d51ac24430724b5c8118584df0e35"
+      "bytes": 14913,
+      "sha256": "f70fbe57c8f303078ce0595c6ce9973e392a992a4b40aa41672ac9305e4ca1e3"
     },
     {
       "path": "web/offline/desktop-martial.js",

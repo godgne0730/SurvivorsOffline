@@ -2,7 +2,7 @@ import { promotedRites } from './promoted-rites.js';
 
 // Small desktop impact sprites keep the main cast readable when many talents trigger together.
 const impact = {
-  double_strafe:'str_tracking', phantasmic_arrow:'pc_pierce', detecting:'str_concentration',
+  phantasmic_arrow:'pc_pierce', detecting:'str_concentration',
   fire_pillar:'str_firehit1', frost_nova:'str_freeze', lord_of_vermilion:'str_lightning',
   grand_cross:'str_holyhit', magnus_exorcismus:'pc_holyhit', heavens_drive:'pc_earthhit',
   rush_quake:'pc_earthhit', dissonance:'str_concentration', asura_strike:'str_maemor',

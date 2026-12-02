@@ -8,7 +8,6 @@ const rules = {
   soul_strike: '返魂：存活的頭目每承受三道聖靈，便送回一枚魂印。下次施放會消耗魂印，賦予三秒 15% 減傷。',
   napalm: '念動裂隙：心靈爆破打開一處維持兩秒的裂隙。以普通攻擊命中其中的魔物，便可關閉裂隙，引爆範圍內的詛咒；每兩秒可開啟一次。',
   frost_diver: '冰鏡：瞄準無法冰凍的頭目時，改在它腳下留下冰鏡。半秒後碎冰使其緩速，並沿原施法方向在後方形成冰線。',
-  double_strafe: '後撤換矢：齊射後一秒半內，從起手位置往目標反方向後退一公尺，便會射出一支直線貫穿的回馬箭。',
   arrow_shower: '乘風：每次齊射打開一條前進風道。沿瞄準方向前進一公尺即可乘風加速兩秒，橫移不能觸發。',
   fire_arrow: '餘火：在仍存活的目標腳下留下火種。一秒後引燃仍留在火種上的魔物；每次施放最多留下一枚。',
   heal: '代禱：治癒術留下一道三秒護符。HP 低於六成時受到的第一下直接攻擊，會由護符抵消相當於一次治癒量的傷害。',
@@ -57,9 +56,9 @@ function direction(from, to) {
 function within(a,b,radius) {
   return Math.hypot(a.x-b.x,a.y-b.y)<=radius;
 }
-function movedOnAxis(player,origin,axis,sign){
+function movedForward(player,origin,axis){
   const dx=player.x-origin.x,dy=player.y-origin.y;
-  return sign*(dx*axis.x+dy*axis.y)>=60 && Math.abs(dx*axis.y-dy*axis.x)<=58;
+  return dx*axis.x+dy*axis.y>=60 && Math.abs(dx*axis.y-dy*axis.x)<=58;
 }
 function step(from, unit, distance) {
   return {x:from.x+unit.x*distance,y:from.y+unit.y*distance};
@@ -135,24 +134,12 @@ const casts={
     w.divinePrayer={until:g.time+3,value:w.eff('heal')*(1+g.stats.matk/150)};
     visual(g,'pc_impositio',g.player);
   },
-  double_strafe(g,w,p,d) {
-    const origin=point(g.player),axis=direction(origin,p),aim=point(p);
-    let released=false;
-    for(let tick=1;tick<=6;tick++)later(g,w,tick*.25,()=>{
-      if(released||!movedOnAxis(g.player,origin,axis,-1))return;
-      released=true;
-      const enemy=alive(g,p)?p:closest(g,aim,110);
-      if(!enemy)return;
-      const end=step(enemy,direction(g.player,enemy),130);
-      line(g,w,g.player,end,'pc_pierce',d*.7,'後撤換矢',{},16);
-    });
-  },
   arrow_shower(g,w,p) {
     const origin=point(g.player),axis=direction(origin,p);
     visual(g,'pc_windhit1',step(origin,axis,45));
     let used=false;
     for(let tick=1;tick<=6;tick++)later(g,w,tick*.25,()=>{
-      if(used||!movedOnAxis(g.player,origin,axis,1))return;
+      if(used||!movedForward(g.player,origin,axis))return;
       used=true;visual(g,'str_windhit2',g.player);g.addBuff('speed',.2,2,w.id);
     });
   },

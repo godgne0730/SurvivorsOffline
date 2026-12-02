@@ -1,9 +1,9 @@
 {
-  "version": "110e5669f12eaf49e686",
-  "releaseVersion": "2.19.0",
-  "buildNumber": 49,
+  "version": "64ea813079b80c6ce4c3",
+  "releaseVersion": "2.19.1",
+  "buildNumber": 50,
   "fileCount": 11275,
-  "totalBytes": 372931899,
+  "totalBytes": 372931187,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16963,
-      "sha256": "3f6e9e15bf58ec25f04db72be8781949c0d3d1b1031fa0dff9c7820ccab32d6c"
+      "bytes": 17169,
+      "sha256": "f1d5ec4bcf8e2c912f8b431ed8cb87ada2be72cf55a96783665a3947cf0bd76a"
     },
     {
       "path": "app-manifest.json",
@@ -55908,7 +55908,7 @@
     {
       "path": "web/build/main-2n_YvaNQ.js",
       "bytes": 1404359,
-      "sha256": "81709a029ab69f45e772fb3f20a9134ea01212558d83f4800fdd9fcf08fa49ec"
+      "sha256": "897049c194c131110c7b9b7da4f0914e1cffb39639f21251198858a0955a25d2"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -55917,8 +55917,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2844882,
-      "sha256": "988ce8fd31ed7fc24e6772f05814bb2387de31f59ad5d7dddedb505e777f53ce"
+      "bytes": 2844802,
+      "sha256": "54fcdf24236a176bf679f75789b51ae7a88f3136a08d4494b3320ab0ae3dd577"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -56207,8 +56207,8 @@
     },
     {
       "path": "web/offline/first-deities.js",
-      "bytes": 32272,
-      "sha256": "baf85433259c76944de90b813eaa0663aabdc1eac157525f314c1f720c20e55b"
+      "bytes": 31621,
+      "sha256": "eb7c6684c5fbad33d407fb8dfac5943201266f73e13e461fd4a550b1ee625d71"
     },
     {
       "path": "web/offline/goblin-throne.js",
@@ -56307,8 +56307,8 @@
     },
     {
       "path": "web/offline/skill-deities.md",
-      "bytes": 55300,
-      "sha256": "e3d8b05a932654210b456df44079bcbbdc491225f2406367863c3ed4f76904de"
+      "bytes": 55143,
+      "sha256": "0b5a0def65afe1f7e8e252ae00d0367f35ce751187ebeb8a719e57bb3d5234d0"
     },
     {
       "path": "web/offline/skill-glyphs/asura1.png",
@@ -56347,8 +56347,8 @@
     },
     {
       "path": "web/offline/talent-feedback.js",
-      "bytes": 1839,
-      "sha256": "30cd7d9756ddd1814d3a253554cee84ad02470d33992db316de71a056a439463"
+      "bytes": 1809,
+      "sha256": "f7d78a9c0e65167b6e8955a06f265de513dc0e533a291d192be077f278c32576"
     },
     {
       "path": "web/offline/tower-rewards.js",

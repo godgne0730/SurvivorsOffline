@@ -114,7 +114,26 @@ export function initRun(game,stage,saved){
 }
 export function saveRun(game){
  const shamans=game.enemies.filter(e=>e.rideAnchor&&!e.dead).map(e=>({id:e.def.id,pos:e.rideAnchor,hp:e.hp,max:e.maxHp,next:e.nextRitual}));
- return {...game.ride,shamans:[...(game.ride.shamans??[]),...shamans]};
+ const active=game.runItems?.skillDeity?.()?.item;
+ const rush=game.buffs?.get('basicRush'),charge=game.buffs?.get('promotedDeityCharge');
+ const snapshot={...game.ride,shamans:[...(game.ride.shamans??[]),...shamans]};
+ if(active && rush?.skill===active && rush.until>game.time && rush.stacks>0)
+   snapshot.deityBuff={skill:active,stacks:rush.stacks};
+ if(active && charge?.skill===active && charge.until>game.time && charge.value>0)
+   snapshot.deityBuff={skill:active,charges:charge.value,remaining:charge.until-game.time};
+ return snapshot;
+}
+export function restoreDeityBuff(game,saved){
+ const id=game.runItems.skillDeity()?.item;
+ if(!id || id!==saved?.skill)return;
+ if(id.startsWith('atk_')){
+   if(Number.isInteger(saved.stacks) && saved.stacks>=1 && saved.stacks<=10){
+     const step=.05+.01*(game.runItems.deityLevel(id)-1);
+     game.addBuff('basicRush',step*saved.stacks,Infinity,id,saved.stacks);
+   }
+ }else if(Number.isInteger(saved.charges) && saved.charges>0 && Number.isFinite(saved.remaining) && saved.remaining>0){
+   game.addBuff('promotedDeityCharge',saved.charges,saved.remaining,id);
+ }
 }
 export function extendedSpawn(game,enemy,hpAlreadyBoosted=false){
  if(!game.ride?.checks.includes('boss')||!enemy.def.boss)return;

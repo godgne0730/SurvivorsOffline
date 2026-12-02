@@ -1,9 +1,9 @@
 {
-  "version": "4d5cade31f85c0bc9369",
-  "releaseVersion": "2.16.0",
-  "buildNumber": 46,
-  "fileCount": 11269,
-  "totalBytes": 372764375,
+  "version": "b5d2acd2a200d63dc7bf",
+  "releaseVersion": "2.17.0",
+  "buildNumber": 47,
+  "fileCount": 11274,
+  "totalBytes": 372857219,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 14360,
-      "sha256": "837ed40eb51093e255f50d882f3f4ee527713f74ab30f3ca10450eae5577ea2f"
+      "bytes": 15774,
+      "sha256": "217393d0037ed0cf3527c30b04a13a8f35bd657bab00c9c3198dcfaa56e24799"
     },
     {
       "path": "app-manifest.json",
@@ -55907,8 +55907,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1402619,
-      "sha256": "0bb0011f7c3dbd8fb2c1001ef3c89f8dbc2effdd4ea73b6af13defc9973bd4cb"
+      "bytes": 1402898,
+      "sha256": "0ecd58834fa07594293e31205edcf3f4d8fcc40c129594b4d962cd3630824637"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -55917,8 +55917,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2841131,
-      "sha256": "4ad5b480e84e7b7ca7b993da57f29cbb87c507aec40d887cd8f9c6dad4f8441c"
+      "bytes": 2843423,
+      "sha256": "7deca1291d515c8303ae0bb30a47fe45eae9062aeadf9b3ecc2c6555deb52d29"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -55934,6 +55934,11 @@
       "path": "web/index.html",
       "bytes": 39694,
       "sha256": "4c55647412f8407813e66d5ed0e07a0bc3a64e1f13151040777b5b398c434151"
+    },
+    {
+      "path": "web/offline/basic-deities.js",
+      "bytes": 9196,
+      "sha256": "8d3b6c10ced8fac26281ef9b7fac5bdb25ca8e2f95d587a4956a4fdbcdc0bae1"
     },
     {
       "path": "web/offline/branding.css",
@@ -56201,6 +56206,11 @@
       "sha256": "14453292e5cc7cd50c4ebdb040012ef0a112ba4798e5327c131d6980f934dfea"
     },
     {
+      "path": "web/offline/first-deities.js",
+      "bytes": 17196,
+      "sha256": "8d53be2ddecef626cfe732a1ff0299f1974b74ef28b2c3a456e9a5ffebdeb0ab"
+    },
+    {
       "path": "web/offline/goblin-throne.js",
       "bytes": 43504,
       "sha256": "94d1684c4c1d65d30cbfa4c24b2fb6a3b737cf434748b5e2cf3e4e369cab20d2"
@@ -56227,8 +56237,8 @@
     },
     {
       "path": "web/offline/last-ride.js",
-      "bytes": 14869,
-      "sha256": "e307aaee9d4c96393e0a6d70d2548eb908af7730c6fca26013fbb22e455fc3c4"
+      "bytes": 15911,
+      "sha256": "f8f43da22c3355b7e3298798247193b5097377312bdc31c33fda89f0a8cd7648"
     },
     {
       "path": "web/offline/level-aura.js",
@@ -56267,8 +56277,8 @@
     },
     {
       "path": "web/offline/locales/zh-TW-ui.json",
-      "bytes": 12375,
-      "sha256": "e80ba08a97e9cfcf8e4a27b83a0b107ddda7fdadeca9763527242215d6891752"
+      "bytes": 12725,
+      "sha256": "98b89ceafdebe236175db4be82fabc426584bac1b848af25131f792660570537"
     },
     {
       "path": "web/offline/localization.css",
@@ -56284,6 +56294,21 @@
       "path": "web/offline/monster-attributes.js",
       "bytes": 13143,
       "sha256": "3506dd603cb1e20f35ef42e4f9437fb631c230b7a0f379385dc01052060111db"
+    },
+    {
+      "path": "web/offline/promoted-deities.js",
+      "bytes": 5653,
+      "sha256": "a587bfdbf118c9b96bef10c8e4899c89bee4a643c92c4d7beb107e8efef55814"
+    },
+    {
+      "path": "web/offline/promoted-rites.js",
+      "bytes": 24295,
+      "sha256": "832dd5148ab4367296c9dac93279f30d424f6f77981c874e1af79e97a2455b69"
+    },
+    {
+      "path": "web/offline/skill-deities.md",
+      "bytes": 31127,
+      "sha256": "89f5d88f3f13d98619de06931302533a5804f195b50b98d7f54eda85bb4eae28"
     },
     {
       "path": "web/offline/skill-glyphs/asura1.png",

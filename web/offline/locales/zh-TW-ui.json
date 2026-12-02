@@ -96,5 +96,7 @@
   "Su huevo cae de {m} ({where}).": "寵物蛋由{m}掉落（{where}）。",
   "En Cordial, la Cuidadora de pets de la plaza te venderá su accesorio (bonus ×{m}).": "達到「親密」後，可向廣場的寵物管理員購買專屬配件（能力加成 ×{m}）。",
   "Lo vende la Cuidadora de pets de la plaza (bonus ×{m}).": "可向廣場的寵物管理員購買（能力加成 ×{m}）。",
-  "{tier} en {n}": "達 {n} 時升為「{tier}」"
+  "{tier} en {n}": "達 {n} 時升為「{tier}」",
+  "{p}% de éxito. Si falla, la pieza se rompe y se pierde junto con sus cartas.": "成功率 {p}%。失敗時裝備、所插卡片及寶石會一起損毀。",
+  "{p}% de éxito. Si falla, {what} se rompe y se pierde con sus cartas. ¿Seguro?": "成功率 {p}%。失敗時 {what} 會連同所插卡片及寶石一起損毀。確定要精煉嗎？"
 }

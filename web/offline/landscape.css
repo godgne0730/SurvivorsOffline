@@ -136,6 +136,9 @@
   }
 }
 
+.eh-top { flex-wrap: wrap; row-gap: 1px; }
+.eh-weather { font-size: var(--fs-xs); white-space: nowrap; }
+
 /* A single tower control accepts touch, mouse and keyboard above the card picker. */
 #tower-pause {
   display: none;

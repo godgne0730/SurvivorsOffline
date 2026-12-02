@@ -1,9 +1,9 @@
 {
-  "version": "64ea813079b80c6ce4c3",
-  "releaseVersion": "2.19.1",
-  "buildNumber": 50,
-  "fileCount": 11275,
-  "totalBytes": 372931187,
+  "version": "a1c074068584f264df9d",
+  "releaseVersion": "2.19.2",
+  "buildNumber": 51,
+  "fileCount": 11276,
+  "totalBytes": 372934649,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17169,
-      "sha256": "f1d5ec4bcf8e2c912f8b431ed8cb87ada2be72cf55a96783665a3947cf0bd76a"
+      "bytes": 17659,
+      "sha256": "033e4c7f224a4c7d100a2a3eb65c7a246b3fa4d34c0d2b51c291c4f65853bdef"
     },
     {
       "path": "app-manifest.json",
@@ -55907,8 +55907,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1404359,
-      "sha256": "897049c194c131110c7b9b7da4f0914e1cffb39639f21251198858a0955a25d2"
+      "bytes": 1405418,
+      "sha256": "62419b5878d897df515c7295359eab1fb6f342a5aaa7e08598de4affb8997519"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -56217,8 +56217,8 @@
     },
     {
       "path": "web/offline/landscape.css",
-      "bytes": 7361,
-      "sha256": "2747a1ecbe77d4666f246356af6f53b84184c0d76c59f0d81a3b551171e78e61"
+      "bytes": 7467,
+      "sha256": "bdca5c84b79f2eb4cf06b7981cd407c6cae3c3d1bd3cf5fe396889154e0cee3e"
     },
     {
       "path": "web/offline/last-ride-data.js",
@@ -56339,6 +56339,11 @@
       "path": "web/offline/skill-glyphs/asura6.png",
       "bytes": 1899,
       "sha256": "e031bddf282deb47f68283b953138ab065152a26c9c00df80ed593dfe4ac4136"
+    },
+    {
+      "path": "web/offline/stage-atmosphere.js",
+      "bytes": 1807,
+      "sha256": "12a99b5b82187f404980b455425675c0d47c3c7a2e6ac8d60ed95596ec40c38e"
     },
     {
       "path": "web/offline/start.js",

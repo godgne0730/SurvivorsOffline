@@ -308,7 +308,15 @@
     "goblin_king": "sprites/goblin_king.json",
     "kobold_2": "sprites/kobold_2.json",
     "kobold_3": "sprites/kobold_3.json",
-    "kobold_archer": "sprites/kobold_archer.json"
+    "kobold_archer": "sprites/kobold_archer.json",
+    "dark_snake_lord_pet": "sprites/dark_snake_lord_pet.json",
+    "kobold_banner": "sprites/kobold_banner.json",
+    "npc_jeweler": "sprites/npc_jeweler.json",
+    "t3_totem": "sprites/t3_totem.json",
+    "t3_caster": "sprites/t3_caster.json",
+    "petite_acc": "sprites/petite_acc.json",
+    "petite_pet": "sprites/petite_pet.json",
+    "goblin_leader_pet": "sprites/goblin_leader_pet.json"
   },
   "icons": {
     "job_knight": "icons/job_knight.png",
@@ -1833,7 +1841,12 @@
     "job_soul_reaper": "icons/job_soul_reaper.png",
     "job_star_emperor": "icons/job_star_emperor.png",
     "job_kagerou": "icons/job_kagerou.png",
-    "job_rebellion": "icons/job_rebellion.png"
+    "job_rebellion": "icons/job_rebellion.png",
+    "jewel_g": "icons/jewel_g.png",
+    "jewel_r": "icons/jewel_r.png",
+    "jewel_y": "icons/jewel_y.png",
+    "jewel_o": "icons/jewel_o.png",
+    "jewel_b": "icons/jewel_b.png"
   },
   "sounds": {
     "poring_move": "sounds/poring_move.wav",
@@ -2397,7 +2410,9 @@
     "xmas": "maps/xmas/map.json",
     "tur_dun04": "maps/tur_dun04/map.json",
     "gl_chyard": "maps/gl_chyard/map.json",
-    "goblin_pit": "maps/goblin_pit/map.json"
+    "goblin_pit": "maps/goblin_pit/map.json",
+    "gef_fild08": "maps/gef_fild08/map.json",
+    "gef_fild09_sur": "maps/gef_fild09_sur/map.json"
   },
   "characters": {
     "bodies": {
@@ -14371,6 +14386,66 @@
       "description": [
         "神槍手使用的電動旋轉式格林機槍，能以強勁火力連續射擊。"
       ]
+    },
+    "9022": {
+      "name": "Green Petite Egg",
+      "slots": 0,
+      "icon": "items/9022.png"
+    },
+    "9046": {
+      "name": "Goblin Leader Egg",
+      "slots": 0,
+      "icon": "items/9046.png"
+    },
+    "9148": {
+      "name": "Dark Lord Egg",
+      "slots": 0,
+      "icon": "items/9148.png"
+    },
+    "10011": {
+      "name": "Stellar Hairpin",
+      "slots": 0,
+      "icon": "items/10011.png"
+    },
+    "10028": {
+      "name": "Beautiful Badges",
+      "slots": 0,
+      "icon": "items/10028.png"
+    },
+    "2263": {
+      "name": "Zorro Mask",
+      "slots": 0,
+      "icon": "items/2263.png"
+    },
+    "2275": {
+      "name": "Red Bandana",
+      "slots": 0,
+      "icon": "items/2275.png"
+    },
+    "5010": {
+      "name": "Indian Fillet",
+      "slots": 0,
+      "icon": "items/5010.png"
+    },
+    "5087": {
+      "name": "Poker Face",
+      "slots": 0,
+      "icon": "items/5087.png"
+    },
+    "5088": {
+      "name": "Surprised Mask",
+      "slots": 0,
+      "icon": "items/5088.png"
+    },
+    "5089": {
+      "name": "Annoyed Mask",
+      "slots": 0,
+      "icon": "items/5089.png"
+    },
+    "5090": {
+      "name": "Goblin Leader Mask",
+      "slots": 0,
+      "icon": "items/5090.png"
     }
   },
   "cards": {
@@ -16228,6 +16303,19 @@
     "95093": {
       "name": "Kobold Card III",
       "image": "cards/4091.png"
+    },
+    "94147": {
+      "name": "Baphomet Prize Card",
+      "image": "cards/4147.png",
+      "description": [
+        "HIT -10",
+        "_______________________",
+        "Endows compounded weapon with damage that will splash 3x3 cells around the character with each attack.",
+        "_______________________",
+        "Type: Card",
+        "Compound on: Weapon",
+        "Weight: 1"
+      ]
     }
   },
   "equipment": {
@@ -16867,6 +16955,46 @@
       "5022": {
         "m": "parts/equip/pc_head_m_5022.json",
         "f": "parts/equip/pc_head_f_5022.json"
+      },
+      "2263": {
+        "m": "parts/equip/acc_2263_m.json",
+        "f": "parts/equip/acc_2263_f.json"
+      },
+      "2275": {
+        "m": "parts/equip/acc_2275_m.json",
+        "f": "parts/equip/acc_2275_f.json"
+      },
+      "5010": {
+        "m": "parts/equip/acc_5010_m.json",
+        "f": "parts/equip/acc_5010_f.json"
+      },
+      "5087": {
+        "m": "parts/equip/acc_5087_m.json",
+        "f": "parts/equip/acc_5087_f.json"
+      },
+      "5088": {
+        "m": "parts/equip/acc_5088_m.json",
+        "f": "parts/equip/acc_5088_f.json"
+      },
+      "5089": {
+        "m": "parts/equip/acc_5089_m.json",
+        "f": "parts/equip/acc_5089_f.json"
+      },
+      "5090": {
+        "m": "parts/equip/acc_5090_m.json",
+        "f": "parts/equip/acc_5090_f.json"
+      },
+      "2205": {
+        "m": "parts/equip/acc_2205_m.json",
+        "f": "parts/equip/acc_2205_f.json"
+      },
+      "2244": {
+        "m": "parts/equip/acc_2244_m.json",
+        "f": "parts/equip/acc_2244_f.json"
+      },
+      "2245": {
+        "m": "parts/equip/acc_2245_m.json",
+        "f": "parts/equip/acc_2245_f.json"
       }
     },
     "weapons": {

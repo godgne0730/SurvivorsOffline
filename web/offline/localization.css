@@ -10,6 +10,21 @@
 .offline-card-shop .ore-buy { grid-column:2; }
 .offline-card-shop .ro-btn, .offline-card-shop .inv-chip { min-height:40px; }
 
+.ride-npc-service .ride-service-row {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 6px 0;
+}
+.ride-npc-service :is(select,input) {
+  min-width: 0;
+  max-width: 100%;
+  font: inherit;
+}
+.ride-npc-service .box-title { margin-top: 12px; }
+.ride-npc-service .ro-btn { min-height: 40px; }
+.ride-npc-service [role=status]:empty { display: none; }
+
 .tower-reward-filters .inv-chip { min-height:40px; }
 .tower-reward-type { color:var(--ro-blue-3); }
 .tower-reward-item { min-width:0; overflow-wrap:anywhere; }
@@ -122,3 +137,89 @@
   #charpanel:has(#cp-tab-pets:not(.hidden)) #cp-gs { grid-column: 2; width: auto; }
   #cp-tab-pets:not(.hidden) { flex-basis: 110px; }
 }
+
+/* Character equipment, using the current client’s comparison and bonus rows. */
+#cp-strip-all {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  transform: translateX(-50%);
+  z-index: 1;
+  white-space: nowrap;
+}
+#cp-tab-equip .cmp-sec {
+  font-size: var(--fs-sm);
+  margin-top: 4px;
+}
+#cp-tab-equip .cmp-sec > b { display: block; font-weight: 900; }
+#cp-tab-equip .cmp-sec.up :is(b, i) { color: #2f5fbf; }
+#cp-tab-equip .cmp-sec.down :is(b, i) { color: #c0392b; }
+#cp-tab-equip .cmp-sec ul { margin: 2px 0 0; padding: 0; list-style: none; }
+#cp-tab-equip .cmp-sec i { font-style: normal; font-weight: 900; }
+
+:is(#cp-tab-equip, #cp-sock) .bon-card {
+  list-style: none;
+  margin-left: -16px;
+  color: #8a4fb8;
+}
+:is(#cp-tab-equip, #cp-sock) .bon-card img {
+  width: 11px;
+  height: 15px;
+  object-fit: cover;
+  vertical-align: -3px;
+  margin-right: 4px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px #8a4fb866;
+}
+:is(#cp-tab-equip, #cp-sock) .bon-jewel { color: #2f7d45; }
+:is(#cp-tab-equip, #cp-sock) .bon-jewel img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  box-shadow: none;
+}
+:is(#cp-tab-equip, #cp-sock) .bon-jewel.empty { color: var(--ro-muted); font-style: italic; }
+#cp-tab-equip .two-hand-tag {
+  display: inline-block;
+  margin: 2px 0 0 6px;
+  padding: 0 7px;
+  border: 1px solid #b7cdee;
+  border-radius: 999px;
+  color: #3d6fb0;
+  background: #eaf2fd;
+  vertical-align: 1px;
+  white-space: nowrap;
+  font-size: var(--fs-xs);
+  font-weight: 800;
+}
+
+.q5 { --qc: #e0394f; --qg: rgba(224, 57, 79, .55); }
+.cand.q5 { border-left-color: var(--qc); }
+.item-cell.q5, .go-items img.q5, .loot-row img.q5 {
+  border: 2px solid var(--qc);
+  background: linear-gradient(#fff4f5, #ffdce1);
+}
+.item-cell.q5.sel { box-shadow: inset 0 0 8px var(--qg), 0 0 0 3px #3a5bb48c; }
+.item-cell.q5.compatible { box-shadow: inset 0 0 8px var(--qg), 0 0 0 3px #c95cc9; }
+.gl-icon.q5 { border-color: var(--qc); }
+.equip-slot.q5:not(:hover, .sel) { border-color: color-mix(in srgb, var(--qc) 55%, white); }
+.equip-slot.q5 .nm { color: color-mix(in srgb, var(--qc) 80%, black); }
+.equip-slot.q5 .ico {
+  border: 2px solid var(--qc);
+  box-shadow: inset 0 0 8px var(--qg);
+  background: linear-gradient(225deg, var(--qc) 7px, transparent 7px),
+              linear-gradient(white, color-mix(in srgb, var(--qc) 22%, white));
+}
+#cp-tab-equip .equip-slot:is(.q3, .q4, .q5) .ico { position: relative; animation: none; }
+#cp-tab-equip .equip-slot:is(.q3, .q4, .q5) .ico::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: 0 0 10px 1px var(--qg);
+  opacity: 0;
+  animation: equip-quality-glow 1.4s ease-in-out infinite alternate;
+}
+@keyframes equip-quality-glow { to { opacity: 1; } }

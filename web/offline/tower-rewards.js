@@ -44,7 +44,7 @@ export function showTowerRewardMerchant({ read, catalog, canEquip, describe, buy
         data-redeem="${item.id}" aria-label="兌換${escape(item.name)}，${item.towerPrice}點"${points < item.towerPrice ? ' disabled' : ''}>兌換 · ${item.towerPrice} 點</button></div>
         ${focusId === item.id ? `<div role="status" aria-live="polite">${escape(message)}</div>` : ''}</article>`;
     }).join('');
-    dialog('無盡之塔獎勵商人', `<p>每獲得 1 塔點，同時累積 1 兌換點數。此角色的點數可兌換階級 5 的神裝。</p>
+    dialog('無盡之塔獎勵商人', `<p>每獲得 1 塔點，同時累積 1 兌換點數。此角色的點數可兌換階級 5 的紅色神裝，每件有兩個寶石孔。</p>
       <p class="kafra">持有 ${points.toLocaleString('zh-TW')} 兌換點數</p><div class="inv-filters tower-reward-filters" role="group" aria-label="神裝分類">${tabs}</div><div class="ore-list">${rows || '<p class="muted">此分類目前沒有可兌換的裝備。</p>'}</div>`,
       [{ label: '關閉', primary: true, run: () => { open = false; } }]);
     const content = document.getElementById('npc-text'), body = content.closest('.ro-body');

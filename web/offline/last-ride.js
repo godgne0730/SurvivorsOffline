@@ -1,5 +1,6 @@
 import {arenaBosses, monsters, regions, aliases} from './last-ride-data.js';
 import {monsterAttributes} from './monster-attributes.js';
+import {restorePromotedWard} from './promoted-deities.js';
 export {monsterAttributes};
 
 export const prizeCard = 94147;
@@ -119,7 +120,7 @@ export function saveRun(game){
  const snapshot={...game.ride,shamans:[...(game.ride.shamans??[]),...shamans]};
  if(active && rush?.skill===active && rush.until>game.time && rush.stacks>0)
    snapshot.deityBuff={skill:active,stacks:rush.stacks};
- if(active && charge?.skill===active && charge.until>game.time && charge.value>0)
+ if(active && charge?.skill===active && charge.until>game.time && charge.value>0 && (!charge.promotedActive||charge.promotedActive()))
    snapshot.deityBuff={skill:active,charges:charge.value,remaining:charge.until-game.time};
  return snapshot;
 }
@@ -133,6 +134,7 @@ export function restoreDeityBuff(game,saved){
    }
  }else if(Number.isInteger(saved.charges) && saved.charges>0 && Number.isFinite(saved.remaining) && saved.remaining>0){
    game.addBuff('promotedDeityCharge',saved.charges,saved.remaining,id);
+   restorePromotedWard(game,id,saved.remaining);
  }
 }
 export function extendedSpawn(game,enemy,hpAlreadyBoosted=false){

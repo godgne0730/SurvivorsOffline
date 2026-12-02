@@ -19,7 +19,7 @@
     }
     return loading.get(name);
   }
-  function alive(game){return !!game.player&&!game.player.view?.destroyed&&!game.world?.destroyed}
+  function alive(game){return !!game.player && !game.player.dead && game.state!=='over' && !game.player.view?.destroyed && !game.world?.destroyed}
   function direction(source,target){
     return Math.atan2(target.y-source.y,target.x-source.x);
   }

@@ -103,7 +103,7 @@ function emit(game,ids,target,source) {
       for(const layer of layers[id]??[]) {
         const key=layer.keys[Math.floor(Math.random()*layer.keys.length)];
         const draw=()=>{
-          if(!game.fxRoom()) return;
+          if(game.state==='over'||game.player?.dead||game.world?.destroyed||!game.fxRoom()) return;
           const effect=globalThis.ROClassicNative.str(key,target.x,target.y);
           if(!effect)return;
           if(layer.attachedEntity && ('hp' in target || target===game.player)) effect.anchor=target;

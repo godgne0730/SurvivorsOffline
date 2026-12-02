@@ -35,14 +35,26 @@ export function transaction(account,command,rng=Math.random){
    if(vault.dust<100||account.kafra<1000)return '製作需要 100 寶石粉與 1,000 卡普拉點數。';
    account.kafra-=1000;vault.dust-=100;vault.jewels.push({...spec,rank:rank(rng)});return '';
  }
- const item=account.inventory.find(i=>i.uid===uid),gem=vault.jewels[index];
- if(op==='break'){if(!gem)return '找不到寶石。';vault.dust+=salvage(gem);vault.jewels.splice(index,1);return '';}
- if(!item||!Number.isInteger(hole)||hole<0||hole>=sockets(item))return '沒有這個寶石孔。';
- const gems=item.gems??=[];
- if(op==='set'){
-   if(!gem||gems[hole]||!typeAllowed(gem,slot))return '寶石與目前欄位不相容。';
-   gems[hole]=gem;vault.jewels.splice(index,1);return '';
+ const gem=vault.jewels[index],expected=command.expectedGem;
+ function matches(current){
+   return !!expected&&!!current&&current.color===expected.color&&current.what===expected.what&&
+     current.rank===expected.rank&&current.util===expected.util;
  }
- if(op==='unset'&&gems[hole]){gems[hole]=null;return '';}
- return '寶石孔已空。';
+ if(op==='break'||op==='set'){
+   if(!Number.isInteger(index)||command.expectedBagSize!==vault.jewels.length||!matches(gem))
+     return '寶石袋已變更，請重新選擇寶石。';
+ }
+ if(op==='break'){vault.dust+=salvage(gem);vault.jewels.splice(index,1);return '';}
+ const item=account.inventory.find(i=>i.uid===uid);
+ if(!item||!Number.isInteger(hole)||hole<0||hole>=sockets(item))return '沒有這個寶石孔。';
+ const current=item.gems?.[hole];
+ if(op==='set'){
+   if(current||!typeAllowed(gem,slot))return '寶石與目前欄位不相容。';
+   (item.gems??=[])[hole]=gem;vault.jewels.splice(index,1);return '';
+ }
+ if(op==='unset'){
+   if(!matches(current))return '寶石孔已變更，請重新選擇寶石。';
+   item.gems[hole]=null;return '';
+ }
+ return '找不到這項珠寶服務。';
 }

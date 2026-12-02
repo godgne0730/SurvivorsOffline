@@ -223,3 +223,44 @@
   animation: equip-quality-glow 1.4s ease-in-out infinite alternate;
 }
 @keyframes equip-quality-glow { to { opacity: 1; } }
+
+/* Jewel transactions share the NPC window and the smith's item list/detail layout. */
+#npc-dialog .npc-window:has(.jewel-shop) {
+  width: min(780px, calc(100vw - 24px));
+}
+.jewel-shop .jewel-header {
+  display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 6px; margin-bottom: 8px;
+}
+.jewel-shop .inv-filters { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; }
+.jewel-shop .jewel-layout {
+  display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start; gap: 10px;
+}
+.jewel-shop .inv-box { min-width: 0; min-height: 0; }
+.jewel-shop .inv-box:only-child { grid-column: 1 / -1; }
+.jewel-shop .box-title { margin: 0 0 5px; }
+.jewel-shop .box-title:not(:first-child) { margin-top: 8px; }
+.jewel-shop p { margin: 5px 0; }
+.jewel-shop .cand-list { max-height: clamp(120px, 39dvh, 360px); padding: 2px; }
+.jewel-shop .jewel-row {
+  grid-template-columns: 34px minmax(0,1fr); width: 100%; min-height: 42px;
+  font: inherit; text-align: start; color: inherit;
+}
+.jewel-shop .jewel-row:not(:has(.ico)) { grid-template-columns: minmax(0,1fr); }
+.jewel-shop .cand-info :is(b,small) { white-space: normal; overflow-wrap: anywhere; }
+.jewel-shop .jewel-readout { display: flex; align-items: center; gap: 6px; margin: 7px 0; }
+.jewel-shop .jewel-readout img { flex: none; }
+.jewel-shop .inv-chip { min-height: 34px; }
+#npc-options [data-jewel-action] { min-height: 40px; }
+.jewel-shop [data-jewel-field].jewel-row:not(:has(.ico)) { padding-inline-start: 47px; }
+@media (orientation: landscape) and (max-height: 500px) {
+  .jewel-shop .inv-box:has([data-jewel-util]) .cand-list {
+    max-height: clamp(65px, 26dvh, 118px);
+  }
+}
+.jewel-shop [role=status]:not(:empty) { color: var(--ro-blue-3); }
+@media (orientation: portrait) and (max-width: 600px) {
+  .jewel-shop .jewel-layout { grid-template-columns: minmax(0,1fr); gap: 7px; }
+  .jewel-shop .cand-list { max-height: clamp(104px, 22dvh, 185px); }
+}

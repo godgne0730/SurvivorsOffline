@@ -1,9 +1,9 @@
 {
-  "version": "b5d2acd2a200d63dc7bf",
-  "releaseVersion": "2.17.0",
-  "buildNumber": 47,
+  "version": "deb1a8da7b0149a16e22",
+  "releaseVersion": "2.18.0",
+  "buildNumber": 48,
   "fileCount": 11274,
-  "totalBytes": 372857219,
+  "totalBytes": 372867810,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15774,
-      "sha256": "217393d0037ed0cf3527c30b04a13a8f35bd657bab00c9c3198dcfaa56e24799"
+      "bytes": 16291,
+      "sha256": "b51c8d1148a6c04fdfc88f3c6867d38ad3685b5c4e4536bd144a216884e60460"
     },
     {
       "path": "app-manifest.json",
@@ -55907,8 +55907,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1402898,
-      "sha256": "0ecd58834fa07594293e31205edcf3f4d8fcc40c129594b4d962cd3630824637"
+      "bytes": 1404359,
+      "sha256": "2b028586aad2fb2be6c50296bc392449d1190cff316b2d6f703eb54c8047bca8"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -56227,13 +56227,13 @@
     },
     {
       "path": "web/offline/last-ride-jewels.js",
-      "bytes": 3738,
-      "sha256": "14229432623de89d06fb730066bad1ee9d26bbe9c56c7ee9d9e290fbde245eb5"
+      "bytes": 4220,
+      "sha256": "697c8fcfe360bf2f28623598e3429a2235f463679295c2e88db37936d53a5c6f"
     },
     {
       "path": "web/offline/last-ride-ui.js",
-      "bytes": 5769,
-      "sha256": "8315c58f181bcfdf249452604d5d4a2d876555c13e7d13b081644cdbd2b8e85b"
+      "bytes": 11941,
+      "sha256": "ec620618adf98e6c282cdddee3376b6e6241aff3edea16202f59d85fb150b970"
     },
     {
       "path": "web/offline/last-ride.js",
@@ -56282,8 +56282,8 @@
     },
     {
       "path": "web/offline/localization.css",
-      "bytes": 7114,
-      "sha256": "5ffc9c46378ee93c0f9804d9f3cd56ed16d35eb0f02976a83af05f80b975662d"
+      "bytes": 9073,
+      "sha256": "6ad9f0a949ef3c6a7af877ff361979c285808b2506e9dcf42889a08e7ebd7abc"
     },
     {
       "path": "web/offline/map-gear.js",

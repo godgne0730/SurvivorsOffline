@@ -1,4 +1,7 @@
 import { promotedRites } from './promoted-rites.js';
+import { extendedAwakenings } from './extended-jobs.js';
+
+const riteFor=id=>promotedRites[id]??extendedAwakenings[id];
 
 const alive = (game, enemy) => enemy && !enemy.dead && !enemy.removed && enemy.hp > 0 && !(enemy.hiddenUntil > game.time);
 const point = ({x, y}) => ({x, y});
@@ -7,26 +10,26 @@ const towards = (from, to) => Math.atan2(to.y-from.y, to.x-from.x);
 const distance = (a,b) => Math.hypot(a.x-b.x,a.y-b.y);
 const reach = 680;
 
-export function promotedRules(id) {return promotedRites[id]?.rules;}
+export function promotedRules(id) {return riteFor(id)?.rules;}
 
 const warmed=new WeakSet();
 export function warmPromoted(weapon) {
-  const rite=promotedRites[weapon.id];
+  const rite=riteFor(weapon.id);
   if (!rite||warmed.has(weapon)) return;
   for (const key of [rite.fx,...rite.extraFx]) globalThis.ROClassicNative.warm(key);
   for (const key of rite.phaseSounds??[rite.sound]) globalThis.ROClassicNative.warmSound?.(key);
   warmed.add(weapon);
 }
 
-function inEncounter(game,weapon) {
+function inEncounter(game,weapon,needsDeity=true) {
   const player=game.player,items=game.runItems,tower=game.endless,floor=tower?.wave?.n;
   return ()=>game.player===player && game.runItems===items && game.endless===tower && tower?.wave?.n===floor &&
     (!tower?.state || tower.state==='fight') && !player.dead && game.state!=='over' && !game.world?.destroyed &&
-    items?.deityLevel?.(weapon.id)>0 && game.weapons?.includes(weapon);
+    (!needsDeity || items?.deityLevel?.(weapon.id)>0) && game.weapons?.includes(weapon);
 }
 const playing=game=>game.state===undefined || game.state==='playing';
 
-function battle(game, weapon, rite, sound, current=inEncounter(game,weapon)) {
+function battle(game, weapon, rite, sound, current=inEncounter(game,weapon),isDeity=true) {
   const player=game.player, source=point(player), mod=weapon.mod(game);
   const area=game.stats.areaMult*(1+mod.area), duration=1+mod.duration;
   const power=(1+.15*(weapon.level-1))*(1+mod.dmg);
@@ -42,7 +45,8 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon)) {
     return closest;
   }
   const shot=weapon.shot, ground=shot?.kind==='ground'?point(shot):null;
-  const target=available(shot?.e)?shot.e:nearest(ground||player,reach*(1+mod.reach),null,1);
+  const targetRange=(rite.range??reach)*(1+mod.reach)*(rite.aroundCaster?area:1);
+  const target=available(shot?.e)?shot.e:nearest(ground||player,targetRange,null,1);
   const aim=ground|| (target&&point(target));
   const selected=()=>playing(game)&&current();
   function fx(p,key=rite.fx) {
@@ -69,7 +73,8 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon)) {
   }
   function hit(enemy, value, status={}, from=source) {
     if (!selected() || !available(enemy)) return;
-    game.damageEnemy(enemy,value*power,{...status,src:weapon.id,part:rite.name,promotedDeity:true,power:weapon.power(game),fromX:from.x,fromY:from.y});
+    const effect=isDeity?{part:rite.name,promotedDeity:true}:mod.hit;
+    game.damageEnemy(enemy,value*power,{...effect,...status,src:weapon.id,power:weapon.power(game),fromX:from.x,fromY:from.y});
   }
   function pulse(p,r,value,status={},key=rite.fx) {
     const effect=fx(p,key);
@@ -136,7 +141,7 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon)) {
     }
     later(.25,check);
   }
-  function buff(key,value,seconds) {if(selected())game.addBuff(key,value,seconds*duration,weapon.id+':deity');}
+  function buff(key,value,seconds) {if(selected())game.addBuff(key,value,seconds*duration,isDeity?weapon.id+':deity':weapon.id);}
   function heal(fraction) {if(selected()&&game.hp>0) game.healPlayer(game.stats.maxHp*fraction);}
   function recover(seconds) {
     if(!selected())return;
@@ -162,12 +167,32 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon)) {
       return best;
     },null);
   }
-  return {game,weapon,player,source,target,aim,area,available,near:radius,nearest,point,step,towards,distance,fx,sigil,later,hit,pulse,repeat,travel,line,chain,barrage,trail,cross,pull,trap,buff,heal,recover,arm,wardVisual,strongest,
+  return {game,weapon,player,source,target,aim,targetRange,area,available,near:radius,nearest,point,step,towards,distance,fx,sigil,later,hit,pulse,repeat,travel,line,chain,barrage,trail,cross,pull,trap,buff,heal,recover,arm,wardVisual,strongest,
     voice:(key=rite.sound)=>sound(key,.32,2)};
 }
 
+export function castExtendedWeapon(game,weapon,move,sound) {
+  const current=inEncounter(game,weapon,false);
+  if(!playing(game)||!current())return false;
+  const context=battle(game,weapon,move,sound,current,false);
+  if(!context.target)return false;
+  const distance=context.distance(context.source,context.aim);
+  if(distance>context.targetRange)return false;
+  if(distance){
+    game.player.facingX=(context.aim.x-context.source.x)/distance;
+    game.player.facingY=(context.aim.y-context.source.y)/distance;
+  }
+  context.voice();move.cast(context);
+  const signature=move.signature,rank=signature&&game.stats.ext?.[signature.key];
+  if(rank && (weapon.casts+1)%2===0){
+    context.voice(signature.sound);
+    signature.cast(context,rank);
+  }
+  return true;
+}
+
 export function promotedCast(game,weapon,sound) {
-  const rite=promotedRites[weapon.id];
+  const rite=riteFor(weapon.id);
   if(!rite||!playing(game)||!(game.runItems?.deityLevel?.(weapon.id)>0))return;
   const current=inEncounter(game,weapon);
   if(!current())return;
@@ -178,7 +203,7 @@ export function promotedCast(game,weapon,sound) {
 }
 
 export function restorePromotedWard(game,id,seconds) {
-  const weapon=game.weapons?.find(w=>w.id===id),rite=promotedRites[id];
+  const weapon=game.weapons?.find(w=>w.id===id),rite=riteFor(id);
   if(!weapon || (!rite?.onHit&&!rite?.onHurt))return;
   const current=inEncounter(game,weapon),entry=game.buffs?.get('promotedDeityCharge');
   if(entry)entry.promotedActive=current;
@@ -193,7 +218,7 @@ export function restorePromotedWard(game,id,seconds) {
 // Charge ownership matters when a player replaces a deity before its old ward expires.
 function reaction(game,kind,sound,enemy) {
   if(!game.buffValue?.('promotedDeityCharge')) return;
-  const id=game.runItems?.skillDeity?.()?.item,rite=promotedRites[id];
+  const id=game.runItems?.skillDeity?.()?.item,rite=riteFor(id);
   const entry=game.buffs?.get('promotedDeityCharge');
   if(!playing(game)||!entry?.promotedActive?.()||entry.skill!==id||!rite?.[kind])return;
   const w=game.weapons.find(item=>item.id===id);

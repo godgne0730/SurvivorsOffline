@@ -316,7 +316,93 @@
     "t3_caster": "sprites/t3_caster.json",
     "petite_acc": "sprites/petite_acc.json",
     "petite_pet": "sprites/petite_pet.json",
-    "goblin_leader_pet": "sprites/goblin_leader_pet.json"
+    "goblin_leader_pet": "sprites/goblin_leader_pet.json",
+    "acidus": "sprites/acidus.json",
+    "acidus_": "sprites/acidus_.json",
+    "bloody_murderer": "sprites/bloody_murderer.json",
+    "detale": "sprites/detale.json",
+    "disguise": "sprites/disguise.json",
+    "dragon_egg": "sprites/dragon_egg.json",
+    "dullahan": "sprites/dullahan.json",
+    "ferus": "sprites/ferus.json",
+    "ferus_": "sprites/ferus_.json",
+    "gibbet": "sprites/gibbet.json",
+    "hydro": "sprites/hydro.json",
+    "hylozoist": "sprites/hylozoist.json",
+    "loli_ruri": "sprites/loli_ruri.json",
+    "lord_of_death": "sprites/lord_of_death.json",
+    "lude": "sprites/lude.json",
+    "novus": "sprites/novus.json",
+    "novus_": "sprites/novus_.json",
+    "quve": "sprites/quve.json",
+    "goblin_leader_acc": "sprites/goblin_leader_acc.json",
+    "dark_snake_lord_acc": "sprites/dark_snake_lord_acc.json",
+    "familiar_acc": "sprites/familiar_acc.json",
+    "mastering_acc": "sprites/mastering_acc.json",
+    "nine_tail_acc": "sprites/nine_tail_acc.json",
+    "willow_acc": "sprites/willow_acc.json",
+    "angeling_acc": "sprites/angeling_acc.json",
+    "hyegun_acc": "sprites/hyegun_acc.json",
+    "cat_o_nine_tail_acc": "sprites/cat_o_nine_tail_acc.json",
+    "moonlight_acc": "sprites/moonlight_acc.json",
+    "hornet_pet": "sprites/hornet_pet.json",
+    "hornet_acc": "sprites/hornet_acc.json",
+    "chonchon_pet": "sprites/chonchon_pet.json",
+    "chonchon_acc": "sprites/chonchon_acc.json",
+    "orc_warrior_pet": "sprites/orc_warrior_pet.json",
+    "orc_warrior_acc": "sprites/orc_warrior_acc.json",
+    "isis_pet": "sprites/isis_pet.json",
+    "isis_acc": "sprites/isis_acc.json",
+    "hunter_fly_pet": "sprites/hunter_fly_pet.json",
+    "hunter_fly_acc": "sprites/hunter_fly_acc.json",
+    "mummy_pet": "sprites/mummy_pet.json",
+    "mummy_acc": "sprites/mummy_acc.json",
+    "orc_hero_pet": "sprites/orc_hero_pet.json",
+    "orc_hero_acc": "sprites/orc_hero_acc.json",
+    "baphomet_jr_pet": "sprites/baphomet_jr_pet.json",
+    "baphomet_jr_acc": "sprites/baphomet_jr_acc.json",
+    "goblin_1_pet": "sprites/goblin_1_pet.json",
+    "goblin_1_acc": "sprites/goblin_1_acc.json",
+    "goblin_2_pet": "sprites/goblin_2_pet.json",
+    "goblin_2_acc": "sprites/goblin_2_acc.json",
+    "goblin_4_pet": "sprites/goblin_4_pet.json",
+    "goblin_4_acc": "sprites/goblin_4_acc.json",
+    "wanderer_pet": "sprites/wanderer_pet.json",
+    "wanderer_acc": "sprites/wanderer_acc.json",
+    "high_orc_pet": "sprites/high_orc_pet.json",
+    "high_orc_acc": "sprites/high_orc_acc.json",
+    "christmas_goblin_pet": "sprites/christmas_goblin_pet.json",
+    "christmas_goblin_acc": "sprites/christmas_goblin_acc.json",
+    "alice_pet": "sprites/alice_pet.json",
+    "alice_acc": "sprites/alice_acc.json",
+    "ancient_mummy_pet": "sprites/ancient_mummy_pet.json",
+    "ancient_mummy_acc": "sprites/ancient_mummy_acc.json",
+    "stone_shooter_pet": "sprites/stone_shooter_pet.json",
+    "stone_shooter_acc": "sprites/stone_shooter_acc.json",
+    "leaf_cat_pet": "sprites/leaf_cat_pet.json",
+    "leaf_cat_acc": "sprites/leaf_cat_acc.json",
+    "teddy_bear_pet": "sprites/teddy_bear_pet.json",
+    "teddy_bear_acc": "sprites/teddy_bear_acc.json",
+    "bacsojin_pet": "sprites/bacsojin_pet.json",
+    "bacsojin_acc": "sprites/bacsojin_acc.json",
+    "chung_e_pet": "sprites/chung_e_pet.json",
+    "chung_e_acc": "sprites/chung_e_acc.json",
+    "dullahan_pet": "sprites/dullahan_pet.json",
+    "dullahan_acc": "sprites/dullahan_acc.json",
+    "loli_ruri_pet": "sprites/loli_ruri_pet.json",
+    "loli_ruri_acc": "sprites/loli_ruri_acc.json",
+    "baphomet_pet": "sprites/baphomet_pet.json",
+    "baphomet_acc": "sprites/baphomet_acc.json",
+    "eddga_pet": "sprites/eddga_pet.json",
+    "eddga_acc": "sprites/eddga_acc.json",
+    "dark_illusion_pet": "sprites/dark_illusion_pet.json",
+    "dark_illusion_acc": "sprites/dark_illusion_acc.json",
+    "dark_lord_pet": "sprites/dark_lord_pet.json",
+    "dark_lord_acc": "sprites/dark_lord_acc.json",
+    "abysmal_knight_pet": "sprites/abysmal_knight_pet.json",
+    "abysmal_knight_acc": "sprites/abysmal_knight_acc.json",
+    "stormy_knight_pet": "sprites/stormy_knight_pet.json",
+    "stormy_knight_acc": "sprites/stormy_knight_acc.json"
   },
   "icons": {
     "job_knight": "icons/job_knight.png",
@@ -1846,7 +1932,12 @@
     "jewel_r": "icons/jewel_r.png",
     "jewel_y": "icons/jewel_y.png",
     "jewel_o": "icons/jewel_o.png",
-    "jewel_b": "icons/jewel_b.png"
+    "jewel_b": "icons/jewel_b.png",
+    "rl_r_trip": "icons/rl_r_trip.png",
+    "job_ninja_blade": "icons/ko_jyumonjikiri.png",
+    "job_ninja_spell": "icons/ko_kahu_enten.png",
+    "job_rebel_marksman": "icons/rl_qd_shot.png",
+    "job_rebel_artillery": "icons/rl_r_trip.png"
   },
   "sounds": {
     "poring_move": "sounds/poring_move.wav",
@@ -2368,7 +2459,56 @@
     "petit_die": "sounds/petit_die.wav",
     "petit__move": "sounds/petit__move.wav",
     "steam_goblin_stand": "sounds/steam_goblin_stand.wav",
-    "steam_goblin_move": "sounds/steam_goblin_move.wav"
+    "steam_goblin_move": "sounds/steam_goblin_move.wav",
+    "acidus__attack": "sounds/acidus__attack.wav",
+    "acidus_attack": "sounds/acidus_attack.wav",
+    "acidus_damage": "sounds/acidus_damage.wav",
+    "acidus_stand": "sounds/acidus_stand.wav",
+    "bloody_murderer_damage": "sounds/bloody_murderer_damage.wav",
+    "bloody_murderer_die01": "sounds/bloody_murderer_die01.wav",
+    "bloody_murderer_die02": "sounds/bloody_murderer_die02.wav",
+    "detale_attack1": "sounds/detale_attack1.wav",
+    "detale_die1": "sounds/detale_die1.wav",
+    "detale_die2": "sounds/detale_die2.wav",
+    "detale_move": "sounds/detale_move.wav",
+    "detale_stand": "sounds/detale_stand.wav",
+    "disguise_attack": "sounds/disguise_attack.wav",
+    "disguise_die": "sounds/disguise_die.wav",
+    "disguise_die01": "sounds/disguise_die01.wav",
+    "disguise_stand": "sounds/disguise_stand.wav",
+    "dragon_egg_die": "sounds/dragon_egg_die.wav",
+    "dryad_die2": "sounds/dryad_die2.wav",
+    "dullahan_damage": "sounds/dullahan_damage.wav",
+    "dullahan_stand": "sounds/dullahan_stand.wav",
+    "ferus_move": "sounds/ferus_move.wav",
+    "ferus_stand": "sounds/ferus_stand.wav",
+    "gibbet_attack": "sounds/gibbet_attack.wav",
+    "gibbet_die02": "sounds/gibbet_die02.wav",
+    "gibbet_move": "sounds/gibbet_move.wav",
+    "hydro_attack": "sounds/hydro_attack.wav",
+    "hydro_damage": "sounds/hydro_damage.wav",
+    "hydro_die": "sounds/hydro_die.wav",
+    "hydro_move": "sounds/hydro_move.wav",
+    "hydro_stand": "sounds/hydro_stand.wav",
+    "hylozoist_attack": "sounds/hylozoist_attack.wav",
+    "hylozoist_die": "sounds/hylozoist_die.wav",
+    "lord_of_death_attack": "sounds/lord_of_death_attack.wav",
+    "lord_of_death_die": "sounds/lord_of_death_die.wav",
+    "lude_attack": "sounds/lude_attack.wav",
+    "lude_die": "sounds/lude_die.wav",
+    "novus__attack": "sounds/novus__attack.wav",
+    "novus__damage": "sounds/novus__damage.wav",
+    "novus__die": "sounds/novus__die.wav",
+    "novus__move": "sounds/novus__move.wav",
+    "novus__stand": "sounds/novus__stand.wav",
+    "novus_attack": "sounds/novus_attack.wav",
+    "novus_damage": "sounds/novus_damage.wav",
+    "novus_stand": "sounds/novus_stand.wav",
+    "quve_attack": "sounds/quve_attack.wav",
+    "quve_damage": "sounds/quve_damage.wav",
+    "quve_die": "sounds/quve_die.wav",
+    "were_wolf_attack": "sounds/were_wolf_attack.wav",
+    "yoyo_hop2": "sounds/yoyo_hop2.wav"
   },
   "bgm": {
     "field": "bgm/field.mp3",
@@ -2389,7 +2529,9 @@
     "xmas": "bgm/xmas.mp3",
     "turtle_island": "bgm/turtle_island.mp3",
     "glast_heim": "bgm/glast_heim.mp3",
-    "geffen": "bgm/geffen.mp3"
+    "geffen": "bgm/geffen.mp3",
+    "niflheim": "bgm/niflheim.mp3",
+    "abyss_lake": "bgm/abyss_lake.mp3"
   },
   "maps": {
     "prt_fild08": "maps/prt_fild08/map.json",
@@ -2412,7 +2554,9 @@
     "gl_chyard": "maps/gl_chyard/map.json",
     "goblin_pit": "maps/goblin_pit/map.json",
     "gef_fild08": "maps/gef_fild08/map.json",
-    "gef_fild09_sur": "maps/gef_fild09_sur/map.json"
+    "gef_fild09_sur": "maps/gef_fild09_sur/map.json",
+    "niflheim": "maps/niflheim/map.json",
+    "abyss_03": "maps/abyss_03/map.json"
   },
   "characters": {
     "bodies": {
@@ -2704,6 +2848,46 @@
         "f": {
           "json": "parts/body_sniper_f.json",
           "palettes": 4
+        }
+      },
+      "ninja_blade": {
+        "m": {
+          "json": "parts/body_kagerou_m.json",
+          "palettes": 4
+        },
+        "f": {
+          "json": "parts/body_oboro_f.json",
+          "palettes": 4
+        }
+      },
+      "ninja_spell": {
+        "m": {
+          "json": "parts/body_kagerou_m.json",
+          "palettes": 4
+        },
+        "f": {
+          "json": "parts/body_oboro_f.json",
+          "palettes": 4
+        }
+      },
+      "rebel_marksman": {
+        "m": {
+          "json": "parts/body_rebellion_m.json",
+          "palettes": 1
+        },
+        "f": {
+          "json": "parts/body_rebellion_f.json",
+          "palettes": 1
+        }
+      },
+      "rebel_artillery": {
+        "m": {
+          "json": "parts/body_rebellion_m.json",
+          "palettes": 1
+        },
+        "f": {
+          "json": "parts/body_rebellion_f.json",
+          "palettes": 1
         }
       }
     },
@@ -14446,6 +14630,308 @@
       "name": "Goblin Leader Mask",
       "slots": 0,
       "icon": "items/5090.png"
+    },
+    "9155": {
+      "name": "蜂兵蛋",
+      "slots": 0,
+      "icon": "items/9155.png"
+    },
+    "9006": {
+      "name": "蒼蠅蛋",
+      "slots": 0,
+      "icon": "items/9006.png"
+    },
+    "9017": {
+      "name": "獸人戰士蛋",
+      "slots": 0,
+      "icon": "items/9017.png"
+    },
+    "9021": {
+      "name": "蛇女伊絲蛋",
+      "slots": 0,
+      "icon": "items/9021.png"
+    },
+    "9008": {
+      "name": "赤蒼蠅蛋",
+      "slots": 0,
+      "icon": "items/9008.png"
+    },
+    "9102": {
+      "name": "木乃伊蛋",
+      "slots": 0,
+      "icon": "items/9102.png"
+    },
+    "9121": {
+      "name": "獸人英雄蛋",
+      "slots": 0,
+      "icon": "items/9121.png"
+    },
+    "9024": {
+      "name": "小巴風特蛋",
+      "slots": 0,
+      "icon": "items/9024.png"
+    },
+    "9032": {
+      "name": "刺刀哥布靈蛋",
+      "slots": 0,
+      "icon": "items/9032.png"
+    },
+    "9033": {
+      "name": "鏈錘哥布靈蛋",
+      "slots": 0,
+      "icon": "items/9033.png"
+    },
+    "9034": {
+      "name": "鎯頭哥布靈蛋",
+      "slots": 0,
+      "icon": "items/9034.png"
+    },
+    "9037": {
+      "name": "邪骸浪人蛋",
+      "slots": 0,
+      "icon": "items/9037.png"
+    },
+    "9087": {
+      "name": "獸人戰士長蛋",
+      "slots": 0,
+      "icon": "items/9087.png"
+    },
+    "9029": {
+      "name": "聖誕哥布靈蛋",
+      "slots": 0,
+      "icon": "items/9029.png"
+    },
+    "9027": {
+      "name": "愛麗絲女僕蛋",
+      "slots": 0,
+      "icon": "items/9027.png"
+    },
+    "9107": {
+      "name": "狂暴木乃伊蛋",
+      "slots": 0,
+      "icon": "items/9107.png"
+    },
+    "9051": {
+      "name": "石砲火樹蛋",
+      "slots": 0,
+      "icon": "items/9051.png"
+    },
+    "9041": {
+      "name": "群葉貓蛋",
+      "slots": 0,
+      "icon": "items/9041.png"
+    },
+    "9099": {
+      "name": "玩偶熊蛋",
+      "slots": 0,
+      "icon": "items/9099.png"
+    },
+    "9115": {
+      "name": "白素貞蛋",
+      "slots": 0,
+      "icon": "items/9115.png"
+    },
+    "9030": {
+      "name": "小青蛋",
+      "slots": 0,
+      "icon": "items/9030.png"
+    },
+    "9049": {
+      "name": "無顱武士蛋",
+      "slots": 0,
+      "icon": "items/9049.png"
+    },
+    "9042": {
+      "name": "銀月魔女蛋",
+      "slots": 0,
+      "icon": "items/9042.png"
+    },
+    "9137": {
+      "name": "巴風特蛋",
+      "slots": 0,
+      "icon": "items/9137.png"
+    },
+    "9142": {
+      "name": "虎王蛋",
+      "slots": 0,
+      "icon": "items/9142.png"
+    },
+    "9139": {
+      "name": "迷幻之王蛋",
+      "slots": 0,
+      "icon": "items/9139.png"
+    },
+    "990148": {
+      "name": "黑暗之王蛋",
+      "slots": 0,
+      "icon": "items/9148.png"
+    },
+    "9132": {
+      "name": "深淵騎士蛋",
+      "slots": 0,
+      "icon": "items/9132.png"
+    },
+    "9172": {
+      "name": "冰暴騎士蛋",
+      "slots": 0,
+      "icon": "items/9172.png"
+    },
+    "10001": {
+      "name": "骷髏頭盔",
+      "slots": 0,
+      "icon": "items/10001.png"
+    },
+    "10002": {
+      "name": "魔物氧氣罩",
+      "slots": 0,
+      "icon": "items/10002.png"
+    },
+    "10006": {
+      "name": "女王髮飾",
+      "slots": 0,
+      "icon": "items/10006.png"
+    },
+    "10009": {
+      "name": "野生花",
+      "slots": 0,
+      "icon": "items/10009.png"
+    },
+    "10021": {
+      "name": "圓形髮飾",
+      "slots": 0,
+      "icon": "items/10021.png"
+    },
+    "10024": {
+      "name": "流行眼鏡",
+      "slots": 0,
+      "icon": "items/10024.png"
+    },
+    "10033": {
+      "name": "爆炸頭",
+      "slots": 0,
+      "icon": "items/10033.png"
+    },
+    "990016": {
+      "name": "友愛鈴鐺",
+      "slots": 0,
+      "icon": "items/10016.png"
+    },
+    "1229": {
+      "name": "廚刀",
+      "slots": 0,
+      "icon": "items/1229.png",
+      "art": "items/1229_art.png",
+      "description": [
+        "暴擊率 +8%。"
+      ]
+    },
+    "1230": {
+      "name": "破甲短錐",
+      "slots": 0,
+      "icon": "items/1230.png",
+      "art": "items/1230_art.png",
+      "description": [
+        "穿透機率 +12%。"
+      ]
+    },
+    "13002": {
+      "name": "卡卡普劍",
+      "slots": 0,
+      "icon": "items/13002.png",
+      "art": "items/13002_art.png",
+      "description": [
+        "擊暈機率 +3%。"
+      ]
+    },
+    "1269": {
+      "name": "茵博斯拳刃",
+      "slots": 0,
+      "icon": "items/1269.png",
+      "art": "items/1269_art.png",
+      "description": [
+        "暴擊率 +4%，擊暈機率 +2%。"
+      ]
+    },
+    "2529": {
+      "name": "騎乘之徽章",
+      "slots": 0,
+      "icon": "items/2529.png",
+      "art": "items/2529_art.png",
+      "description": [
+        "迴避 +4%。"
+      ]
+    },
+    "2621": {
+      "name": "力量戒指",
+      "slots": 1,
+      "icon": "items/2621.png",
+      "art": "items/2621_art.png",
+      "description": [
+        "傷害 +4%。"
+      ]
+    },
+    "2718": {
+      "name": "瘋兔別針",
+      "slots": 1,
+      "icon": "items/2718.png",
+      "art": "items/2718_art.png",
+      "description": [
+        "暴擊率 +4%。"
+      ]
+    },
+    "5122": {
+      "name": "魔術無邊帽",
+      "slots": 0,
+      "icon": "items/5122.png",
+      "art": "items/5122_art.png",
+      "description": [
+        "傷害 +3%。"
+      ]
+    },
+    "5124": {
+      "name": "菲力卡的頭箍",
+      "slots": 0,
+      "icon": "items/5124.png",
+      "art": "items/5124_art.png",
+      "description": [
+        "受到傷害減少 3%，重複施放機率 +3%。"
+      ]
+    },
+    "5127": {
+      "name": "茉莉雅娜的頭盔",
+      "slots": 0,
+      "icon": "items/5127.png",
+      "art": "items/5127_art.png",
+      "description": [
+        "暴擊率 +3%，傷害 +2%。"
+      ]
+    },
+    "5002": {
+      "name": "首領冠冕",
+      "slots": 0,
+      "icon": "items/5002.png",
+      "art": "items/5002_art.png",
+      "description": [
+        "暴擊率 +3%，重複施放機率 +3%。"
+      ]
+    },
+    "2648": {
+      "name": "摩菲斯戒指",
+      "slots": 0,
+      "icon": "items/2648.png",
+      "art": "items/2648_art.png",
+      "description": [
+        "重複施放機率 +4%。"
+      ]
+    },
+    "2649": {
+      "name": "摩菲斯臂環",
+      "slots": 0,
+      "icon": "items/2649.png",
+      "art": "items/2649_art.png",
+      "description": [
+        "技能加速 +3%。"
+      ]
     }
   },
   "cards": {
@@ -16316,6 +16802,132 @@
         "Compound on: Weapon",
         "Weight: 1"
       ]
+    },
+    "4294": {
+      "name": "萬聖魔卡片",
+      "image": "cards/4294.png",
+      "description": [
+        "受擊時有 10% 機率加快移動 4 秒。"
+      ]
+    },
+    "4193": {
+      "name": "南瓜魂卡片",
+      "image": "cards/4193.png",
+      "description": [
+        "受擊時有 20% 機率獲得 3 秒霸體減傷。"
+      ]
+    },
+    "4321": {
+      "name": "兔斯拉卡片",
+      "image": "cards/4321.png",
+      "description": [
+        "直接命中普通魔物時有 8% 機率使其致盲 2 秒。"
+      ]
+    },
+    "4181": {
+      "name": "假面鬼卡片",
+      "image": "cards/4181.png",
+      "description": [
+        "受擊時有 8% 機率使攻擊者虛弱 3 秒。"
+      ]
+    },
+    "4278": {
+      "name": "鬼娃樹卡片",
+      "image": "cards/4278.png",
+      "description": [
+        "護甲 +1，受到傷害減少 4%。"
+      ]
+    },
+    "4176": {
+      "name": "無顱武士卡片",
+      "image": "cards/4176.png",
+      "description": [
+        "暴擊傷害 +10%，對龍族傷害 +7%。"
+      ]
+    },
+    "4191": {
+      "name": "銀月魔女卡片",
+      "image": "cards/4191.png",
+      "description": [
+        "受擊時有 5% 機率回復 6% 最大 HP。"
+      ]
+    },
+    "4214": {
+      "name": "嗜血怪人卡片",
+      "image": "cards/4214.png",
+      "description": [
+        "暴擊傷害 +10%，對昆蟲傷害 +7%。"
+      ]
+    },
+    "4276": {
+      "name": "死靈騎士卡片",
+      "image": "cards/4276.png",
+      "description": [
+        "直接命中有 8% 機率使敵人虛弱、緩速並短暫暈眩。首領依既有異常抗性判定。"
+      ]
+    },
+    "4383": {
+      "name": "諾博斯卡片",
+      "image": "cards/4383.png",
+      "description": [
+        "受擊時有 25% 機率使普通攻擊者致盲 2 秒。"
+      ]
+    },
+    "4382": {
+      "name": "黃諾博斯卡片",
+      "image": "cards/4382.png",
+      "description": [
+        "最大 HP +50，每秒回復 0.5 HP。"
+      ]
+    },
+    "4380": {
+      "name": "紅貝勒斯卡片",
+      "image": "cards/4380.png",
+      "description": [
+        "火柱攻擊與隕石術傷害 +5%。"
+      ]
+    },
+    "4381": {
+      "name": "綠貝勒斯卡片",
+      "image": "cards/4381.png",
+      "description": [
+        "最大 HP +10%。"
+      ]
+    },
+    "4378": {
+      "name": "俄希托斯卡片",
+      "image": "cards/4378.png",
+      "description": [
+        "最大 HP +8%，每秒回復 0.3 HP。"
+      ]
+    },
+    "4379": {
+      "name": "灰俄希托斯卡片",
+      "image": "cards/4379.png",
+      "description": [
+        "技能加速 +5%。"
+      ]
+    },
+    "4385": {
+      "name": "龍蛋卡片",
+      "image": "cards/4385.png",
+      "description": [
+        "擊敗龍族時有 10% 機率以藥草茶回復 5% 最大 HP。"
+      ]
+    },
+    "4384": {
+      "name": "三頭龍卡片",
+      "image": "cards/4384.png",
+      "description": [
+        "直接命中時有 10% 機率使普通魔物暈眩 1 秒。"
+      ]
+    },
+    "4386": {
+      "name": "迪塔勒泰晤勒斯卡片",
+      "image": "cards/4386.png",
+      "description": [
+        "受到傷害減少 4%。受擊時有 7% 機率展開地元素防護，減傷 35%，持續 3 秒。"
+      ]
     }
   },
   "equipment": {
@@ -16995,6 +17607,22 @@
       "2245": {
         "m": "parts/equip/acc_2245_m.json",
         "f": "parts/equip/acc_2245_f.json"
+      },
+      "5002": {
+        "m": "parts/equip/regional_5002_m.json",
+        "f": "parts/equip/regional_5002_f.json"
+      },
+      "5122": {
+        "m": "parts/equip/regional_5122_m.json",
+        "f": "parts/equip/regional_5122_f.json"
+      },
+      "5124": {
+        "m": "parts/equip/regional_5124_m.json",
+        "f": "parts/equip/regional_5124_f.json"
+      },
+      "5127": {
+        "m": "parts/equip/regional_5127_m.json",
+        "f": "parts/equip/regional_5127_f.json"
       }
     },
     "weapons": {
@@ -19074,6 +19702,98 @@
           "39004": "parts/equip/wpn_sniper_f_1220.json",
           "39018": "parts/equip/wpn_sniper_f_1718.json",
           "39019": "parts/equip/wpn_sniper_f_bow.json"
+        }
+      },
+      "ninja_blade": {
+        "m": {
+          "1201": "parts/equip/advanced_kagerou_m_dagger.json",
+          "1226": "parts/equip/advanced_kagerou_m_dagger.json",
+          "1229": "parts/equip/advanced_kagerou_m_dagger.json",
+          "1230": "parts/equip/advanced_kagerou_m_dagger.json",
+          "13002": "parts/equip/advanced_kagerou_m_dagger.json",
+          "13300": "parts/equip/advanced_kagerou_m_huuma.json",
+          "13301": "parts/equip/advanced_kagerou_m_huuma.json"
+        },
+        "f": {
+          "1201": "parts/equip/advanced_oboro_f_dagger.json",
+          "1226": "parts/equip/advanced_oboro_f_dagger.json",
+          "1229": "parts/equip/advanced_oboro_f_dagger.json",
+          "1230": "parts/equip/advanced_oboro_f_dagger.json",
+          "13002": "parts/equip/advanced_oboro_f_dagger.json",
+          "13300": "parts/equip/advanced_oboro_f_huuma.json",
+          "13301": "parts/equip/advanced_oboro_f_huuma.json"
+        }
+      },
+      "ninja_spell": {
+        "m": {
+          "1201": "parts/equip/advanced_kagerou_m_dagger.json",
+          "1226": "parts/equip/advanced_kagerou_m_dagger.json",
+          "1229": "parts/equip/advanced_kagerou_m_dagger.json",
+          "1230": "parts/equip/advanced_kagerou_m_dagger.json",
+          "13002": "parts/equip/advanced_kagerou_m_dagger.json",
+          "13300": "parts/equip/advanced_kagerou_m_huuma.json",
+          "13301": "parts/equip/advanced_kagerou_m_huuma.json"
+        },
+        "f": {
+          "1201": "parts/equip/advanced_oboro_f_dagger.json",
+          "1226": "parts/equip/advanced_oboro_f_dagger.json",
+          "1229": "parts/equip/advanced_oboro_f_dagger.json",
+          "1230": "parts/equip/advanced_oboro_f_dagger.json",
+          "13002": "parts/equip/advanced_oboro_f_dagger.json",
+          "13300": "parts/equip/advanced_oboro_f_huuma.json",
+          "13301": "parts/equip/advanced_oboro_f_huuma.json"
+        }
+      },
+      "rebel_marksman": {
+        "m": {
+          "13101": "parts/equip/advanced_rebellion_m_pistol.json",
+          "13104": "parts/equip/advanced_rebellion_m_pistol.json",
+          "13150": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13151": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13152": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13153": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13164": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13155": "parts/equip/advanced_rebellion_m_shotgun.json",
+          "13156": "parts/equip/advanced_rebellion_m_shotgun.json",
+          "13160": "parts/equip/advanced_rebellion_m_launcher.json"
+        },
+        "f": {
+          "13101": "parts/equip/advanced_rebellion_f_pistol.json",
+          "13104": "parts/equip/advanced_rebellion_f_pistol.json",
+          "13150": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13151": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13152": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13153": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13164": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13155": "parts/equip/advanced_rebellion_f_shotgun.json",
+          "13156": "parts/equip/advanced_rebellion_f_shotgun.json",
+          "13160": "parts/equip/advanced_rebellion_f_launcher.json"
+        }
+      },
+      "rebel_artillery": {
+        "m": {
+          "13101": "parts/equip/advanced_rebellion_m_pistol.json",
+          "13104": "parts/equip/advanced_rebellion_m_pistol.json",
+          "13150": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13151": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13152": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13153": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13164": "parts/equip/advanced_rebellion_m_rifle.json",
+          "13155": "parts/equip/advanced_rebellion_m_shotgun.json",
+          "13156": "parts/equip/advanced_rebellion_m_shotgun.json",
+          "13160": "parts/equip/advanced_rebellion_m_launcher.json"
+        },
+        "f": {
+          "13101": "parts/equip/advanced_rebellion_f_pistol.json",
+          "13104": "parts/equip/advanced_rebellion_f_pistol.json",
+          "13150": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13151": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13152": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13153": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13164": "parts/equip/advanced_rebellion_f_rifle.json",
+          "13155": "parts/equip/advanced_rebellion_f_shotgun.json",
+          "13156": "parts/equip/advanced_rebellion_f_shotgun.json",
+          "13160": "parts/equip/advanced_rebellion_f_launcher.json"
         }
       }
     },

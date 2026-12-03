@@ -200,3 +200,21 @@ register('ride_totem t3_totem', 'formless', 'earth', 1, 'medium');
 register('ride_caster t3_caster', 'demihuman', 'shadow', 1, 'medium');
 register('ride_banner kobold_banner', 'formless', 'neutral', 1, 'medium');
 register('argiope_egg', 'insect', 'poison', 1, 'small');
+
+// Classic Niflheim and Abyss Lake records (1373, 1503–1510 and 1713–1721).
+register('lord_of_death', 'demon', 'shadow', 3, 'large');
+register('gibbet', 'demon', 'shadow', 1, 'large');
+register('dullahan', 'undead', 'undead', 2, 'medium');
+register('loli_ruri', 'demon', 'shadow', 4, 'large');
+register('disguise', 'demon', 'earth', 4, 'medium');
+register('bloody_murderer', 'demihuman', 'shadow', 3, 'large');
+register('quve lude quve_servant lude_servant', 'undead', 'undead', 1, 'small');
+register('hylozoist', 'demon', 'shadow', 2, 'small');
+register('acidus acidus_servant', 'dragon', 'holy', 2, 'large');
+register('ferus ferus_servant', 'dragon', 'fire', 2, 'large');
+register('novus novus_', 'dragon', 'neutral', 1, 'small');
+register('acidus_ acidus__servant', 'dragon', 'wind', 2, 'large');
+register('ferus_ ferus__servant', 'dragon', 'earth', 2, 'large');
+register('detale', 'dragon', 'shadow', 3, 'large');
+register('hydro hydro_servant', 'dragon', 'shadow', 2, 'large');
+register('dragon_egg', 'dragon', 'neutral', 2, 'medium');

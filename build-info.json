@@ -1,9 +1,9 @@
 {
-  "version": "b90a86965d5036f390dc",
-  "releaseVersion": "2.21.0",
-  "buildNumber": 53,
+  "version": "22551b4dae35f9c8cc19",
+  "releaseVersion": "2.21.1",
+  "buildNumber": 54,
   "fileCount": 11871,
-  "totalBytes": 435123465,
+  "totalBytes": 435123703,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18754,
-      "sha256": "c41d14469eac6afce708eadb236189f53b1d4a69317aed227204273d0ab5771a"
+      "bytes": 18977,
+      "sha256": "6c3ff98865958f20b89031e718b033d8d0b24412adc1857ae5279728f7b2f6ad"
     },
     {
       "path": "app-manifest.json",
@@ -58862,8 +58862,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1411360,
-      "sha256": "11ff57db791fba1648e3fadbaf407f8d9f3635d0ce7be3a6800bb5960a41c0b2"
+      "bytes": 1411375,
+      "sha256": "212592d4a365ed0f5dc778198c1479624d7640c4c81f92f9c85dd3b8c0dd9ba5"
     },
     {
       "path": "web/build/main-BT36rxL4.css",

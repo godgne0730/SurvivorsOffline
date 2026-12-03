@@ -29,7 +29,7 @@ export const firstCues={
   roundhouse: {pc_bowling:'bowling_bash', pc_fullmoon_kick_fullmoon_kick:'ef_bash'},
   shuriken: {str_setsudan:'ef_dancingknife', pc_setsudan:'attack_dagger'},
   triple_action: {pc_pierce:'gs_rapidshower', pc_stun:'hammerfall', str_tracking:'hammerfall', str_firehit3:'ef_firehit'},
-  rapid_shower: {str_tracking:'hunter_detecting', fx_crit:'gunfire'},
+  rapid_shower: {str_tracking:'hunter_detecting', fx_crit:'shot_pistol'},
   spread_attack: {fx_crit:'gs_tripleaction', str_tracking:'hunter_detecting'},
   desperado: {fx_crit:'gs_rapidshower'},
   blessing: {pc_sanctuary:'bell_ding', pc_impositio:'heal'},

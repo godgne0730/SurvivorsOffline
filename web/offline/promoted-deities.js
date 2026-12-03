@@ -12,7 +12,14 @@ const reach = 680;
 
 export function promotedRules(id) {return riteFor(id)?.rules;}
 
-const warmed=new WeakSet();
+const warmed=new WeakSet(), warmedMoves=new WeakSet();
+function warmMove(weapon,move) {
+  if (warmedMoves.has(weapon)) return;
+  const native=globalThis.ROClassicNative;
+  if (!native) return;
+  for (const key of [move.fx,...move.extraFx??[]]) native.warm(key);
+  warmedMoves.add(weapon);
+}
 export function warmPromoted(weapon) {
   const rite=riteFor(weapon.id);
   if (!rite||warmed.has(weapon)) return;
@@ -50,7 +57,7 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon),isDe
   const aim=ground|| (target&&point(target));
   const selected=()=>playing(game)&&current();
   function fx(p,key=rite.fx) {
-    if (!p || !selected() || (game.fxRoom && !game.fxRoom())) return;
+    if (!p || !key || !selected() || (game.fxRoom && !game.fxRoom())) return;
     const effect=globalThis.ROClassicNative.str(key,p.x,p.y);
     if (effect) {
       // The 3D overlay projects anchor into view.position every frame.
@@ -121,9 +128,9 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon),isDe
     const a=point(from),b=point(to);
     repeat(n,gap,i=>{const t=(i+1)/n;pulse({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t},r,value,status);});
   }
-  function cross(p,length,width,value,status={}) {
-    for(const axis of [0,Math.PI/2]) line(step(p,axis,-length),step(p,axis,length),width,value,status);
-    fx(p);
+  function cross(p,length,width,value,status={},key=rite.fx) {
+    for(const axis of [0,Math.PI/2]) line(step(p,axis,-length),step(p,axis,length),width,value,status,key);
+    fx(p,key);
   }
   // Use the same knockback physics and boss immunity as the base game, with the origin behind the enemy.
   function pull(p,r,strength) {
@@ -171,9 +178,10 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon),isDe
     voice:(key=rite.sound)=>sound(key,.32,2)};
 }
 
-export function castExtendedWeapon(game,weapon,move,sound) {
+export function castExtendedWeapon(game,weapon,move,sound,screenDirection) {
   const current=inEncounter(game,weapon,false);
   if(!playing(game)||!current())return false;
+  warmMove(weapon,move);
   const context=battle(game,weapon,move,sound,current,false);
   if(!context.target)return false;
   const distance=context.distance(context.source,context.aim);
@@ -181,6 +189,7 @@ export function castExtendedWeapon(game,weapon,move,sound) {
   if(distance){
     game.player.facingX=(context.aim.x-context.source.x)/distance;
     game.player.facingY=(context.aim.y-context.source.y)/distance;
+    game.player.sprite.dir=screenDirection(game.player.facingX,game.player.facingY);
   }
   context.voice();move.cast(context);
   const signature=move.signature,rank=signature&&game.stats.ext?.[signature.key];

@@ -1,9 +1,9 @@
 {
-  "version": "22551b4dae35f9c8cc19",
-  "releaseVersion": "2.21.1",
-  "buildNumber": 54,
-  "fileCount": 11871,
-  "totalBytes": 435123703,
+  "version": "40c3e961e00aa1057b9b",
+  "releaseVersion": "2.21.2",
+  "buildNumber": 55,
+  "fileCount": 11958,
+  "totalBytes": 437141213,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18977,
-      "sha256": "6c3ff98865958f20b89031e718b033d8d0b24412adc1857ae5279728f7b2f6ad"
+      "bytes": 19533,
+      "sha256": "5777c3ac4511f637f7e93e31482bcc475f159a139b4f50f18f4bd8a26d9dd9ad"
     },
     {
       "path": "app-manifest.json",
@@ -14132,8 +14132,8 @@
     },
     {
       "path": "web/assets/manifest.json",
-      "bytes": 743743,
-      "sha256": "d6c02b7ea43793af4a555de23c187fb8269f33c2bbe761434fa650808bbbd82f"
+      "bytes": 747019,
+      "sha256": "73319fcdace12ff3123747facb42a77f1daa0cf699017d94b206f81b4d23098f"
     },
     {
       "path": "web/assets/maps/abyss_03/altitude.bin",
@@ -33557,8 +33557,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_kagerou_m_dagger.json",
-      "bytes": 6245,
-      "sha256": "d1c683cfea9b679280ed23a4a0282e1260e46273da22f0eb9b7499bc087befb4"
+      "bytes": 6581,
+      "sha256": "659ef26b7ea0a5637b3976ee0640e0f1ecec2bb92199eb57f379d20674847519"
     },
     {
       "path": "web/assets/parts/equip/advanced_kagerou_m_dagger.pal.png",
@@ -33572,8 +33572,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_kagerou_m_huuma.json",
-      "bytes": 6028,
-      "sha256": "b39b9e997b9424126dd9704e867096dfe246e8425497c1c937a9e7e30c733919"
+      "bytes": 6372,
+      "sha256": "7f0cf171e5fb80fc12c1152e0d0ef2c0d5c7f14870b90f7562f22479f5a6b962"
     },
     {
       "path": "web/assets/parts/equip/advanced_kagerou_m_huuma.pal.png",
@@ -33587,8 +33587,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_oboro_f_dagger.json",
-      "bytes": 6087,
-      "sha256": "c6fc9a32639b27c55bff6bef834bd78bf847dfceeeb5e9decf140e8252ddf3ed"
+      "bytes": 6431,
+      "sha256": "262b66ba38e96c2d61fad1b34034602aaa53b839eaf474975a1e9b246ad992d3"
     },
     {
       "path": "web/assets/parts/equip/advanced_oboro_f_dagger.pal.png",
@@ -33602,8 +33602,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_oboro_f_huuma.json",
-      "bytes": 5676,
-      "sha256": "d9828ba070193e929db9f47d0ed0ada02cf71955cb45f1d9626e1330f212ca3f"
+      "bytes": 6048,
+      "sha256": "0e037ca73c039de98f6553bf0d9d7c1c0753a025e50724ac7f6ae4780f6c7da5"
     },
     {
       "path": "web/assets/parts/equip/advanced_oboro_f_huuma.pal.png",
@@ -33616,9 +33616,24 @@
       "sha256": "ab9eecbaab6e15e895ce65285acbc5264de30e1992583f47e6df9fccd99be073"
     },
     {
+      "path": "web/assets/parts/equip/advanced_rebellion_f_gatling.json",
+      "bytes": 6283,
+      "sha256": "77dc6e2c7f5e2234f8f404e1124a1e5dca1d6a1f1b08579a023bd98667393cbf"
+    },
+    {
+      "path": "web/assets/parts/equip/advanced_rebellion_f_gatling.pal.png",
+      "bytes": 560,
+      "sha256": "4e39ddd7d19b84e68686a57fd9edb7219e15eed4be2a07f2fd34180c0636c46d"
+    },
+    {
+      "path": "web/assets/parts/equip/advanced_rebellion_f_gatling.png",
+      "bytes": 24996,
+      "sha256": "a0bda71d0d311adfc8fbdb9ac3a42ad56e942f9e0c7a45035bb63be23e0e83e5"
+    },
+    {
       "path": "web/assets/parts/equip/advanced_rebellion_f_launcher.json",
-      "bytes": 5976,
-      "sha256": "e26309a724a2462d90dc1c3a601507bdf59eae00211bfd9dc386cef5e1a3939a"
+      "bytes": 6320,
+      "sha256": "21d2b8812853bace920764309555f023aaf2e694be7703c4c397595243f4e85c"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_launcher.pal.png",
@@ -33632,8 +33647,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_pistol.json",
-      "bytes": 6065,
-      "sha256": "f5ef7d2f8bcc9da622b7452edee2448f10026dcb9b98a60331cdba610c948530"
+      "bytes": 6401,
+      "sha256": "2d5f84f8b7e8aefd3970494ba694182435124b964338cd5bb43f49cdaadef10d"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_pistol.pal.png",
@@ -33647,8 +33662,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_rifle.json",
-      "bytes": 5919,
-      "sha256": "5b32dd00c4fc1a794ad29d3d4a3944406c73cc1a160f242662d856baef802bbc"
+      "bytes": 6263,
+      "sha256": "405afb1db230ba96e7b49d686237f0f364be20badc752f0ff193534c8ad6bf6e"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_rifle.pal.png",
@@ -33662,8 +33677,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_shotgun.json",
-      "bytes": 5974,
-      "sha256": "a0ac04cebe574aac524d112fecc44e446e8fc28fbfb20081776a131fdd7b4b65"
+      "bytes": 6318,
+      "sha256": "10806d9b4c3389c2856893d496eaa9c6bf5cada8fc48ced9c8bb3f5f8e305f44"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_f_shotgun.pal.png",
@@ -33676,9 +33691,24 @@
       "sha256": "983045e5a9e7c75108f82533e9dbcc6fc13452b76ae5a48feac7fb5904ecc9d8"
     },
     {
+      "path": "web/assets/parts/equip/advanced_rebellion_m_gatling.json",
+      "bytes": 6305,
+      "sha256": "312b87df6744088dffe11a05dc1bdb916ae4165b44204fdaf76534dcb3492c43"
+    },
+    {
+      "path": "web/assets/parts/equip/advanced_rebellion_m_gatling.pal.png",
+      "bytes": 560,
+      "sha256": "4e39ddd7d19b84e68686a57fd9edb7219e15eed4be2a07f2fd34180c0636c46d"
+    },
+    {
+      "path": "web/assets/parts/equip/advanced_rebellion_m_gatling.png",
+      "bytes": 21600,
+      "sha256": "5e8f6e6fd1ae7a3500934d747c98511653ed42dda26203f82fe2380519be60b9"
+    },
+    {
       "path": "web/assets/parts/equip/advanced_rebellion_m_launcher.json",
-      "bytes": 6048,
-      "sha256": "7589ae178b69d2a156e56653e30d5e5bce3217f1dfac312affcebfbadc5dec86"
+      "bytes": 6392,
+      "sha256": "fe809f372e91e90bf8b184ed726658037cbbd09f2b7491017f10122ed140936f"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_launcher.pal.png",
@@ -33692,8 +33722,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_pistol.json",
-      "bytes": 6070,
-      "sha256": "aa8905dc044817d6601834f82f35efd84dcc89b1324a2a40183368208cf5c6d9"
+      "bytes": 6406,
+      "sha256": "cc5859a92c20851be55294bff35249db18aeb079a4b0fbd1aeee49b4b8a43925"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_pistol.pal.png",
@@ -33707,8 +33737,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_rifle.json",
-      "bytes": 5838,
-      "sha256": "96a3f81f7cf13f84c9b638d993305392d46865368c4ed1565ce84eef50d36b5f"
+      "bytes": 6182,
+      "sha256": "be6abcc2310d297d1986b74035277e8bec593d72b1cdaadad9a5ff785c658e92"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_rifle.pal.png",
@@ -33722,8 +33752,8 @@
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_shotgun.json",
-      "bytes": 6046,
-      "sha256": "e276accd1f906c0f341f6840e54359fdc5f8ef8dbb2df156bc0f0bc340501146"
+      "bytes": 6390,
+      "sha256": "d0750ee495b94f03ea6e40e631201275d3e6e889cb6b7107c61b58946fbda3e9"
     },
     {
       "path": "web/assets/parts/equip/advanced_rebellion_m_shotgun.pal.png",
@@ -33734,6 +33764,46 @@
       "path": "web/assets/parts/equip/advanced_rebellion_m_shotgun.png",
       "bytes": 8273,
       "sha256": "2f2684669b3caf254807ab68f81ab750c8cc7db79bda1ed176d505aa6457bf92"
+    },
+    {
+      "path": "web/assets/parts/equip/field_soul_linker_f_knuckle.json",
+      "bytes": 6660,
+      "sha256": "17b9ea4e7512602f2ea891a5d8a496768aabb3596b52852b50f71ccd99e8751d"
+    },
+    {
+      "path": "web/assets/parts/equip/field_soul_linker_m_knuckle.json",
+      "bytes": 6741,
+      "sha256": "2c4c39ea587522c4f8d335bdde6bc18a0473e4817892b4d57c5c1a987a12c3b6"
+    },
+    {
+      "path": "web/assets/parts/equip/field_star_gladiator_f_book.json",
+      "bytes": 7073,
+      "sha256": "00bfda937c0d94d4383ea3d5730c5dec1a72fe6e9acabdf39a88e9d0650ec82f"
+    },
+    {
+      "path": "web/assets/parts/equip/field_star_gladiator_f_knuckle.json",
+      "bytes": 7053,
+      "sha256": "9cbaa137aacddf522268b8496a407c8b322f12589949a328fc1c08fdb2f9a357"
+    },
+    {
+      "path": "web/assets/parts/equip/field_star_gladiator_m_book.json",
+      "bytes": 6923,
+      "sha256": "7d1723c4e15a99aae9bf1db078a2bf4c8396c8dc7bc8ff94c29d23f1df7f4979"
+    },
+    {
+      "path": "web/assets/parts/equip/field_star_gladiator_m_knuckle.json",
+      "bytes": 6881,
+      "sha256": "39fef1a4f472b10d90c6b1197ce9a13830ea3def1cc0198840d929a61a0a9a4c"
+    },
+    {
+      "path": "web/assets/parts/equip/field_taekwon_f_knuckle.json",
+      "bytes": 6910,
+      "sha256": "c6b7624cb2ced344d6387e38d15bfd0ba1794c096de8c67b52b411c9251ef143"
+    },
+    {
+      "path": "web/assets/parts/equip/field_taekwon_m_knuckle.json",
+      "bytes": 6714,
+      "sha256": "c5a59f6c0424fd9a01b52be556206659718b6df5eb594dfbbbfc25d92090e351"
     },
     {
       "path": "web/assets/parts/equip/pc_acolyte_f_1611.json",
@@ -48521,6 +48591,11 @@
       "sha256": "4aaff7b37d9a4f6568d0bfbaf57d745a431b32d62e2a26dbc05de246476cbbd7"
     },
     {
+      "path": "web/assets/sounds/attack_book.wav",
+      "bytes": 12684,
+      "sha256": "49f72ad968636599fbe994594e5d1da36da914f00f3cdb2c9d9d3a99eb644fbe"
+    },
+    {
       "path": "web/assets/sounds/attack_bow1.wav",
       "bytes": 14214,
       "sha256": "d06ce701dd7ee7af60ae638aa509985e7fdd24748939307a7fa114245a8fbb83"
@@ -48534,6 +48609,16 @@
       "path": "web/assets/sounds/attack_dagger.wav",
       "bytes": 4582,
       "sha256": "9f75af63360c3e8a9724d7a4ef58aed89c9e6c86980efe0539a217f0b8e3301b"
+    },
+    {
+      "path": "web/assets/sounds/attack_fist.wav",
+      "bytes": 14644,
+      "sha256": "3838bbc07c3906489e0fbed3647e594c25799bf12556309bbda5a2a774e6c096"
+    },
+    {
+      "path": "web/assets/sounds/attack_rod.wav",
+      "bytes": 9556,
+      "sha256": "b63b90e96c622fc10c5b2a341644afc5012ab0473eeb1c35679ab29882e24f80"
     },
     {
       "path": "web/assets/sounds/autocounter.wav",
@@ -49614,6 +49699,16 @@
       "path": "web/assets/sounds/hit_fist4.wav",
       "bytes": 9200,
       "sha256": "4cbe3ac2a13fa9e11e1faa5192e269ac18518b52edce8f128935c132ab32acec"
+    },
+    {
+      "path": "web/assets/sounds/hit_mace.wav",
+      "bytes": 16114,
+      "sha256": "54aef95af378a442c4b500f7b5535dfbe76c593ce6a614a48baa04637c47e72c"
+    },
+    {
+      "path": "web/assets/sounds/hit_rod.wav",
+      "bytes": 12576,
+      "sha256": "eae40a60273ca176bf22e0bcd253108c9ba6a01bc34a047be9d3d3a7b73db45d"
     },
     {
       "path": "web/assets/sounds/hit_sword.wav",
@@ -50721,6 +50816,31 @@
       "sha256": "479dfd56d5bedd64b0571e2b51e27f5cebebb115edf0652a5891c7d4fa755e0d"
     },
     {
+      "path": "web/assets/sounds/shot_gatling.wav",
+      "bytes": 8768,
+      "sha256": "3d4a195fc5bfdb00ba7b15bc8ca77f99d28427a09667016c35e807edb59656a2"
+    },
+    {
+      "path": "web/assets/sounds/shot_launcher.wav",
+      "bytes": 38844,
+      "sha256": "5f264ed5f4404381cd5e790f8e504ff1e7a5a42d25ff23b49913dcea4066a10a"
+    },
+    {
+      "path": "web/assets/sounds/shot_pistol.wav",
+      "bytes": 14012,
+      "sha256": "d5ae937e810b3cda2bb5a2b2483ca819115e956aa14a0a1f08a5957ea3dc99b0"
+    },
+    {
+      "path": "web/assets/sounds/shot_rifle.wav",
+      "bytes": 21948,
+      "sha256": "1bd9f6350fb66873f593032a337ac13bf3399df7cc14ea45792807d01984f50f"
+    },
+    {
+      "path": "web/assets/sounds/shot_shotgun.wav",
+      "bytes": 50502,
+      "sha256": "9db561482b8442935f41f1fa510a99c4203c8ff17dcaff09e0842d727661d811"
+    },
+    {
       "path": "web/assets/sounds/siroma_attack.wav",
       "bytes": 69376,
       "sha256": "2bc81b51c4f2a2a69ac0cf5bc270f74b86574d49c71b9ebc6b4c9516269e4a82"
@@ -50759,6 +50879,66 @@
       "path": "web/assets/sounds/skel_soldier_attack.wav",
       "bytes": 9636,
       "sha256": "593adb5cc087381f5ae45b70d3db4f0e4535a56230da633805cd2c0ad020e238"
+    },
+    {
+      "path": "web/assets/sounds/skill_anti_materiel.wav",
+      "bytes": 58756,
+      "sha256": "2eef1077a181c8a138226fa0b0088e4d6645c192940059bd74c323207ae8a949"
+    },
+    {
+      "path": "web/assets/sounds/skill_crimson_marker.wav",
+      "bytes": 67200,
+      "sha256": "2ac10bda348c4f24f3e60201cefbfae728c9274cb943ee380748a4692668de45"
+    },
+    {
+      "path": "web/assets/sounds/skill_dragon_tail.wav",
+      "bytes": 58884,
+      "sha256": "2c643e95b3f5eba8316a0ac5afb1544f293279c22a24375762adfc9f2d092228"
+    },
+    {
+      "path": "web/assets/sounds/skill_fire_rain.wav",
+      "bytes": 117760,
+      "sha256": "515e9041bfb922bc6bf90ba75e76c130d3d0ab871b40948fcbdfcedab3781ac2"
+    },
+    {
+      "path": "web/assets/sounds/skill_flying_kick.wav",
+      "bytes": 20492,
+      "sha256": "2f440661f7fab938ff89df0c000f4644b48c733e3a04b62af97a890a79981fff"
+    },
+    {
+      "path": "web/assets/sounds/skill_hammer_of_god.wav",
+      "bytes": 55168,
+      "sha256": "326b9a3d5ca640066978b7c3649eb03517cd403df11a5eac009021e2e19a3bc3"
+    },
+    {
+      "path": "web/assets/sounds/skill_high_jump.wav",
+      "bytes": 44424,
+      "sha256": "db7c41155d798a926900df527c986fd318a12adf33fd6cf896b3c70ccb3ac935"
+    },
+    {
+      "path": "web/assets/sounds/skill_howling_mine.wav",
+      "bytes": 90496,
+      "sha256": "a94c444150763b15a259769b5e232e0d12ca1ed3fd1627991324c6a1da64c5f3"
+    },
+    {
+      "path": "web/assets/sounds/skill_mist_slash.wav",
+      "bytes": 40838,
+      "sha256": "5ed5cb9c11bc161ba4ca6419f7eb6de01cdbf6e23e013fd102a6b93e275673c0"
+    },
+    {
+      "path": "web/assets/sounds/skill_shattering_storm.wav",
+      "bytes": 205440,
+      "sha256": "5f6bd000ab0940be591b5114725162d946282ed59e8904cb8419f6ac77bbd6e2"
+    },
+    {
+      "path": "web/assets/sounds/skill_slug_shot.wav",
+      "bytes": 89728,
+      "sha256": "ff9a955f4ea66db2c6543b44d7eeddcf310edba31700f4a5fdbbe1891be82e88"
+    },
+    {
+      "path": "web/assets/sounds/skill_wind_blade.wav",
+      "bytes": 25284,
+      "sha256": "d99e88940b2542f5d5e12bf983f4dcccf1720f982b4a4b296fd9b9e5805a6257"
     },
     {
       "path": "web/assets/sounds/snowier_attack.wav",
@@ -55346,6 +55526,256 @@
       "sha256": "bbf0277c372e33b1a8ed298e33fc3d007e25277f0a3a024039901e1c204faed1"
     },
     {
+      "path": "web/assets/str/extended/bulls_eye.json",
+      "bytes": 4063,
+      "sha256": "b5dba0c2c297c49c8211df0a5de3f5ad28966bf5dc2870a9e37cc98e17aca3bb"
+    },
+    {
+      "path": "web/assets/str/extended/crimson_marker.json",
+      "bytes": 1902,
+      "sha256": "89e8fe167b4298987ce98e01c2ea796a1fa1ed76e31d3368b69c7401bb58b702"
+    },
+    {
+      "path": "web/assets/str/extended/crimson_marker_shield.json",
+      "bytes": 7973,
+      "sha256": "e9e24c23550277d93ca7362c297d6658a82e8d6322e39fc3e71a1b6fb9d3b128"
+    },
+    {
+      "path": "web/assets/str/extended/cross_cut.json",
+      "bytes": 7440,
+      "sha256": "8b21f70578fbadf6e138cec105ebb4e12b35aa7aef7c385f3bfaf1379a0d785a"
+    },
+    {
+      "path": "web/assets/str/extended/dragon_tail.json",
+      "bytes": 30107,
+      "sha256": "a8854ba4d95d9661da89b84a7381b2c90d92eaeb77406dc10031bc2795ea018e"
+    },
+    {
+      "path": "web/assets/str/extended/fire_dance_rebel.json",
+      "bytes": 44629,
+      "sha256": "3b9eced61e9d1cd87987587381c6cffaf8f56201310d03801e8f9fae481e4f6f"
+    },
+    {
+      "path": "web/assets/str/extended/fire_rain.json",
+      "bytes": 67619,
+      "sha256": "2df46ad985c7fc135c229ab4bf414b30f385b9194368aa415e6f0a5e71cf2f14"
+    },
+    {
+      "path": "web/assets/str/extended/howling_mine.json",
+      "bytes": 4333,
+      "sha256": "25c896ae630beb6ba2ab3d901cdafa27a5bb2db40a327bb115ffb7f3f5c8f91d"
+    },
+    {
+      "path": "web/assets/str/extended/mist_0.png",
+      "bytes": 1871,
+      "sha256": "049bb940385da5ff7ba2154769f75738ce1ba15d32a3339fc11fe25c74e282e7"
+    },
+    {
+      "path": "web/assets/str/extended/mist_1.png",
+      "bytes": 1478,
+      "sha256": "50566d125876a939c49190f81bf1828b5f8eb738c06bbf791ff4e22f07d3e050"
+    },
+    {
+      "path": "web/assets/str/extended/mist_2.png",
+      "bytes": 1829,
+      "sha256": "81bf408a08773e6af989bd5a0a2743e0f852469ab40ccd24d99f7989bce86ca5"
+    },
+    {
+      "path": "web/assets/str/extended/mist_3.png",
+      "bytes": 1865,
+      "sha256": "576a7b88a96ff42860716b14e6ca682a48ecc4b990b1b16707f0c15528db968f"
+    },
+    {
+      "path": "web/assets/str/extended/mist_4.png",
+      "bytes": 1049,
+      "sha256": "6995b5133f32c9d78a6a371fdc0f14dd08d0e4a47c16473bd92ebab8e24c3c0d"
+    },
+    {
+      "path": "web/assets/str/extended/mist_5.png",
+      "bytes": 469,
+      "sha256": "ce9709ed6197633591bed4008dd3848a1be9472b8bf990bdb2f2aec11a7ffd36"
+    },
+    {
+      "path": "web/assets/str/extended/mist_6.png",
+      "bytes": 516,
+      "sha256": "8edce54777182b73f7825086553c06c0e8cea343fc770954a0e1837a03abc0fa"
+    },
+    {
+      "path": "web/assets/str/extended/mist_7.png",
+      "bytes": 664,
+      "sha256": "4602db363b560198deda0f25182441d54a6f225747cc54db30962a3ed8921b77"
+    },
+    {
+      "path": "web/assets/str/extended/mist_8.png",
+      "bytes": 293,
+      "sha256": "a5f6ee5a350a75b39c424bffe0d8e40b0ef5bea58d7c6c7b1fffb596dc67484f"
+    },
+    {
+      "path": "web/assets/str/extended/mist_slash.json",
+      "bytes": 5417,
+      "sha256": "90ccd1cad45569258fa4f7a10061cca9b04775d23ab57c965f2d3be28b6fb085"
+    },
+    {
+      "path": "web/assets/str/extended/mist_slash_left.json",
+      "bytes": 5413,
+      "sha256": "a44f7dda076a7d818feb1a175bee9e13c2f0238cdd9ef9b598389df0e7d82a71"
+    },
+    {
+      "path": "web/assets/str/extended/shattering_storm.json",
+      "bytes": 28621,
+      "sha256": "7b01ed3b4b0458817e0b19585b2862e4a0305c3ad057c5457e2674e90ed9dc43"
+    },
+    {
+      "path": "web/assets/str/extended/slug_shot.json",
+      "bytes": 97590,
+      "sha256": "3fab7fdc4338b036fa135d617a9e4c0909566272141418e1c23ec7dabdd6893b"
+    },
+    {
+      "path": "web/assets/str/extended/t_0083befb4245714f41.png",
+      "bytes": 2196,
+      "sha256": "0083befb4245714f412d87c1333086110972fab6e6764b0c6ac866364191225b"
+    },
+    {
+      "path": "web/assets/str/extended/t_0352f12335caa3f93a.png",
+      "bytes": 18135,
+      "sha256": "0352f12335caa3f93a315c33e58b687ef52791220cf59b82e6cb79fe3b8effb0"
+    },
+    {
+      "path": "web/assets/str/extended/t_0eaa1c9cf75a06ac1e.png",
+      "bytes": 58118,
+      "sha256": "0eaa1c9cf75a06ac1e409f267387db9dacfd4c51c7aeec2cb81a656a01fd438b"
+    },
+    {
+      "path": "web/assets/str/extended/t_13382325732da5c658.png",
+      "bytes": 8597,
+      "sha256": "13382325732da5c6583464361195cf46853918cd571d50f03484c32388a68e86"
+    },
+    {
+      "path": "web/assets/str/extended/t_168ce8543b2dac2116.png",
+      "bytes": 1538,
+      "sha256": "168ce8543b2dac21164a94469f8bb1fcbe50f6f2f174d829a54be0d4278651dd"
+    },
+    {
+      "path": "web/assets/str/extended/t_19f3cc0e0ae71991d7.png",
+      "bytes": 16346,
+      "sha256": "19f3cc0e0ae71991d75978baa7473533d92f008e157ffde231cf8ccaf718ccd9"
+    },
+    {
+      "path": "web/assets/str/extended/t_378b61a7b5a47dd969.png",
+      "bytes": 22764,
+      "sha256": "378b61a7b5a47dd969c6afef0545ad35c7f5d8303d8f709270541407e6d24724"
+    },
+    {
+      "path": "web/assets/str/extended/t_4144acd99382511b39.png",
+      "bytes": 30838,
+      "sha256": "4144acd99382511b3937533c68d23584ce07d80e6b7332ef2960392d2b4dda28"
+    },
+    {
+      "path": "web/assets/str/extended/t_58e1077d178bdfa6e5.png",
+      "bytes": 25817,
+      "sha256": "58e1077d178bdfa6e553ab64d63c0c6903a919a6409a1304add1c400a8535ed8"
+    },
+    {
+      "path": "web/assets/str/extended/t_594cd2c4b400a58db4.png",
+      "bytes": 13905,
+      "sha256": "594cd2c4b400a58db4079b80d8f0d0cca7da95499448988916cecc9e50ca7b07"
+    },
+    {
+      "path": "web/assets/str/extended/t_74359f439283f54de2.png",
+      "bytes": 13668,
+      "sha256": "74359f439283f54de29e6c596368730df740d0fee737802ec699d800f21eb039"
+    },
+    {
+      "path": "web/assets/str/extended/t_7a5a2d86f7af922f9f.png",
+      "bytes": 24254,
+      "sha256": "7a5a2d86f7af922f9f5099be0dcb42b6b181889e1dcd888a51062be44350ab37"
+    },
+    {
+      "path": "web/assets/str/extended/t_7d7a900894a4420a07.png",
+      "bytes": 57677,
+      "sha256": "7d7a900894a4420a0756556ef1a44ecbe57169b7dc5b5df8bac842903205e9cc"
+    },
+    {
+      "path": "web/assets/str/extended/t_7e4e14e35dfb0ce256.png",
+      "bytes": 3367,
+      "sha256": "7e4e14e35dfb0ce2566a8442b892a0b1bf33fa80324e2393ed3d674723dc9fab"
+    },
+    {
+      "path": "web/assets/str/extended/t_7ea2ac160f07d540f8.png",
+      "bytes": 12852,
+      "sha256": "7ea2ac160f07d540f8adc473c7e4e80a2a4fa17921c0cec30ff2ac50467ea7ab"
+    },
+    {
+      "path": "web/assets/str/extended/t_8298bc59aff03e55c2.png",
+      "bytes": 12050,
+      "sha256": "8298bc59aff03e55c24c40328bc3cdc910781d6a188236215dd21fba74b39c12"
+    },
+    {
+      "path": "web/assets/str/extended/t_89823d4ae180842055.png",
+      "bytes": 25155,
+      "sha256": "89823d4ae180842055a406ad884a0f18a53ad3dc9675455166313f63fb403fca"
+    },
+    {
+      "path": "web/assets/str/extended/t_996e8597edc108612e.png",
+      "bytes": 17526,
+      "sha256": "996e8597edc108612e87614d96ecd6132065808ff43b608a2f2ff788f4b5cea0"
+    },
+    {
+      "path": "web/assets/str/extended/t_ac78642657a1d53459.png",
+      "bytes": 13411,
+      "sha256": "ac78642657a1d5345940ec124a731d1fb8a56243b7d2932cf7b807003833c75e"
+    },
+    {
+      "path": "web/assets/str/extended/t_acab366f755b94e9c6.png",
+      "bytes": 11308,
+      "sha256": "acab366f755b94e9c675a62220fbcfc6c212133b4380b37f3b5bd5fb118497bb"
+    },
+    {
+      "path": "web/assets/str/extended/t_b2a3536f731d164551.png",
+      "bytes": 7498,
+      "sha256": "b2a3536f731d1645510b699f685dd820d34fd314bed91cb823dc03354c512ee6"
+    },
+    {
+      "path": "web/assets/str/extended/t_c115c8fddc9e29605b.png",
+      "bytes": 5703,
+      "sha256": "c115c8fddc9e29605b61416dfb27626d9971c97540c97a376582a2f7e11f5149"
+    },
+    {
+      "path": "web/assets/str/extended/t_ca7cb595a3edaf2190.png",
+      "bytes": 21722,
+      "sha256": "ca7cb595a3edaf2190265fa219bd1ed9bf08ea914f7061c1309aa8f71a2a4ed8"
+    },
+    {
+      "path": "web/assets/str/extended/t_ce2bf98370f3628ab8.png",
+      "bytes": 912,
+      "sha256": "ce2bf98370f3628ab8a3d3c72f58d3c2ea7d3901baf29049a88d6084f69000ca"
+    },
+    {
+      "path": "web/assets/str/extended/t_e32eaf901a101c1ad5.png",
+      "bytes": 21015,
+      "sha256": "e32eaf901a101c1ad57fe91bb5981cacb107b0a2ec1e8c8312135289b5888165"
+    },
+    {
+      "path": "web/assets/str/extended/t_f436aac0c570098240.png",
+      "bytes": 3866,
+      "sha256": "f436aac0c570098240e11b5b2e869e1a17187693a8b454917e25221359a9e926"
+    },
+    {
+      "path": "web/assets/str/extended/t_fa3b23e2b205acb3ec.png",
+      "bytes": 13844,
+      "sha256": "fa3b23e2b205acb3ec3ed34232f19f70ad4cf6e76dd314dc080f7cd81a5e15a2"
+    },
+    {
+      "path": "web/assets/str/extended/t_fa40c1c6c967ceda25.png",
+      "bytes": 13054,
+      "sha256": "fa40c1c6c967ceda25107d8dd9c21110823f07b2c026d20a9b58f52ccbd6659d"
+    },
+    {
+      "path": "web/assets/str/extended/t_fbf9cd5d7f8dda165e.png",
+      "bytes": 21970,
+      "sha256": "fbf9cd5d7f8dda165e146c67397343c296c7298382fd0f5c44f08d896933cc66"
+    },
+    {
       "path": "web/assets/str/fx_crit/str.json",
       "bytes": 11224,
       "sha256": "d61e62eff793eff688f856448dc9536bd2d366720a9df68b5f154d311a37ecb5"
@@ -58862,8 +59292,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1411375,
-      "sha256": "212592d4a365ed0f5dc778198c1479624d7640c4c81f92f9c85dd3b8c0dd9ba5"
+      "bytes": 1411860,
+      "sha256": "0d05e6902d39bfb0c1ea3b6ca13dedda61ed3ce668afc6e20b8db067f1d42100"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -58872,8 +59302,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2848941,
-      "sha256": "3721ae1bcd86de19266fba4264c0fd56f4468350ccc2680475cb6b87ad7f6811"
+      "bytes": 2849427,
+      "sha256": "4208a2729acd35c79b49cce751ec5958ed265ff484e3906dfd23129c4aa631b2"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -59152,8 +59582,8 @@
     },
     {
       "path": "web/offline/deity-sounds.js",
-      "bytes": 5859,
-      "sha256": "2a1c0c2f4c51612a9ee5c94392638032ddb781385c427da6e219f9f235d69333"
+      "bytes": 5863,
+      "sha256": "df7fc4add39309369bec91167d32f83910a087c18c740616069c316d58d0a0b4"
     },
     {
       "path": "web/offline/desktop-martial.js",
@@ -59172,8 +59602,8 @@
     },
     {
       "path": "web/offline/extended-jobs.js",
-      "bytes": 23346,
-      "sha256": "e7cd7739066d599acafe1143d528bad1430890b388c76fbc914620ef63d052ea"
+      "bytes": 24707,
+      "sha256": "842d68e4de0066fb26c5d4a4e71390e122fed8144704a67bd495d355ba02dcaa"
     },
     {
       "path": "web/offline/first-deities.js",
@@ -59267,8 +59697,8 @@
     },
     {
       "path": "web/offline/promoted-deities.js",
-      "bytes": 10762,
-      "sha256": "9088d48ce7799df7d9d51c34c50e7bc8767af67e291d13d080cda1f5b9c069c0"
+      "bytes": 11179,
+      "sha256": "4c7bc6a837c633c386653b484fab87f6d653e4c7231450559ea84f7fd1e18130"
     },
     {
       "path": "web/offline/promoted-rites.js",
@@ -59282,8 +59712,8 @@
     },
     {
       "path": "web/offline/skill-deities.md",
-      "bytes": 62545,
-      "sha256": "f7f6a9e3b470784e03bcaa2b44486bc3a58bbdc3cdf9b93bee28e80040acb3fa"
+      "bytes": 62707,
+      "sha256": "834382845dad748f741c13b06fbd5e6502ab6fb710055696172393e2ce814bd0"
     },
     {
       "path": "web/offline/skill-glyphs/asura1.png",
@@ -59349,6 +59779,11 @@
       "path": "web/offline/video-magic.js",
       "bytes": 12194,
       "sha256": "6f4242b11e7ac3d594d30471d377aa324af5b716c8f2a05b114e183752d04a7d"
+    },
+    {
+      "path": "web/offline/weapon-audio.js",
+      "bytes": 3007,
+      "sha256": "5e0ba59e9bce538bf38e3c75d230b5fd44c59a96a3ee4df62e17e5d52f9eda00"
     },
     {
       "path": "web/splash/endless-tower-mask.svg",

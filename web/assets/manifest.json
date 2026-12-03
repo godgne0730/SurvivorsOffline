@@ -2508,7 +2508,30 @@
     "quve_damage": "sounds/quve_damage.wav",
     "quve_die": "sounds/quve_die.wav",
     "were_wolf_attack": "sounds/were_wolf_attack.wav",
-    "yoyo_hop2": "sounds/yoyo_hop2.wav"
+    "yoyo_hop2": "sounds/yoyo_hop2.wav",
+    "attack_fist": "sounds/attack_fist.wav",
+    "attack_rod": "sounds/attack_rod.wav",
+    "attack_book": "sounds/attack_book.wav",
+    "hit_rod": "sounds/hit_rod.wav",
+    "hit_mace": "sounds/hit_mace.wav",
+    "shot_pistol": "sounds/shot_pistol.wav",
+    "shot_rifle": "sounds/shot_rifle.wav",
+    "shot_gatling": "sounds/shot_gatling.wav",
+    "shot_shotgun": "sounds/shot_shotgun.wav",
+    "shot_launcher": "sounds/shot_launcher.wav",
+    "skill_flying_kick": "sounds/skill_flying_kick.wav",
+    "skill_high_jump": "sounds/skill_high_jump.wav",
+    "skill_mist_slash": "sounds/skill_mist_slash.wav",
+    "skill_wind_blade": "sounds/skill_wind_blade.wav",
+    "skill_shattering_storm": "sounds/skill_shattering_storm.wav",
+    "skill_crimson_marker": "sounds/skill_crimson_marker.wav",
+    "skill_howling_mine": "sounds/skill_howling_mine.wav",
+    "skill_dragon_tail": "sounds/skill_dragon_tail.wav",
+    "skill_fire_rain": "sounds/skill_fire_rain.wav",
+    "skill_slug_shot": "sounds/skill_slug_shot.wav",
+    "skill_hammer_of_god": "sounds/skill_hammer_of_god.wav",
+    "skill_anti_materiel": "sounds/skill_anti_materiel.wav",
+    "skill_freezing_spear": "sounds/ef_icearrow1.wav"
   },
   "bgm": {
     "field": "bgm/field.mp3",
@@ -19407,7 +19430,9 @@
           "1615": "parts/equip/wpn_soul_linker_m_rod.json",
           "1616": "parts/equip/wpn_soul_linker_m_rod.json",
           "39016": "parts/equip/wpn_soul_linker_m_rod.json",
-          "39017": "parts/equip/wpn_soul_linker_m_rod.json"
+          "39017": "parts/equip/wpn_soul_linker_m_rod.json",
+          "1801": "parts/equip/field_soul_linker_m_knuckle.json",
+          "1806": "parts/equip/field_soul_linker_m_knuckle.json"
         },
         "f": {
           "1601": "parts/equip/wpn_soul_linker_f_rod.json",
@@ -19423,7 +19448,9 @@
           "1615": "parts/equip/wpn_soul_linker_f_rod.json",
           "1616": "parts/equip/wpn_soul_linker_f_rod.json",
           "39016": "parts/equip/wpn_soul_linker_f_rod.json",
-          "39017": "parts/equip/wpn_soul_linker_f_rod.json"
+          "39017": "parts/equip/wpn_soul_linker_f_rod.json",
+          "1801": "parts/equip/field_soul_linker_f_knuckle.json",
+          "1806": "parts/equip/field_soul_linker_f_knuckle.json"
         }
       },
       "gunslinger": {
@@ -19755,7 +19782,8 @@
           "13164": "parts/equip/advanced_rebellion_m_rifle.json",
           "13155": "parts/equip/advanced_rebellion_m_shotgun.json",
           "13156": "parts/equip/advanced_rebellion_m_shotgun.json",
-          "13160": "parts/equip/advanced_rebellion_m_launcher.json"
+          "13160": "parts/equip/advanced_rebellion_m_launcher.json",
+          "13158": "parts/equip/advanced_rebellion_m_gatling.json"
         },
         "f": {
           "13101": "parts/equip/advanced_rebellion_f_pistol.json",
@@ -19767,7 +19795,8 @@
           "13164": "parts/equip/advanced_rebellion_f_rifle.json",
           "13155": "parts/equip/advanced_rebellion_f_shotgun.json",
           "13156": "parts/equip/advanced_rebellion_f_shotgun.json",
-          "13160": "parts/equip/advanced_rebellion_f_launcher.json"
+          "13160": "parts/equip/advanced_rebellion_f_launcher.json",
+          "13158": "parts/equip/advanced_rebellion_f_gatling.json"
         }
       },
       "rebel_artillery": {
@@ -19781,7 +19810,8 @@
           "13164": "parts/equip/advanced_rebellion_m_rifle.json",
           "13155": "parts/equip/advanced_rebellion_m_shotgun.json",
           "13156": "parts/equip/advanced_rebellion_m_shotgun.json",
-          "13160": "parts/equip/advanced_rebellion_m_launcher.json"
+          "13160": "parts/equip/advanced_rebellion_m_launcher.json",
+          "13158": "parts/equip/advanced_rebellion_m_gatling.json"
         },
         "f": {
           "13101": "parts/equip/advanced_rebellion_f_pistol.json",
@@ -19793,7 +19823,30 @@
           "13164": "parts/equip/advanced_rebellion_f_rifle.json",
           "13155": "parts/equip/advanced_rebellion_f_shotgun.json",
           "13156": "parts/equip/advanced_rebellion_f_shotgun.json",
-          "13160": "parts/equip/advanced_rebellion_f_launcher.json"
+          "13160": "parts/equip/advanced_rebellion_f_launcher.json",
+          "13158": "parts/equip/advanced_rebellion_f_gatling.json"
+        }
+      },
+      "taekwon": {
+        "m": {
+          "1801": "parts/equip/field_taekwon_m_knuckle.json",
+          "1806": "parts/equip/field_taekwon_m_knuckle.json"
+        },
+        "f": {
+          "1801": "parts/equip/field_taekwon_f_knuckle.json",
+          "1806": "parts/equip/field_taekwon_f_knuckle.json"
+        }
+      },
+      "star_gladiator": {
+        "m": {
+          "1801": "parts/equip/field_star_gladiator_m_knuckle.json",
+          "1806": "parts/equip/field_star_gladiator_m_knuckle.json",
+          "1551": "parts/equip/field_star_gladiator_m_book.json"
+        },
+        "f": {
+          "1801": "parts/equip/field_star_gladiator_f_knuckle.json",
+          "1806": "parts/equip/field_star_gladiator_f_knuckle.json",
+          "1551": "parts/equip/field_star_gladiator_f_book.json"
         }
       }
     },
@@ -21242,7 +21295,19 @@
     "pc_windhit3": "str/pc/pc_windhit3.json",
     "pc_308dad36d105": "str/pc/pc_308dad36d105.json",
     "pc_3405fc7e2a17": "str/pc/pc_3405fc7e2a17.json",
-    "str_pc_lord": "str/str_pc_lord/str.json"
+    "str_pc_lord": "str/str_pc_lord/str.json",
+    "skill_bulls_eye": "str/extended/bulls_eye.json",
+    "skill_cross_cut": "str/extended/cross_cut.json",
+    "skill_crimson_marker": "str/extended/crimson_marker.json",
+    "skill_crimson_marker_shield": "str/extended/crimson_marker_shield.json",
+    "skill_fire_dance_rebel": "str/extended/fire_dance_rebel.json",
+    "skill_howling_mine": "str/extended/howling_mine.json",
+    "skill_dragon_tail": "str/extended/dragon_tail.json",
+    "skill_fire_rain": "str/extended/fire_rain.json",
+    "skill_slug_shot": "str/extended/slug_shot.json",
+    "skill_mist_slash": "str/extended/mist_slash.json",
+    "skill_mist_slash_left": "str/extended/mist_slash_left.json",
+    "skill_shattering_storm": "str/extended/shattering_storm.json"
   },
   "fxTextures": {
     "tex_poisonbottle": "fxtex/tex_poisonbottle.png",

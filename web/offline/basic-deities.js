@@ -1,5 +1,6 @@
 // Finishing moves are attached to the same ten-attack cadence as the basic-attack deity.
 import {layers} from './classic-skill-data.js';
+import {basicCues,playDeitySound} from './deity-sounds.js';
 
 const moves = {
   atk_sword: {name:'劍格反斬', fx:245, power:1.2, follow:246, text:'十字斬後架劍 2 秒，減傷 15%。期間首次遭到敵人攻擊時，向來敵揮出反斬。'},
@@ -69,7 +70,7 @@ export function basicFinisherHurt(game,dealt,enemy){
 }
 
 export function basicFinisher(game,weapon,rank,unit) {
-  const move=moves[weapon.id],actor=game.player;
+  const move=moves[weapon.id],cues=basicCues[weapon.id],actor=game.player;
   // Successful basic casts normally have an aim. Some projectile factories retain only their direction.
   if(!move||!actor||!stillFighting(game))return;
   const items=game.runItems,floor=game.endless?.wave?.n;
@@ -110,8 +111,8 @@ export function basicFinisher(game,weapon,rank,unit) {
           .sort((a,b)=>Math.hypot(a.x-center.x,a.y-center.y)-Math.hypot(b.x-center.x,b.y-center.y))[0];
         if(!next){
           if(beat===1&&visited.size===1){
-            if(weapon.id==='atk_bow'){weapon.timer*=.5;emit(move.follow,actor);}
-            if(weapon.id==='atk_infused'){game.addBuff('reduction',.15,2,weapon.id);emit(move.follow,actor);}
+            if(weapon.id==='atk_bow'){followSound();weapon.timer*=.5;emit(move.follow,actor);}
+            if(weapon.id==='atk_infused'){followSound();game.addBuff('reduction',.15,2,weapon.id);emit(move.follow,actor);}
           }
           return [];
         }
@@ -134,6 +135,7 @@ export function basicFinisher(game,weapon,rank,unit) {
       }
     }
   }
+  function followSound(){playDeitySound(game,cues.follow);}
   function emit(id,point){if(game.fxRoom?.())globalThis.ROClassicSkills?.emit(game,id,point,actor);}
   function deal(enemy,multiple=1,status=move.status){
     if(live(enemy))game.damageEnemy(enemy,damage*multiple,
@@ -149,15 +151,16 @@ export function basicFinisher(game,weapon,rank,unit) {
   }
   if(weapon.id==='atk_sword'){
     game.addBuff('reduction',.15,2,weapon.id);emit(move.follow,actor);
-    arm(null,2,enemy=>{emit(move.fx,enemy);deal(enemy);});
+    arm(null,2,enemy=>{followSound();emit(move.fx,enemy);deal(enemy);});
   }
   if(move.fleet)game.addBuff('speed',.2,2,weapon.id);
   if(weapon.id==='atk_book'){
     emit(move.follow,origin);
     for(let beat=1;beat<=3;beat++)later(beat,()=>{
       emit(move.follow,origin);
-      if(Math.hypot(actor.x-origin.x,actor.y-origin.y)<=reach && game.hp<game.stats.maxHp)
-        game.healPlayer((game.stats.maxHp-game.hp)*.05);
+      if(Math.hypot(actor.x-origin.x,actor.y-origin.y)<=reach && game.hp<game.stats.maxHp){
+        followSound();game.healPlayer((game.stats.maxHp-game.hp)*.05);
+      }
     });
   }
   if(move.recharge){
@@ -168,6 +171,9 @@ export function basicFinisher(game,weapon,rank,unit) {
     if(actor.dead||game.state==='over'||game.world?.destroyed)return;
     const previous=center,victims=targets(beat);
     if(!victims.length && !punchEnd && !['self','return','ground','line'].includes(move.area))return;
+    const secondStage=beat>0 && (weapon.id==='atk_lance'||weapon.id==='atk_knuckle'||weapon.id==='atk_infused_melee');
+    playDeitySound(game,secondStage?cues.follow:cues.strike);
+    if(weapon.id==='atk_gun'&&streak===3)followSound();
     const effectAt=move.area==='ground'?spot:move.area==='self'||(move.area==='return'&&beat)?actor:victims[0]??spot;
     if(!beat&&weapon.id==='atk_infused_melee')emit(move.follow,spot);
     if(beat&&weapon.id==='atk_infused_melee'&&Math.hypot(actor.x-spot.x,actor.y-spot.y)<=1.5*unit){
@@ -192,7 +198,7 @@ export function basicFinisher(game,weapon,rank,unit) {
             if(bullet){const a=game.screenPos(from.x,from.y,28),b=game.screenPos(to.x,to.y,28);effect.view.rotation=Math.atan2(b.y-a.y,b.x-a.x);}
             return update?.(ms)||t>=1;
           };
-          effect.update(0);game.addFx(effect);
+          effect.pcVisible=true;effect.update(0);game.addFx(effect);
         }
       } else if(move.flight) {
         classic?.emit(game,move.flight,beat?origin:end,beat?end:origin);
@@ -209,7 +215,7 @@ export function basicFinisher(game,weapon,rank,unit) {
             point.x=from.x+(target.x-from.x)*t;point.y=from.y+(target.y-from.y)*t;
             return update(ms);
           };
-          game.addFx(effect);
+          effect.pcVisible=true;game.addFx(effect);
         }
       }else if(victims.length||move.area==='self'||move.area==='return'||move.area==='ground'){
         classic?.emit(game,beat&&weapon.id==='atk_lance'?move.follow:move.fx,effectAt,actor);
@@ -225,29 +231,29 @@ export function basicFinisher(game,weapon,rank,unit) {
       const at={x:victims[0].x,y:victims[0].y};
       emit(move.follow,at);
       later(.5,()=>{
-        emit(move.fx,at);
+        followSound();emit(move.fx,at);
         for(const next of nearby(at,unit))deal(next,1,{});
       });
     }
     if(move.fleet)later(.5,()=>{
       if(live(first)&&Math.hypot(actor.x-first.x,actor.y-first.y)<=unit){
-        emit(move.follow,first);deal(first,1,{});
+        followSound();emit(move.follow,first);deal(first,1,{});
       }
     });
     if(weapon.id==='atk_whip'){
       emit(move.follow,origin);
       later(.6,()=>{
-        emit(move.fx,origin);
+        followSound();emit(move.fx,origin);
         for(const next of nearby(origin,unit*1.4))deal(next,1,{});
       });
     }
     if(weapon.id==='atk_katar'&&beat===2&&live(first)){
       emit(move.follow,first);
-      arm(first,2,enemy=>{emit(move.follow,enemy);deal(enemy);later(0,()=>{weapon.timer=0;});});
+      arm(first,2,enemy=>{followSound();emit(move.follow,enemy);deal(enemy);later(0,()=>{weapon.timer=0;});});
     }
     if(weapon.id==='atk_blunt'&&live(first)){
       emit(move.follow,first);
-      arm(first,3,enemy=>{emit(move.fx,enemy);for(const next of nearby(enemy,reach))deal(next,1,{});});
+      arm(first,3,enemy=>{followSound();emit(move.fx,enemy);for(const next of nearby(enemy,reach))deal(next,1,{});});
     }
   }
   strike(0);

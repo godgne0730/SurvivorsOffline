@@ -1,3 +1,5 @@
+import {firstCues,playDeitySound} from './deity-sounds.js';
+
 // First-job divine effects use the same offline STR player as the desktop skill animations.
 const rules = {
   bash: '護身反打：重擊守護期間受到直接攻擊，會蓄起一次反打。兩秒內用普通攻擊接招，可用劍柄壓制目標，讓它三秒內傷害降低 15%。',
@@ -80,10 +82,13 @@ function target(game,weapon) {
   return alive(game,aim?.e)?aim.e:game.nearestEnemy(600);
 }
 function visual(g,key,p) {
-  if(!p || !g.fxRoom?.())return;
+  if(!p)return;
+  const skill=g.runItems?.skillDeity?.()?.item;
+  playDeitySound(g,firstCues[skill]?.[key]);
+  if(!g.fxRoom?.())return;
   const draw=()=>{
     const fx=globalThis.ROClassicNative?.str(key,p.x,p.y);
-    if(fx)g.addFx(fx);
+    if(fx){fx.pcVisible=true;g.addFx(fx);}
   };
   if(globalThis.ROClassicSkills)globalThis.ROClassicSkills.scope(g,null,draw);else draw();
 }
@@ -125,11 +130,15 @@ function shorten(g,w,seconds,ids) {
   const next=skills.sort((a,b)=>b.timer-a.timer)[0];
   if(next)next.timer=Math.max(0,next.timer-seconds);
 }
+// Morale arrives with the traveling sprites, after the shout's release.
+export function firstDeityMorale(g){
+  if(!fighting(g)||!g.runItems?.deityLevel?.('demoralizing_shout'))return;
+  const w=g.weapons.find(skill=>skill.id==='demoralizing_shout');
+  if(!w||g.buffValue('morale')<=0)return;
+  w.divineWarCry=g.time+4;visual(g,'str_provoke',g.player);
+}
+
 const casts={
-  demoralizing_shout(g,w) {
-    if(g.buffValue('morale')<=0)return;
-    w.divineWarCry=g.time+4;visual(g,'str_provoke',g.player);
-  },
   heal(g,w) {
     w.divinePrayer={until:g.time+3,value:w.eff('heal')*(1+g.stats.matk/150)};
     visual(g,'pc_impositio',g.player);

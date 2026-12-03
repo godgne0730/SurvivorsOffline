@@ -14,6 +14,7 @@ export function warmPromoted(weapon) {
   const rite=promotedRites[weapon.id];
   if (!rite||warmed.has(weapon)) return;
   for (const key of [rite.fx,...rite.extraFx]) globalThis.ROClassicNative.warm(key);
+  for (const key of rite.phaseSounds??[rite.sound]) globalThis.ROClassicNative.warmSound?.(key);
   warmed.add(weapon);
 }
 
@@ -162,7 +163,7 @@ function battle(game, weapon, rite, sound, current=inEncounter(game,weapon)) {
     },null);
   }
   return {game,weapon,player,source,target,aim,area,available,near:radius,nearest,point,step,towards,distance,fx,sigil,later,hit,pulse,repeat,travel,line,chain,barrage,trail,cross,pull,trap,buff,heal,recover,arm,wardVisual,strongest,
-    voice:()=>sound(rite.sound,.32,2)};
+    voice:(key=rite.sound)=>sound(key,.32,2)};
 }
 
 export function promotedCast(game,weapon,sound) {
@@ -172,7 +173,7 @@ export function promotedCast(game,weapon,sound) {
   if(!current())return;
   const ctx=battle(game,weapon,rite,sound,current);
   if (!ctx.target&&!rite.support) return;
-  ctx.voice();
+  if (!rite.phaseSounds) ctx.voice();
   rite.cast(ctx);
 }
 

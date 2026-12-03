@@ -144,7 +144,7 @@ export function jeweler(api){
       for(const {g,i} of compatible)bag.append(gemRow(g,i,index===i,()=>choose(()=>{index=i;}),mult));
       const cmd={op:'set',uid:item.uid,hole,index,expectedGem:{...gems[index]},expectedBagSize:gems.length};
       footer.append(control('鑲嵌選取寶石','data-jewel-action','set',null,()=>act(cmd,'已鑲嵌寶石。'),'ro-btn primary'));
-     }else detail.append(node('p',gems.length?'寶石袋中沒有適合這個部位的寶石。':'寶石袋目前是空的。吉芬三關的首領可掉落祖母綠。','muted'));
+     }else detail.append(node('p',gems.length?'寶石袋中沒有適合這個部位的寶石。':'寶石袋目前是空的。通關推薦等級 81 起的遠征，每場至少可獲得 1 顆祖母綠。','muted'));
     }
    }
   }else if(tab==='craft'){

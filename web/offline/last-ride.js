@@ -86,8 +86,11 @@ export function markSum(enemy,now){
   return value;
 }
 const allChallenges=Object.freeze(Object.keys(modifiers));
+export function highLevelExpedition(stage){
+ return !!stage && !stage.storyOnly && !stage.season && parseInt(stage.levels,10)>80;
+}
 export function expeditionRules(stage){
- if(stage.storyOnly||stage.season||!(parseInt(stage.levels,10)>80))return stage;
+ if(!highLevelExpedition(stage))return stage;
  return {...stage,fixedChallenges:true,gsMin:Math.round(stage.gsMin*(1+.2*allChallenges.length))};
 }
 export const relicQuality = {name:'聖物',color:0xe0394f};

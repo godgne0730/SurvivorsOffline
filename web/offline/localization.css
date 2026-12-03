@@ -264,3 +264,6 @@
   .jewel-shop .jewel-layout { grid-template-columns: minmax(0,1fr); gap: 7px; }
   .jewel-shop .cand-list { max-height: clamp(104px, 22dvh, 185px); }
 }
+
+.prim-row.main .prim-name { white-space: nowrap; }
+.prim-name i { color: var(--ro-blue-1); font-size: .8em; font-style: normal; }

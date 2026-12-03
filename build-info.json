@@ -1,9 +1,9 @@
 {
-  "version": "40c3e961e00aa1057b9b",
-  "releaseVersion": "2.21.2",
-  "buildNumber": 55,
+  "version": "192ebedb2d5befbac272",
+  "releaseVersion": "2.21.3",
+  "buildNumber": 56,
   "fileCount": 11958,
-  "totalBytes": 437141213,
+  "totalBytes": 437142768,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19533,
-      "sha256": "5777c3ac4511f637f7e93e31482bcc475f159a139b4f50f18f4bd8a26d9dd9ad"
+      "bytes": 19868,
+      "sha256": "07ab649c0c3e67281e829fd934443678e6d1803d53d19aa4d92582e216085e6a"
     },
     {
       "path": "app-manifest.json",
@@ -59292,8 +59292,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1411860,
-      "sha256": "0d05e6902d39bfb0c1ea3b6ca13dedda61ed3ce668afc6e20b8db067f1d42100"
+      "bytes": 1412949,
+      "sha256": "0482c0eebe8557c831608b53777c90416151bc81aa85ab170c44767bbe7846a8"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -59682,8 +59682,8 @@
     },
     {
       "path": "web/offline/localization.css",
-      "bytes": 9073,
-      "sha256": "6ad9f0a949ef3c6a7af877ff361979c285808b2506e9dcf42889a08e7ebd7abc"
+      "bytes": 9204,
+      "sha256": "c48b18e022abef316a616345c775f1727028153575c644925e185f1439246fdf"
     },
     {
       "path": "web/offline/map-gear.js",

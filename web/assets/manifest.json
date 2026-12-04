@@ -20901,12 +20901,18 @@
         "m": {
           "단검_단검": "parts/equip/wpn_assassin_m_dagger_dagger.json",
           "단검_검": "parts/equip/wpn_assassin_m_dagger_sword.json",
-          "검_검": "parts/equip/wpn_assassin_m_sword_sword.json"
+          "검_검": "parts/equip/wpn_assassin_m_sword_sword.json",
+          "단검_도끼": "parts/hand59/assassin_m_dual_3.json",
+          "검_도끼": "parts/hand59/assassin_m_dual_4.json",
+          "도끼_도끼": "parts/hand59/assassin_m_dual_5.json"
         },
         "f": {
           "단검_단검": "parts/equip/wpn_assassin_f_dagger_dagger.json",
           "단검_검": "parts/equip/wpn_assassin_f_dagger_sword.json",
-          "검_검": "parts/equip/wpn_assassin_f_sword_sword.json"
+          "검_검": "parts/equip/wpn_assassin_f_sword_sword.json",
+          "단검_도끼": "parts/hand59/assassin_f_dual_9.json",
+          "검_도끼": "parts/hand59/assassin_f_dual_10.json",
+          "도끼_도끼": "parts/hand59/assassin_f_dual_11.json"
         }
       }
     },

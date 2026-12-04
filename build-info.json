@@ -1,9 +1,9 @@
 {
-  "version": "f30df541c1d33872a0a8",
-  "releaseVersion": "2.22.0",
-  "buildNumber": 58,
-  "fileCount": 15076,
-  "totalBytes": 545701144,
+  "version": "e241ad007e67d0df155c",
+  "releaseVersion": "2.22.1",
+  "buildNumber": 59,
+  "fileCount": 15488,
+  "totalBytes": 551329877,
   "files": [
     {
       "path": ".nojekyll",
@@ -12,8 +12,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20855,
-      "sha256": "b135800dba2538fbf6efc8e6894c75bbf55081c2d39f034d059a314dd484ae52"
+      "bytes": 21431,
+      "sha256": "aafc23aa4387684650ad093314e473ff5c7e5a9e9d45ed0edbc8872c0f5bbf46"
     },
     {
       "path": "app-manifest.json",
@@ -10436,9 +10436,19 @@
       "sha256": "0c6f951fb2b59c35defda02e224f5b4dfe463761aa0664dc809449046e5e4b31"
     },
     {
+      "path": "web/assets/items/1354.png",
+      "bytes": 356,
+      "sha256": "c9d7203924c55580f2b7851018840b863deaf08b57c0ca6f413af6dc40e52494"
+    },
+    {
       "path": "web/assets/items/1355.png",
       "bytes": 358,
       "sha256": "d07d1da375b68b1ca18dabd190f3cbfe3c7b06c11a0fee9acbb773fe7757b4e1"
+    },
+    {
+      "path": "web/assets/items/1357.png",
+      "bytes": 431,
+      "sha256": "96c055d4315ba39f9fa53a54f6f5630615f51d2350cf2f6787e2753315d655ca"
     },
     {
       "path": "web/assets/items/1358.png",
@@ -10449,6 +10459,16 @@
       "path": "web/assets/items/1358_art.png",
       "bytes": 5538,
       "sha256": "cc1eda7b5742cf12763d5cccf5e3318d6bfda333ac8ed2291e2792d2563ebdb5"
+    },
+    {
+      "path": "web/assets/items/1360.png",
+      "bytes": 428,
+      "sha256": "de8b79d39be90e05390f714f129bfe829d3425de09a4a9249ca8747f0726e7db"
+    },
+    {
+      "path": "web/assets/items/1361.png",
+      "bytes": 428,
+      "sha256": "de8b79d39be90e05390f714f129bfe829d3425de09a4a9249ca8747f0726e7db"
     },
     {
       "path": "web/assets/items/1363.png",
@@ -10474,6 +10494,11 @@
       "path": "web/assets/items/1370_art.png",
       "bytes": 9859,
       "sha256": "4accbf668130a147548a7dd74b51725c72cf5ee0473b379520a37d0d139b8b3f"
+    },
+    {
+      "path": "web/assets/items/1372.png",
+      "bytes": 492,
+      "sha256": "4db74ff2670be2a4c540370519751c5d6e0983cdf61a541d5345d8a3ad7676e5"
     },
     {
       "path": "web/assets/items/1377.png",
@@ -14427,8 +14452,8 @@
     },
     {
       "path": "web/assets/manifest.json",
-      "bytes": 747019,
-      "sha256": "73319fcdace12ff3123747facb42a77f1daa0cf699017d94b206f81b4d23098f"
+      "bytes": 747411,
+      "sha256": "08312b0c8cbe0240b0aef14198c1234cf2c6477e43a702a065280e9999901193"
     },
     {
       "path": "web/assets/maps/abyss_03/altitude.bin",
@@ -46581,6 +46606,1326 @@
       "sha256": "a2968c6ac1020a77d1a692c93461513cec126f1225abbb1da8e1d5e1b8afea75"
     },
     {
+      "path": "web/assets/parts/hand59/alchemist_f_weapon_1472.json",
+      "bytes": 6053,
+      "sha256": "e58978109bcb2e395f3d174e55e3cc0b8afcc558cc4d787d6a1a50aca7887f47"
+    },
+    {
+      "path": "web/assets/parts/hand59/alchemist_f_weapon_1472.pal.png",
+      "bytes": 131,
+      "sha256": "9bb03305593e7020285623e5e79c5d2069748f352dc5c4e35d72fcd62efe8013"
+    },
+    {
+      "path": "web/assets/parts/hand59/alchemist_f_weapon_1472.png",
+      "bytes": 5162,
+      "sha256": "379a0485c19086032ac715f1fb08269aa4833aad7ffe2b34ecdd9e4761e96dcb"
+    },
+    {
+      "path": "web/assets/parts/hand59/alchemist_m_weapon_1472.json",
+      "bytes": 6148,
+      "sha256": "f7573c419a8f6190b13958487c9f4ecd927216572a61feb9dcf41e8f52f3dad9"
+    },
+    {
+      "path": "web/assets/parts/hand59/alchemist_m_weapon_1472.pal.png",
+      "bytes": 146,
+      "sha256": "70d0c3826602b98e80ff037f08dbc361d09a4dd0683067590a6b5b66586a921d"
+    },
+    {
+      "path": "web/assets/parts/hand59/alchemist_m_weapon_1472.png",
+      "bytes": 6426,
+      "sha256": "bd151723a45c39c70ce15a13312c634c149db4a29359d9a944924314e1abebed"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_10.json",
+      "bytes": 5988,
+      "sha256": "d35f35bd11f1773c1f0b7c4790737566987ed6fe1682b145afa82cd6ca2efa73"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_10.pal.png",
+      "bytes": 213,
+      "sha256": "0bbde877e719a37c09f9ec01d9a14490e711ce5dc5d4502e3d029d8da8543923"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_10.png",
+      "bytes": 14679,
+      "sha256": "3dcb44886944e02c8c4611479a55cf43743f228c130dcbe2ab944c3261c83ca7"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_11.json",
+      "bytes": 5979,
+      "sha256": "35b36dfbee53619c808b7aa0302f7d9b1a6bfa9af16739f051c348f004d543e2"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_11.pal.png",
+      "bytes": 211,
+      "sha256": "3f9a6073d5781517c21c5234d6715b4ae2921bb41cdbeb9374c36f701afcad1f"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_11.png",
+      "bytes": 16246,
+      "sha256": "d2d4aeba4e428b460a8a35c00513ee2c509e1a3fe4a1f7c246dc4ba2892ff036"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_9.json",
+      "bytes": 5980,
+      "sha256": "2e8a66bb048203fe1cd2c8b065fde1a6ae145470ad54eaf005d723a77df87ab8"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_9.pal.png",
+      "bytes": 222,
+      "sha256": "a444f156523bc5db2eb3a740fd474bcfa55d2b6804a88f2a1f231fc850b44439"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_dual_9.png",
+      "bytes": 13050,
+      "sha256": "d248630a49b509000c32cb69d8931072425afcf2628fad1b4876829ef0b5ed67"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_weapon_1301.json",
+      "bytes": 5511,
+      "sha256": "7bc5b066f6dc365a365e511d19021d6e6d6c7c931771d8bc18edfacee4d21dad"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_weapon_1301.pal.png",
+      "bytes": 186,
+      "sha256": "356b7b56448b358632bb168a8624190b95c9d31173e88eadaea590fac367929d"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_f_weapon_1301.png",
+      "bytes": 4531,
+      "sha256": "f336c509293dcefcdd5fda8169562421d45d20a9f8da611fcbbba0bb2e8cfb80"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_3.json",
+      "bytes": 5823,
+      "sha256": "8b6f531576bdf32715d4089dd05db83ca2a02f0c4221bab4e38db0a0f1a118bc"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_3.pal.png",
+      "bytes": 204,
+      "sha256": "54cd187436b645853de29025541df64bf9c23fa768844fb133fca6dda2b6210e"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_3.png",
+      "bytes": 11367,
+      "sha256": "63f2d60e33b15d007e9be32a2af2d85fb247e37b60c2bbd2b701bacd9c4dcf54"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_4.json",
+      "bytes": 5825,
+      "sha256": "46c58568ddcbd25f8c3d555255d827b73123307ac3368a34023034dac9c32c0f"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_4.pal.png",
+      "bytes": 221,
+      "sha256": "9141aea8b70199a8bb34ef931b4ce3f25014d1dedf43e8afe66c6365be229a35"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_4.png",
+      "bytes": 11465,
+      "sha256": "d8a25558585537aee8b9b7efa239bb6ab26e033fba1a7f5faed74c610af4f60d"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_5.json",
+      "bytes": 6005,
+      "sha256": "19340a00ad8253060791458920196a69b907a119f32427593e65c429dc4d88d5"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_5.pal.png",
+      "bytes": 230,
+      "sha256": "2371d55fdcc570cdf1dc6b22a53cc776a078c83418c88f5a6777e835d46afa23"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_dual_5.png",
+      "bytes": 16032,
+      "sha256": "cad56497af5ea2bd3c16c694c4d8b2dbb3be0dab1ce3b5a500164cff6c37d5c0"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_weapon_1301.json",
+      "bytes": 5754,
+      "sha256": "ebab43c24e421427e0a9ea7d0bfb6809ed3236ee344c27ae47f32f8847ac230a"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_weapon_1301.pal.png",
+      "bytes": 193,
+      "sha256": "8544b2cbd81c51e2ad54acfa26dd7e6047d62cb6b7965a1b02d461eb7174d663"
+    },
+    {
+      "path": "web/assets/parts/hand59/assassin_m_weapon_1301.png",
+      "bytes": 5769,
+      "sha256": "9087bcf02d8229ca4d567718b3eed3e4dfd724fea21c5ee0088367e93dfdf2e9"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1351.json",
+      "bytes": 6345,
+      "sha256": "1420adc64539044b7e20304597c38127a63bb9243197a6fc360b7cbedfe0f335"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1351.pal.png",
+      "bytes": 278,
+      "sha256": "918e677ac1ed8df51e0b31385273c8a4b1a38679a812022850dab27a47e31800"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1351.png",
+      "bytes": 9033,
+      "sha256": "a4e3e90e7aebea7c83c73d3cc3777be1221f14834a8c5e9615cf165a60b555c8"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1355.json",
+      "bytes": 6307,
+      "sha256": "df286af881c2de5f6517860ac657503a1d2c113f1c51ad3572571e3a20302d28"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1355.pal.png",
+      "bytes": 223,
+      "sha256": "3a1397359f353aaab27dc6ad62f02f3a2d1df09bad255f4d837cf3441005f8dd"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1355.png",
+      "bytes": 8849,
+      "sha256": "85007806fcb461de736fcf1a8afd0ed32fecdc8de22973d2fee0e0b199bb675e"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1358.json",
+      "bytes": 6353,
+      "sha256": "30bf598950397506d02701d49ac52f21b2aea20665e488b248a01869b819c057"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1358.pal.png",
+      "bytes": 213,
+      "sha256": "dbfbae99ad4dc637095ebf664636ab108facb18bfb2be14708ec7a57a6589807"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1358.png",
+      "bytes": 8051,
+      "sha256": "a99212da3a4fc36df26875ad0a50281ac2f3c17628794bcf1b10e13991e80927"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1363.json",
+      "bytes": 6356,
+      "sha256": "d0931947b98eedc5e439a79f8fcfba91a83f31ab323ecd32a71d3470e3ea75cc"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1363.pal.png",
+      "bytes": 210,
+      "sha256": "9187d111daf70205dc4894a213f828ce87431cd54a0468071bc62c1ab828b611"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1363.png",
+      "bytes": 9628,
+      "sha256": "f438891063a47b5124b038c9753428a2b7b3ddc15b919bdbe26193a6eb4178e4"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1366.json",
+      "bytes": 6355,
+      "sha256": "1c870216cfc07cd1b3dc0382340047c7f1577e2246935610640847098f625ef4"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1366.pal.png",
+      "bytes": 230,
+      "sha256": "bf2d799c251d1fbebf4f6dcf818139c10c1b20a767598b72b3be3817b12e46dc"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_f_weapon_1366.png",
+      "bytes": 9947,
+      "sha256": "a3873cfc5fcfed5ae68736c1dfaa80846135adf6327e570072658b10f48b223e"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1351.json",
+      "bytes": 5658,
+      "sha256": "bd15a20117b43e2bef9383637b7c77bd3f25127ca98bcf4fee609ab318169bf6"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1351.pal.png",
+      "bytes": 258,
+      "sha256": "e31c4d2eec6b72797c7970157b27c212c0599c76a85011e9f010f8f4fdcdd765"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1351.png",
+      "bytes": 5379,
+      "sha256": "dcd71e8b81432852a8ded12a759c589950c568957f4b202ff311622889c46673"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1355.json",
+      "bytes": 5658,
+      "sha256": "3ad2afe469281274109aad57d2aab9a017988703accf429e705ae1292906ab0c"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1355.pal.png",
+      "bytes": 217,
+      "sha256": "39958d832fdd59270bc0f0ff4f48c1e36767c24a6588a451de3e604190802c7f"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1355.png",
+      "bytes": 4532,
+      "sha256": "f5aabe616b02ec38b08d5d9b0596ebf84b96975bb8b28c210b556c276c694a28"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1358.json",
+      "bytes": 5655,
+      "sha256": "341a505640130cd0919c9d184f21e798372ed11a994d75d87de55ed515f1269e"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1358.pal.png",
+      "bytes": 200,
+      "sha256": "6688da807c108b9d4932c38c9f87dd6f82291f1aa1a5143157bb51c1fc1bad6f"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1358.png",
+      "bytes": 4998,
+      "sha256": "1cc478072e7545118f6bf045ad16019aa97721837f35e47f69e9eec5338e0cf7"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1363.json",
+      "bytes": 5633,
+      "sha256": "beec63e9eebcb6bd2f6638fe51aa4ef95a2d63499709943da542022079d64fcc"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1363.pal.png",
+      "bytes": 196,
+      "sha256": "a507e4ebc8427d0083ad4dc4baa0fdc3080e876c0043dfe00c251fcd5957d835"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1363.png",
+      "bytes": 4449,
+      "sha256": "b4ae812b743d06c450f40e8ca6d632166b36cf12cf5b4d47e48f5a06fcd09502"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1366.json",
+      "bytes": 5614,
+      "sha256": "5f0231c02646cdd3fc012b2d877de1dbbb9c688b4041f00eacfe69d3a41d9373"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1366.pal.png",
+      "bytes": 231,
+      "sha256": "8b4b2edb3ebd257ecfcde6a3f7f02b7f2c75f65b857f14089d28389219bfbc6e"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_m_weapon_1366.png",
+      "bytes": 5655,
+      "sha256": "12c5386ca89d81cc997c7cca7d569923a6b37f6acaabd360a744921494281970"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1351.json",
+      "bytes": 6413,
+      "sha256": "9d9c26185285b40e30a4506cb1f972ebb5346bc1fd13d706c4b4e339f0d9be00"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1351.pal.png",
+      "bytes": 267,
+      "sha256": "0fb690dee3b623d660ff25d2b616a0b359eb5e4386e8e4717be2f1819a5a29a3"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1351.png",
+      "bytes": 13308,
+      "sha256": "754d3965a4502156185c63f4dae82a8a8c44dca55b452b7db7af1866334480c4"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1355.json",
+      "bytes": 6421,
+      "sha256": "48e4e92c82ff4ca7abdfd86c6478e6e2fca9362fd4cd486fe89491c563ecefbe"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1355.pal.png",
+      "bytes": 226,
+      "sha256": "ebcb447cf6b1e43509e40196b295f5ff8e393f2dc0078949c094c7b9233b1d7e"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1355.png",
+      "bytes": 11131,
+      "sha256": "9300b5fa2f977d0af919a70c214a161f2a992a1477c7bec0747f71b6d13d6e66"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1358.json",
+      "bytes": 6406,
+      "sha256": "69314869bc90e946092e5af5c9033dec490574a14ec2720bd8576dbd93e093ca"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1358.pal.png",
+      "bytes": 222,
+      "sha256": "e4a092b7f260cb9e9e1d97bee7dfb8093f92b94bb616c7cc6b7b73eb8c214e1c"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1358.png",
+      "bytes": 9169,
+      "sha256": "83f90db856472116524321266abec2ff1a813c3192cd49d45f3653a51baed2ca"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1363.json",
+      "bytes": 6412,
+      "sha256": "4616ae90896dddaded5962ce37756d382b67ca941be5adef4d54efaaf01a317f"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1363.pal.png",
+      "bytes": 189,
+      "sha256": "f7ecd60fe274cbfa7df8fcdbb080d37f38bee1f30db32090d03b42673b79c232"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1363.png",
+      "bytes": 9433,
+      "sha256": "5cbf43a8a389dbedc7e475d669e1c733e4f74c1631e56500f845ff3e80642bd8"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1366.json",
+      "bytes": 6411,
+      "sha256": "ac4b95eb052a743c230ce7c275f06d649ec4d2ec38f32543785f446c996ed999"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1366.pal.png",
+      "bytes": 228,
+      "sha256": "05cdc5c7845950277788bff946d7be35c8f01a8e918143118554d83fc49e5329"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_f_weapon_1366.png",
+      "bytes": 11647,
+      "sha256": "4604a7cf29c809f3c7e0847187492b06f092c42b3f8d3b01d88e75135dc67276"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1351.json",
+      "bytes": 6443,
+      "sha256": "5118db403a88c2ce058c5efd71aef4eb0ed8451f495583ff704edb964e3141ab"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1351.pal.png",
+      "bytes": 267,
+      "sha256": "0fb690dee3b623d660ff25d2b616a0b359eb5e4386e8e4717be2f1819a5a29a3"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1351.png",
+      "bytes": 14945,
+      "sha256": "8260082fb97e8e4054e1c0b20d5f0d8cbf8297935b370fedfe90fc11fc33ba64"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1355.json",
+      "bytes": 6442,
+      "sha256": "cfb3f6766399a0bc1fb52a885405c18fd984e1f51a5004c5a24f6f306a2e16c4"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1355.pal.png",
+      "bytes": 226,
+      "sha256": "ebcb447cf6b1e43509e40196b295f5ff8e393f2dc0078949c094c7b9233b1d7e"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1355.png",
+      "bytes": 12243,
+      "sha256": "047d77762f655730bf42bf6303a96f2dfa045515bcf63be69087ed80685771ab"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1358.json",
+      "bytes": 6433,
+      "sha256": "f265e36d18e342719a7d6e8d4b6c671cbd2bd8362595408c931146cc5ae4e762"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1358.pal.png",
+      "bytes": 222,
+      "sha256": "e4a092b7f260cb9e9e1d97bee7dfb8093f92b94bb616c7cc6b7b73eb8c214e1c"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1358.png",
+      "bytes": 10165,
+      "sha256": "46b18badf73c5a7a9a3be97891627cbdd66181ab072964ce98e2975df1b25f41"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1363.json",
+      "bytes": 6434,
+      "sha256": "6f6d50c9dfc5130000d8ee6a34c4096bec4369d3a3ad8792280af1e3ef8e07c4"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1363.pal.png",
+      "bytes": 189,
+      "sha256": "f7ecd60fe274cbfa7df8fcdbb080d37f38bee1f30db32090d03b42673b79c232"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1363.png",
+      "bytes": 9305,
+      "sha256": "98a64b620fa601bd0980edec38c76a3b575c77543d667387a286af084788b6dd"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1366.json",
+      "bytes": 6435,
+      "sha256": "115a371ce3e107f030f844161239079e42ae244955074b0a05023b0d91fa9b1b"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1366.pal.png",
+      "bytes": 228,
+      "sha256": "05cdc5c7845950277788bff946d7be35c8f01a8e918143118554d83fc49e5329"
+    },
+    {
+      "path": "web/assets/parts/hand59/crusader_peco_m_weapon_1366.png",
+      "bytes": 12461,
+      "sha256": "9e6edcae1770f0f675c27a312421e4f52ce7f6f2c523fa8217eca665f467c909"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28901.json",
+      "bytes": 5275,
+      "sha256": "67944778bc1151c9067e0cccad1de7ee338366ed5d04fa31710a2e383ca346d7"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28901.png",
+      "bytes": 9860,
+      "sha256": "97a218d1a32e503016a46bb8912c28271818d26d7690845dc58553494e90a9a7"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28942.json",
+      "bytes": 5266,
+      "sha256": "3a0d4206e0ec4d81da67e94ae25e143485203d6e418ea8dc0e624ea1fe213665"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28942.png",
+      "bytes": 5816,
+      "sha256": "db0c13c51ed105d43151ced52acce45c20f305edd1c8765b9ce382624d7f8287"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28946.json",
+      "bytes": 5266,
+      "sha256": "608781017faa6f7638257c5a5cd4b3b6bccc7c9e4bebf0a07f691c96a509ef68"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_f_shield_28946.png",
+      "bytes": 5109,
+      "sha256": "dbd150c697c985cf6131baee3460903be888e95b1ff9a345a3fb420d1587bb32"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28901.json",
+      "bytes": 5259,
+      "sha256": "c06b058ba50a75bc0b586ef1964507680c7b549ce46ad24be61e93a48a5eace3"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28901.png",
+      "bytes": 9860,
+      "sha256": "97a218d1a32e503016a46bb8912c28271818d26d7690845dc58553494e90a9a7"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28942.json",
+      "bytes": 5254,
+      "sha256": "cee7f9f5d4dc51553f679b8b1b89905ebc356139a922f64ecebdfa65d2da84b8"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28942.png",
+      "bytes": 5816,
+      "sha256": "db0c13c51ed105d43151ced52acce45c20f305edd1c8765b9ce382624d7f8287"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28946.json",
+      "bytes": 5254,
+      "sha256": "c899aea133a2aa4ee0ad64649f74cf3120693fcc1191f46892a88ac00be36a40"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/high_priest_m_shield_28946.png",
+      "bytes": 5109,
+      "sha256": "dbd150c697c985cf6131baee3460903be888e95b1ff9a345a3fb420d1587bb32"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1351.json",
+      "bytes": 6045,
+      "sha256": "9550d6be51f0fd3a1faa6c14f1843077e4a972cd7f4839ccdc437508c1d0faf2"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1351.pal.png",
+      "bytes": 253,
+      "sha256": "5c15236624ebbdd9b8d234133308c91c0586a6a960825d9369f4c9dd235bd595"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1351.png",
+      "bytes": 8264,
+      "sha256": "f54f7493c3ad8399ea41a1a8541ac60b0643ee01408416b4161fb5e7ca725f89"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1355.json",
+      "bytes": 6042,
+      "sha256": "1d4474da0e997fff5c4b86c36f3a9ae3d6f990dc7b38e841a6bed1d5fd81ca48"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1355.pal.png",
+      "bytes": 227,
+      "sha256": "357742950c061f5ed4d829449c2018e3a2f411835385d87084765727450f6dd9"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1355.png",
+      "bytes": 6280,
+      "sha256": "908bce343cc8af8f925d456691ff0776b5611e6ceb2b0a81a507a1d1237fb73a"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1358.json",
+      "bytes": 6000,
+      "sha256": "e7e90a4f94564c3ffbf0144f0f656ac5b43c896c24b64ac813bb0f85426f8efd"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1358.pal.png",
+      "bytes": 218,
+      "sha256": "7b67d271415bdf41e10043bc6689dd3249856447f4145fa1d5bb22791ef21f12"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1358.png",
+      "bytes": 5930,
+      "sha256": "814751da0ae956fa4b44404fe70ce043729b889b5c3c2f57b4c5cf16b1a9ae38"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1363.json",
+      "bytes": 6046,
+      "sha256": "c5f2b35d9b7d036e15ed204b1a6eb56dc7ad00f6b16af6814d14e3d4aa0c6063"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1363.pal.png",
+      "bytes": 207,
+      "sha256": "6a2b5fcfc08c41e469c6bfbc9178163a11595b48d149bda92ec11e270563f13d"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1363.png",
+      "bytes": 7175,
+      "sha256": "4be370972ddd7568194ac80fad2f5e1b707caf519553d1777a98b8865c95608c"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1366.json",
+      "bytes": 6052,
+      "sha256": "28920562ba4551566c77eec69b7e77e6aba37e4850b4276e4bce231b29a2505a"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1366.pal.png",
+      "bytes": 231,
+      "sha256": "9c2010993c7cac3ae108f1cdfbe22687ae4048c14e70fe8afd7350dc40831611"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_f_weapon_1366.png",
+      "bytes": 9352,
+      "sha256": "4ef2b091bb1187d19a9c7860759121f10233de9893f0f4a508a6cf8bdc6a7255"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1351.json",
+      "bytes": 6120,
+      "sha256": "120fbbcc6b4a6ff96820715b6d4ca1eac480cdfd0ca6d702b9fa17ac7aa32d84"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1351.pal.png",
+      "bytes": 238,
+      "sha256": "bc303cb729d05fa146980b534480107d6cf08fd46aa22697c62aff46b99bf7d1"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1351.png",
+      "bytes": 9932,
+      "sha256": "83f95a50a5152bc57eb0aa95af14811b32d6fffb3e65a34dee0128981b704f67"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1355.json",
+      "bytes": 6003,
+      "sha256": "a1693bf604c1f199801c62ff8f64f753ecfd225060d3a45077dc747f6be91390"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1355.pal.png",
+      "bytes": 214,
+      "sha256": "9cb5379fa5dadfdf1c6aa6c36bf079b5b22fd07016a705795ecf9a81c32c8129"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1355.png",
+      "bytes": 6612,
+      "sha256": "2af27941b56a45b1873f54aa0480cf36bbfc8ec94ecce31b866d479134c9628b"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1358.json",
+      "bytes": 5789,
+      "sha256": "d9cd53e90fc27ace526dfd2f8a8bd416417d8b5b38bdb09f8ab4ab169dbda529"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1358.pal.png",
+      "bytes": 206,
+      "sha256": "eb59446d158964279ed5668857fa28d2ca7d90f481882d24735ca1274e4616b6"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1358.png",
+      "bytes": 5352,
+      "sha256": "e88231bb7c71f1d95224f0f8028f359a4610ff95c3cf8e186f3513a189a20959"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1363.json",
+      "bytes": 6009,
+      "sha256": "3fdee74e23fad83a2fe5f7ade523125a705aae233115b95e2cfd7dc31b49bcd5"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1363.pal.png",
+      "bytes": 203,
+      "sha256": "809782b23aab487cd3aaf4141e5a902e0655be3efbfcb182bb7ccc7036f38f67"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1363.png",
+      "bytes": 8645,
+      "sha256": "b67101e0233d6859ac8ac49cf110eea7d941bd80a3b89abb9611fee5942cb14d"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1366.json",
+      "bytes": 6159,
+      "sha256": "7c8ed1817c3bd8db9debb964f3215d8efb59ee8a9bbefa67967d7b360a244c86"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1366.pal.png",
+      "bytes": 244,
+      "sha256": "967ab32820939409117a18c919e2f3a68a5a234290b720ea59db15d0e7bcfb45"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_m_weapon_1366.png",
+      "bytes": 10956,
+      "sha256": "fb1ffe85a58ae913696e7e3c494ecda215a04f94d66e42459dbe5659cca55206"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1351.json",
+      "bytes": 5834,
+      "sha256": "1878fa4b446e4f0fd9580473e3d3256a7875c693ed433dbd402d6d926c428730"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1351.pal.png",
+      "bytes": 253,
+      "sha256": "ed89374bc5349d576dc772d6d9dcd65f171c0dc48333db4d4fd07cf73d300119"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1351.png",
+      "bytes": 6256,
+      "sha256": "fecf3d04d9928b1df9d1a48e272d4f3a8dc8f5142c7eb3c66b26bfe70bd6674a"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1355.json",
+      "bytes": 5834,
+      "sha256": "9cc40dc8c05d32c19b6824c93df1d29a417c46bf66726f0d24fa0e1392abd68f"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1355.pal.png",
+      "bytes": 223,
+      "sha256": "a51d80299ef1d7237c9a3097220536558e37d9bc4665100bca4125f90e059e3a"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1355.png",
+      "bytes": 5179,
+      "sha256": "efa06a488a992e1677fff12079fa25b88c2524fd8c89625bae5e3255d06fe3f6"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1358.json",
+      "bytes": 5692,
+      "sha256": "f3e657a584e9597f2adb84e0afee3d0b0ca2c63d9fb9827483086913518e3153"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1358.pal.png",
+      "bytes": 197,
+      "sha256": "15a63a1a533d8bf3da0a0487740cbc28528b67840b99642f13021bf6f39239dd"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1358.png",
+      "bytes": 5029,
+      "sha256": "2a1334c39a2f358146718c88db02bdaf09b44c7121a6de2a5dd96ae4223535e9"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1363.json",
+      "bytes": 5691,
+      "sha256": "93cfa62a370582e34fa6cf3830769cd097a926a5f56b86c9c322cce61eb76fdc"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1363.pal.png",
+      "bytes": 207,
+      "sha256": "a70b967163061e7581736a14ee0c2ca27051a6fb66133a567ca634e325d02b1c"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1363.png",
+      "bytes": 5910,
+      "sha256": "384684d6eaa1da0d78c94e05eb4d4d5fa605c8c2bc699207d1b9aac162812eef"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1366.json",
+      "bytes": 5837,
+      "sha256": "d70a6db237d84c2ce8dfedd3872972c52aea6b71733b754c1fb97bbd2ad23d80"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1366.pal.png",
+      "bytes": 225,
+      "sha256": "96d7f9192550df953b9ef4c20cb488400edad465f3ec005d5c28034de2e1a248"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_f_weapon_1366.png",
+      "bytes": 7352,
+      "sha256": "17f368975930b3a26d844878222221f01830b60369bfa462d11961cff8148474"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1351.json",
+      "bytes": 5862,
+      "sha256": "e20628cf95959fb7aa59b0761c39a8e1343aea2178682cca09b3122e73eba971"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1351.pal.png",
+      "bytes": 253,
+      "sha256": "ed89374bc5349d576dc772d6d9dcd65f171c0dc48333db4d4fd07cf73d300119"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1351.png",
+      "bytes": 6433,
+      "sha256": "8093f01c0571b1f0f235a85ca64f82678af95b2b4e61401a43d14cd6532cc5d8"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1355.json",
+      "bytes": 5906,
+      "sha256": "9d77386f529331a91dca248351665753922eb51a2f10b56f7df060c0026b52f6"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1355.pal.png",
+      "bytes": 223,
+      "sha256": "c00a6e057f90afe10f67db1f3668f7f676d8d926c71e3d067b94198056f9b49c"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1355.png",
+      "bytes": 5633,
+      "sha256": "7b32e360db9cca838699d399087071516daa455f47a5470d10bb3f22d3cdeef9"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1358.json",
+      "bytes": 5780,
+      "sha256": "e4920f79f7067e69eafc851e95b7d79399a54017143b276f543b12437275ffed"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1358.pal.png",
+      "bytes": 197,
+      "sha256": "15a63a1a533d8bf3da0a0487740cbc28528b67840b99642f13021bf6f39239dd"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1358.png",
+      "bytes": 5019,
+      "sha256": "b8c28b476c73446b59f4cf01466b7b2aa77de6e54d0bb51722d389f76bed6e69"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1363.json",
+      "bytes": 5783,
+      "sha256": "eee3f1cba6a23e45d01ecef8f9816a9a2e1718fec984aad23a7b24757319f447"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1363.pal.png",
+      "bytes": 207,
+      "sha256": "a70b967163061e7581736a14ee0c2ca27051a6fb66133a567ca634e325d02b1c"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1363.png",
+      "bytes": 5751,
+      "sha256": "bf41c86defc94922a2b8236f750dc87f752d40536c657250868527204612e828"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1366.json",
+      "bytes": 6090,
+      "sha256": "21357b0b8d7b44ed1aec76fe5ac343e9bc5f9f6e50833ff4f48a9c26600b24d2"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1366.pal.png",
+      "bytes": 234,
+      "sha256": "2954d659d13ffa471ac197964fc8ad976f160d6aa455bd43f9ccea3bdd1c1bac"
+    },
+    {
+      "path": "web/assets/parts/hand59/knight_peco_m_weapon_1366.png",
+      "bytes": 10732,
+      "sha256": "344d28eabaae27db95500f631cd504d0af4290c1d973163f46e2a709d9bece6b"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_f_shield_2101.json",
+      "bytes": 5426,
+      "sha256": "d6362a8ee3ec85eb448c3b015f071c73f84a3a2ce68be77e46aaca58436856e9"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_f_shield_2101.pal.png",
+      "bytes": 213,
+      "sha256": "377cc555e71c6959f5e743a7eeb1be7e535d6ff14ade36529fafc24b5fd6cc6c"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_f_shield_2101.png",
+      "bytes": 2219,
+      "sha256": "53b331080822d11a6165c50e256efe0bd51051c5e6558597cc1803cf81ead986"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_f_shield_2103.json",
+      "bytes": 5425,
+      "sha256": "e74645a03ce8bbf7daa8393dfdcac5060cdd29d6930dad9e953d84bd320aa387"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_f_shield_2103.pal.png",
+      "bytes": 160,
+      "sha256": "f16d541a582e57bdb16230a7a5fa34152dd98ae1914f53bef13da3c7b9c060ff"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_f_shield_2103.png",
+      "bytes": 2855,
+      "sha256": "5581a61ba08813013f39974b24b7d1c04acc3327ba8be580da6668a53c4fd094"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_m_shield_2101.json",
+      "bytes": 5310,
+      "sha256": "1bd891778d1b196a3efe4906f4a94c3e5bdebe75094ff9d7251d2c80a87b5be8"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_m_shield_2101.pal.png",
+      "bytes": 213,
+      "sha256": "377cc555e71c6959f5e743a7eeb1be7e535d6ff14ade36529fafc24b5fd6cc6c"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_m_shield_2101.png",
+      "bytes": 2289,
+      "sha256": "0179c8b5d956bc9f4c9b89d17fec006023970a5eee20db9d910e1806c467ebf5"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_m_shield_2103.json",
+      "bytes": 5349,
+      "sha256": "87f181f96c65458582cd214f90c3f8408cf2f2c5bdc7c603be43558cb41cfa9b"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_m_shield_2103.pal.png",
+      "bytes": 160,
+      "sha256": "f16d541a582e57bdb16230a7a5fa34152dd98ae1914f53bef13da3c7b9c060ff"
+    },
+    {
+      "path": "web/assets/parts/hand59/ninja_blade_m_shield_2103.png",
+      "bytes": 2821,
+      "sha256": "5a7b9d80334b56decfb6a4593f27102cb0be33c205e2ca1d4f3bab4f48405268"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28901.json",
+      "bytes": 5444,
+      "sha256": "c439a8c073b017d1ea6598e1c7ad7e765ad6a59166922d9e93b35c3bf121f73f"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28901.png",
+      "bytes": 10621,
+      "sha256": "f60572fb76e06f2a39763a5bb3aff0e10c17a37db88ce4bb797bdcdddd054195"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28942.json",
+      "bytes": 5446,
+      "sha256": "45d1f61963bf4444c5dce16b850675ef43012b8550a590e7eb61ef0d7263e654"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28942.png",
+      "bytes": 5586,
+      "sha256": "5f6343257cb95e9e03e9e4289606231b9c0d6ac5df15d08287006b8c335016b8"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28946.json",
+      "bytes": 5446,
+      "sha256": "f8a1915adb159b08459d28efc24bc7401e2cbbfcd6a43f10dfb763c5a2aa65c5"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_f_shield_28946.png",
+      "bytes": 4982,
+      "sha256": "d9675c82feea1cd3bb98c223b645aa9bebd562b7f9f6117767d5d273108f7faa"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28901.json",
+      "bytes": 5472,
+      "sha256": "bc683cd7a15e9a7a968a122ca0f5a97dbefbd327e5ba1acd7226ba9db7b640d1"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28901.png",
+      "bytes": 6933,
+      "sha256": "e6ee7c63154ae8672358d1f395ba33469bfdccc5987bc2c719e5b29441d6d2f4"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28942.json",
+      "bytes": 5465,
+      "sha256": "f9245e448bf14fa96d0485612c83ac268251e1556b3c3cc07315041b2ced0381"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28942.png",
+      "bytes": 7384,
+      "sha256": "ab4d09e546dd75825884f760e9a7af1d84f08c624341ec782cfb751297fe4848"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28946.json",
+      "bytes": 5466,
+      "sha256": "a6d3d9d921321dd8c0483d9773c810183a027552e94ecc0cb921a7c4d75c9f2c"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/paladin_m_shield_28946.png",
+      "bytes": 6550,
+      "sha256": "783f8a31d95d9dc242f9c1fecee9569bd313688429e09bbdf8160b73aae638f9"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28901.json",
+      "bytes": 5453,
+      "sha256": "5312a94143feb3f462862a05f060c334d670e2a9d9d3ef4182859c68b785278e"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28901.png",
+      "bytes": 10621,
+      "sha256": "f60572fb76e06f2a39763a5bb3aff0e10c17a37db88ce4bb797bdcdddd054195"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28942.json",
+      "bytes": 5450,
+      "sha256": "767bb29af653add8cd7d78f0f78c1dba2c15963bd364a6fc254349588ffeaf7b"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28942.png",
+      "bytes": 5586,
+      "sha256": "5f6343257cb95e9e03e9e4289606231b9c0d6ac5df15d08287006b8c335016b8"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28946.json",
+      "bytes": 5456,
+      "sha256": "6dbce581d9fceb739869e197c94d54e4b798b797080eea429b90f2d2a46ee02b"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_f_shield_28946.png",
+      "bytes": 4982,
+      "sha256": "d9675c82feea1cd3bb98c223b645aa9bebd562b7f9f6117767d5d273108f7faa"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28901.json",
+      "bytes": 5441,
+      "sha256": "e5a0d0d204b89c123daee14f8db6c00577a02744ac81d71d172d76b43dd67099"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28901.png",
+      "bytes": 10621,
+      "sha256": "f60572fb76e06f2a39763a5bb3aff0e10c17a37db88ce4bb797bdcdddd054195"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28942.json",
+      "bytes": 5438,
+      "sha256": "a0cd269251b02fbaf15154415ad09564d8f9e440167bab7194018dd21f7ed9fb"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28942.png",
+      "bytes": 5586,
+      "sha256": "5f6343257cb95e9e03e9e4289606231b9c0d6ac5df15d08287006b8c335016b8"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28946.json",
+      "bytes": 5444,
+      "sha256": "c641bad50c5fa913c748fa42dbe63e8f47f031235a149bd9d25202ba37ca177d"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/professor_m_shield_28946.png",
+      "bytes": 4982,
+      "sha256": "d9675c82feea1cd3bb98c223b645aa9bebd562b7f9f6117767d5d273108f7faa"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28901.json",
+      "bytes": 5442,
+      "sha256": "49de5813639fdf8c926f216721b44e331be4c0aad17a9629f5fd6938b0124f31"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28901.png",
+      "bytes": 10621,
+      "sha256": "f60572fb76e06f2a39763a5bb3aff0e10c17a37db88ce4bb797bdcdddd054195"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28942.json",
+      "bytes": 5436,
+      "sha256": "6c01224ea63b4c3427bbbac12ff6fbba0b9e2d3956addba5ac6b3e74b274125f"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28942.png",
+      "bytes": 5586,
+      "sha256": "5f6343257cb95e9e03e9e4289606231b9c0d6ac5df15d08287006b8c335016b8"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28946.json",
+      "bytes": 5437,
+      "sha256": "d2c4ec851da470afc6f2d2b354b22c340f376e384de76aef84bd121aa0266191"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_f_shield_28946.png",
+      "bytes": 4982,
+      "sha256": "d9675c82feea1cd3bb98c223b645aa9bebd562b7f9f6117767d5d273108f7faa"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28901.json",
+      "bytes": 5399,
+      "sha256": "4c01a8c792abd9cf4a3c0165b9d57c9a31e720b9e8db0d5bd1c31089986cff28"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28901.pal.png",
+      "bytes": 180,
+      "sha256": "0a532f70965ad3ed8ee1f9193385a53b20c9bb3046ff5ab2b577221a2ac35ba3"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28901.png",
+      "bytes": 9086,
+      "sha256": "ba825d07a6d8fb3a47c2d9cfba559dcf634b0439c0e51ceaaa664e593074779d"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28942.json",
+      "bytes": 5440,
+      "sha256": "52c6153bed32817648f73c40232f24299638b0e5d0e4c90eb77375cb50e9d05b"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28942.pal.png",
+      "bytes": 214,
+      "sha256": "6c27d69fb0789b634cd55417d389f56235c75bf1dfc275d3454c0581d98262fc"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28942.png",
+      "bytes": 5586,
+      "sha256": "5f6343257cb95e9e03e9e4289606231b9c0d6ac5df15d08287006b8c335016b8"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28946.json",
+      "bytes": 5441,
+      "sha256": "fe165b1bf29c25e659587a6a25622a58b5f4fca6cb688fce97a7226449cfb285"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28946.pal.png",
+      "bytes": 197,
+      "sha256": "a3201cffec672c5b8097ea618984db19e29a5d6fd7d5cf274bd75f99ea5a6d8a"
+    },
+    {
+      "path": "web/assets/parts/hand59/sniper_m_shield_28946.png",
+      "bytes": 4982,
+      "sha256": "d9675c82feea1cd3bb98c223b645aa9bebd562b7f9f6117767d5d273108f7faa"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1351.json",
+      "bytes": 6167,
+      "sha256": "39f706abf72891ca47af99131b7bed2bfcd05d5fc9137397a4f627ce2b087869"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1351.pal.png",
+      "bytes": 259,
+      "sha256": "2764178a14d25c52c1f9570b287363190f6a85589124f324a47d7955200118a1"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1351.png",
+      "bytes": 8587,
+      "sha256": "88dc26ffc312b13b9e7abc91a26aa9ce49312845451b1658fe576c3393c0b3d6"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1355.json",
+      "bytes": 6163,
+      "sha256": "1d755e0674c02e6dfee0334bb4542accadc473098eb4cec2262e64c038724b57"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1355.pal.png",
+      "bytes": 223,
+      "sha256": "fc3626ae99175783173caf02fed269c5a9a58967be0fee6812b6f71260652204"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1355.png",
+      "bytes": 7162,
+      "sha256": "c8f1072d3700617e24be082a96a3d6353b59d5982e43047946b12ae5bc37ad85"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1358.json",
+      "bytes": 6158,
+      "sha256": "aacc1ebbcd22a59d728b9c3734d275b102a1d8ddf31b33f74758fd7c2987470c"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1358.pal.png",
+      "bytes": 196,
+      "sha256": "03aeb8926c5d5e062212eb0b7032dee2d2f8b61768dbd24a98af38970e2981e9"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1358.png",
+      "bytes": 6910,
+      "sha256": "3371a1ef135ad4c75ea20af9c92af51a52f258729a3ca49533001401e805fc59"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1363.json",
+      "bytes": 6166,
+      "sha256": "730f7e7eed4b0404c2e3501797086bffbb722b5fb0a2d1ae6bffe4862bbf6ac3"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1363.pal.png",
+      "bytes": 206,
+      "sha256": "e4d86d6674295882db5b2759761dbd6235f2c3ee1d71d35eda746890f358d91a"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1363.png",
+      "bytes": 8490,
+      "sha256": "93f2b95b9775d6fb9e730e1da94b5ad203d219accd714ba6bbad70dd6806aa89"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1366.json",
+      "bytes": 6174,
+      "sha256": "7cdb46ed505b61deb0ae816e6684b327e1a46066c983b96ce84588408bbe4345"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1366.pal.png",
+      "bytes": 242,
+      "sha256": "c35231b7e1cb41e4578037a5d0a6ca71271ddad61a638ef8eca0db4c815752f4"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_f_weapon_1366.png",
+      "bytes": 12541,
+      "sha256": "cb9e52d599011903e4f2db5ca59a3481443b60e42465ee387638b06e56c3768f"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1351.json",
+      "bytes": 5805,
+      "sha256": "db843cfa3e7947ad89405c78b9303ad53de2c26479a1ff4787619b7b491636fa"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1351.pal.png",
+      "bytes": 249,
+      "sha256": "285477ba114b2d473a9aa9dd46eaf27f11f8e49eaf0d2ebe885cd9b938cf3f84"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1351.png",
+      "bytes": 5037,
+      "sha256": "006017a8df4b38d705ec1cc13dccae03969914996e8883b20fe3a591867c2b4d"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1355.json",
+      "bytes": 5963,
+      "sha256": "4885f5597531f482a5aa37bd80e95cfd2b310188f8627a53d88ec791d8e39a75"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1355.pal.png",
+      "bytes": 219,
+      "sha256": "3567c0173c135310bd8b38779b738acaf9f7dd89b319f370b489ec2905071cb0"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1355.png",
+      "bytes": 5858,
+      "sha256": "e81fd88a8a0d9a90f447c0918ccdfd46afc8c19eb2cf60508d71b9ac4416ae62"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1358.json",
+      "bytes": 5805,
+      "sha256": "f2f061f88f7b504169e210ba5f89167d8a2c9c005070cd7e4e037444fd176802"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1358.pal.png",
+      "bytes": 209,
+      "sha256": "1efbfb8209a99c2d86407ffe3df637f8884212a7f1dd42765786eb76abb39f97"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1358.png",
+      "bytes": 5072,
+      "sha256": "3e0f0ba4ec8139c10cfe73a4f940f811e17021557ace4d1af45cc02010979139"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1363.json",
+      "bytes": 5810,
+      "sha256": "c856de2bedc24ae57233272c1adaead19b09ea42c4f62566d907f1b132e07b0c"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1363.pal.png",
+      "bytes": 193,
+      "sha256": "7fd50bb00fe66ed317f4d76c3c45546f9ac49757681f6d926eae0f3cd44d8d3f"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1363.png",
+      "bytes": 6126,
+      "sha256": "8e3ef206165c58be13aa9ab83628591a5262efe92e76257a74315eaee0376605"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1366.json",
+      "bytes": 5911,
+      "sha256": "104ca2809115b535885fa8c8c06ea11cd855df98befc661cf4c280bc9b9f5807"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1366.pal.png",
+      "bytes": 231,
+      "sha256": "7ff1b9571aec6b7bc2ede9bad25dc1b0eda42808bc4383b84e41f67ddded853f"
+    },
+    {
+      "path": "web/assets/parts/hand59/swordsman_m_weapon_1366.png",
+      "bytes": 8070,
+      "sha256": "51926d3bd08ec60fb38c079230906280de82f61c98644c49eb3ab85b73d739dd"
+    },
+    {
       "path": "web/assets/parts/handlooks/acolyte_f_shield_i2189.json",
       "bytes": 5304,
       "sha256": "29718912d874a1b85b6acbf33550a2d473afdfd23a885d21ea186c66f6d301a1"
@@ -74646,6 +75991,11 @@
       "sha256": "db7b781e075b108c77aa2325a466121a0ab2693c6960a22b686528c055d778af"
     },
     {
+      "path": "web/assets/wardrobe/51.bin",
+      "bytes": 800745,
+      "sha256": "a5127d5be91cd3f0f9d09491c1e26f140e3d34902f6d943de85902738236201a"
+    },
+    {
       "path": "web/assets/wardrobe/6.bin",
       "bytes": 1327007,
       "sha256": "bc1219a74ba9f79a4a4363e939151e78e9c7d8dae4328fadfcbe738399735ad7"
@@ -74772,8 +76122,688 @@
     },
     {
       "path": "web/assets/wardrobe/records.json",
-      "bytes": 330246,
-      "sha256": "cdc613b91c52f19fd12bb69980a13f3ce47c360e8fcfb3bc115c6d8b3e6337c0"
+      "bytes": 336916,
+      "sha256": "38ed1902a4f542e27e5e4c4978368c49091bfb879abfd88be448a80f0cedddf4"
+    },
+    {
+      "path": "web/assets/weapon-trails/004f987091635553b3.bin",
+      "bytes": 3523,
+      "sha256": "004f987091635553b32ec4180e89e76d25390dc5648c75b13aabb9698d919aec"
+    },
+    {
+      "path": "web/assets/weapon-trails/01041239495bbf046c.bin",
+      "bytes": 147387,
+      "sha256": "01041239495bbf046c39edf293ce0b5b83a752de58b1d1264802f30026c36759"
+    },
+    {
+      "path": "web/assets/weapon-trails/02483a1d8b7643b9b2.bin",
+      "bytes": 147411,
+      "sha256": "02483a1d8b7643b9b2eb1fd4da4addc5cd539785ba037791563ad7360016db1f"
+    },
+    {
+      "path": "web/assets/weapon-trails/039e54077cb9d2c81d.bin",
+      "bytes": 3593,
+      "sha256": "039e54077cb9d2c81d9d94084d765b3f7ca4dc5c115f14f6ba1d899da421dd5a"
+    },
+    {
+      "path": "web/assets/weapon-trails/045d0b8efc824e6599.bin",
+      "bytes": 147378,
+      "sha256": "045d0b8efc824e65993f0162440e56ee5e33d786204b4ec01a7e9d41d1792da3"
+    },
+    {
+      "path": "web/assets/weapon-trails/06a624d1b34e38efef.bin",
+      "bytes": 1646,
+      "sha256": "06a624d1b34e38efefe8c3a90f5f3deb0dc7eae941323f7537aac7a4f745bb99"
+    },
+    {
+      "path": "web/assets/weapon-trails/07c14c820fa06f9949.bin",
+      "bytes": 1629,
+      "sha256": "07c14c820fa06f99498d55569adf7aaa0ba6dba5342e63ec785fab365464c1e0"
+    },
+    {
+      "path": "web/assets/weapon-trails/0bbf4a7989feafda3c.bin",
+      "bytes": 1655,
+      "sha256": "0bbf4a7989feafda3c5a1320c0413da1299ceb044e764457a9e918783946b562"
+    },
+    {
+      "path": "web/assets/weapon-trails/0c80666bdbb512d37b.bin",
+      "bytes": 1901,
+      "sha256": "0c80666bdbb512d37bc6b521e0d1b6fe88e975a210ec9d0222602ab5d40763e9"
+    },
+    {
+      "path": "web/assets/weapon-trails/1163297ba6f02d38f7.bin",
+      "bytes": 147351,
+      "sha256": "1163297ba6f02d38f717c1fba912048d0a9ececbed8d09430f2f803959e5c321"
+    },
+    {
+      "path": "web/assets/weapon-trails/15c87de23da69213d9.bin",
+      "bytes": 2814,
+      "sha256": "15c87de23da69213d9c92c45ff3394a2764f386c83a825f85cc2f14ab29395af"
+    },
+    {
+      "path": "web/assets/weapon-trails/17c6d97380bf4489fe.bin",
+      "bytes": 1485,
+      "sha256": "17c6d97380bf4489fe5887f89c8a90826cd5b7e4a96b14a4a8756ecb71e65038"
+    },
+    {
+      "path": "web/assets/weapon-trails/1a98c7aa907329902b.bin",
+      "bytes": 1870,
+      "sha256": "1a98c7aa907329902beee389a5f873dfd22441a4524b37aaaa85666417fca8e4"
+    },
+    {
+      "path": "web/assets/weapon-trails/1e48c18de2955eacbf.bin",
+      "bytes": 3016,
+      "sha256": "1e48c18de2955eacbfabb93cce0ebd189a251b4e9dcd47d5e24cd87cce2c84dc"
+    },
+    {
+      "path": "web/assets/weapon-trails/2023626c208505af62.bin",
+      "bytes": 3227,
+      "sha256": "2023626c208505af62874a0bb4b49aee8dd2d20d40334a149cfd8e644627fd97"
+    },
+    {
+      "path": "web/assets/weapon-trails/21ff64e948c58f854d.bin",
+      "bytes": 1899,
+      "sha256": "21ff64e948c58f854df766267aaac357e52f29579682166b36d58d0e77e1c6e6"
+    },
+    {
+      "path": "web/assets/weapon-trails/233140719ed9e74a0f.bin",
+      "bytes": 147393,
+      "sha256": "233140719ed9e74a0f16cab73f1727227272f90ee1a1daa5193796632434e1a8"
+    },
+    {
+      "path": "web/assets/weapon-trails/2514316ab74c088d81.bin",
+      "bytes": 3248,
+      "sha256": "2514316ab74c088d8113fe52de0c8e2a8bd1edfcc7ca76067032b029ad92db24"
+    },
+    {
+      "path": "web/assets/weapon-trails/26eeeabae6c9e25d0f.bin",
+      "bytes": 2147,
+      "sha256": "26eeeabae6c9e25d0fa97090024edc625df9bd7fe1ef09cd7358391ba0de12a5"
+    },
+    {
+      "path": "web/assets/weapon-trails/2e26285d7c881d91c3.bin",
+      "bytes": 1484,
+      "sha256": "2e26285d7c881d91c37b8d8e7621f9bcfad634848a6d218b63a716eb50c3d6a2"
+    },
+    {
+      "path": "web/assets/weapon-trails/3312bf5b8ba8f25286.bin",
+      "bytes": 1647,
+      "sha256": "3312bf5b8ba8f2528612d715ed37d5cb54339067b6c79874e2da328195af09c6"
+    },
+    {
+      "path": "web/assets/weapon-trails/33d7b594da997f773c.bin",
+      "bytes": 147329,
+      "sha256": "33d7b594da997f773c8fe5dc15d894432dcc4a8a54c2aa04037f14ea10d1df75"
+    },
+    {
+      "path": "web/assets/weapon-trails/33fd705f4f50c5a570.bin",
+      "bytes": 1670,
+      "sha256": "33fd705f4f50c5a570efae57094ebdc8ade0c2b6cb74cfdcaa3406a7bd578614"
+    },
+    {
+      "path": "web/assets/weapon-trails/3eb98ae5c6408a093f.bin",
+      "bytes": 2437,
+      "sha256": "3eb98ae5c6408a093f195107489630ff3a3b9186dd1e09f2192a57764bb896e1"
+    },
+    {
+      "path": "web/assets/weapon-trails/3f0256af3acd2c295a.bin",
+      "bytes": 3012,
+      "sha256": "3f0256af3acd2c295ad404d08a57127ff38b27d4ad14fe34749868054716da4d"
+    },
+    {
+      "path": "web/assets/weapon-trails/41a389d229e4ddbdbd.bin",
+      "bytes": 3859,
+      "sha256": "41a389d229e4ddbdbd8b195f6fb3bae495410e190e629e544dd967a541cebb82"
+    },
+    {
+      "path": "web/assets/weapon-trails/44530a29e00f59c15b.bin",
+      "bytes": 2505,
+      "sha256": "44530a29e00f59c15b17ce22e27626aa84f3ade1cb333b4dc32c5cb3109827c6"
+    },
+    {
+      "path": "web/assets/weapon-trails/4a5dfdf776f10b18a4.bin",
+      "bytes": 1663,
+      "sha256": "4a5dfdf776f10b18a4fbddae3387cfdf9e87d825dc8ae2b4b404d5380b15d0a3"
+    },
+    {
+      "path": "web/assets/weapon-trails/4a73d0d9f38fdd8f87.bin",
+      "bytes": 2833,
+      "sha256": "4a73d0d9f38fdd8f8757b3b99b9679a8d9f4c0c2c4f4fb53d855b7fceb6aab26"
+    },
+    {
+      "path": "web/assets/weapon-trails/4bd557351b5bd693f5.bin",
+      "bytes": 2937,
+      "sha256": "4bd557351b5bd693f5b16aa399dc8f4ca0c33a111aaaed4b35a485e1414ff878"
+    },
+    {
+      "path": "web/assets/weapon-trails/4c4b74d942c2136f9a.bin",
+      "bytes": 1554,
+      "sha256": "4c4b74d942c2136f9aa3418a4e166ba5d904d976cc01f725b15f49ba5723048d"
+    },
+    {
+      "path": "web/assets/weapon-trails/4d005e9c2476245f40.bin",
+      "bytes": 2203,
+      "sha256": "4d005e9c2476245f403f3b915523687c599bd52eb8859d694e70cc8dfcc4588f"
+    },
+    {
+      "path": "web/assets/weapon-trails/4df816b6c3db94bb0f.bin",
+      "bytes": 1526,
+      "sha256": "4df816b6c3db94bb0f26c8f9712bd14688562d7fe3c03a5d75cbb780ea1df592"
+    },
+    {
+      "path": "web/assets/weapon-trails/4eed39b0a934a50769.bin",
+      "bytes": 3284,
+      "sha256": "4eed39b0a934a50769eac6d7b85b3fd6be873341fc8c9bb2e571a9274d2117b3"
+    },
+    {
+      "path": "web/assets/weapon-trails/4f77db7fc4cb6f76d7.bin",
+      "bytes": 1685,
+      "sha256": "4f77db7fc4cb6f76d75edbbd554c6b608a9bba30c740e4c6d5e65e1c7e966ad3"
+    },
+    {
+      "path": "web/assets/weapon-trails/4fc90b55adae116d6d.bin",
+      "bytes": 147395,
+      "sha256": "4fc90b55adae116d6d39fc7d63a77e118b97d1ee727dc3c2bc29d2cbbe1c13ca"
+    },
+    {
+      "path": "web/assets/weapon-trails/5145fb3557e864a275.bin",
+      "bytes": 2086,
+      "sha256": "5145fb3557e864a275e7569ebed8a6efa9c88289b0afc1057f088a102ee7493b"
+    },
+    {
+      "path": "web/assets/weapon-trails/531bbacdaaf7a58447.bin",
+      "bytes": 2320,
+      "sha256": "531bbacdaaf7a58447c28bd145649a8ac6592fb90dd0fec7b934826646dc0601"
+    },
+    {
+      "path": "web/assets/weapon-trails/53a2b72d4686ecfe98.bin",
+      "bytes": 147363,
+      "sha256": "53a2b72d4686ecfe98c02d9d1e8133142010ee8379498d09102e5ed851a6a33f"
+    },
+    {
+      "path": "web/assets/weapon-trails/53e4e5068afa700eec.bin",
+      "bytes": 1764,
+      "sha256": "53e4e5068afa700eecc8611dbee29b298e4e6a0d7ba64a1f4e7f6b1c2f521d87"
+    },
+    {
+      "path": "web/assets/weapon-trails/55cfa49203b38eaf02.bin",
+      "bytes": 1743,
+      "sha256": "55cfa49203b38eaf028d29ac19f121a18bcadb2cb9356a352e4ee06c34d6ed66"
+    },
+    {
+      "path": "web/assets/weapon-trails/5725685a56398077a8.bin",
+      "bytes": 1888,
+      "sha256": "5725685a56398077a8d84300f8237f6442a81c202a07fc5a7e458cd9876f7806"
+    },
+    {
+      "path": "web/assets/weapon-trails/57353b4554e638537f.bin",
+      "bytes": 2777,
+      "sha256": "57353b4554e638537fe7d947bb62bdf52de8398d13609a1643e04bccebc2b5ce"
+    },
+    {
+      "path": "web/assets/weapon-trails/5aa31d20b287400b68.bin",
+      "bytes": 2133,
+      "sha256": "5aa31d20b287400b6893c6cdbaf196a8d29d68a9fad5d5e0a98b907f00acb5e3"
+    },
+    {
+      "path": "web/assets/weapon-trails/5aad0528f12204af46.bin",
+      "bytes": 3026,
+      "sha256": "5aad0528f12204af46982b8038740c4b64eab2f8f5aa91d8fcfcfcfeeb629e7d"
+    },
+    {
+      "path": "web/assets/weapon-trails/5e1502e5996da76848.bin",
+      "bytes": 2760,
+      "sha256": "5e1502e5996da768484e2d103363c040349e16e5dba9c55c0de9496476b291d2"
+    },
+    {
+      "path": "web/assets/weapon-trails/61dd92c50be5a90d94.bin",
+      "bytes": 2167,
+      "sha256": "61dd92c50be5a90d94e0c48b71b816d4951aa6c556abecd3496b40ab12f3213b"
+    },
+    {
+      "path": "web/assets/weapon-trails/63a868c69b4291f9bf.bin",
+      "bytes": 2169,
+      "sha256": "63a868c69b4291f9bf5430d9608a34347edb2bfa286da66d3f58538f28b18254"
+    },
+    {
+      "path": "web/assets/weapon-trails/6afd9a73ed187bcc78.bin",
+      "bytes": 2991,
+      "sha256": "6afd9a73ed187bcc78a016bd57f53bed10075844062b0fba0007b5048930156a"
+    },
+    {
+      "path": "web/assets/weapon-trails/6c9b74ce2db45d1a03.bin",
+      "bytes": 147415,
+      "sha256": "6c9b74ce2db45d1a03c7f7514122577c13614e25de40052070a9f976e0c0a6aa"
+    },
+    {
+      "path": "web/assets/weapon-trails/6ca36757080ef95336.bin",
+      "bytes": 2962,
+      "sha256": "6ca36757080ef95336290d8df382a5aa468c11f0a6e2e1044bcb12615d7249a3"
+    },
+    {
+      "path": "web/assets/weapon-trails/6cae072a46df43991f.bin",
+      "bytes": 1838,
+      "sha256": "6cae072a46df43991f5f73ed881dfbfca15095dfd104b9e0de11989df48c5ec2"
+    },
+    {
+      "path": "web/assets/weapon-trails/6da4cbdb79b59a8958.bin",
+      "bytes": 1909,
+      "sha256": "6da4cbdb79b59a8958f2b40303c629b8a4c04268a57e99ea6a89fe05955b0a89"
+    },
+    {
+      "path": "web/assets/weapon-trails/6e7cf7a084a6d92515.bin",
+      "bytes": 1454,
+      "sha256": "6e7cf7a084a6d925157ea8c842fbaca999078b41996e56feff8d0170e224c017"
+    },
+    {
+      "path": "web/assets/weapon-trails/6f75ad7902a0e312dc.bin",
+      "bytes": 147338,
+      "sha256": "6f75ad7902a0e312dc39e6289d38b7a4ab2d03264327d16abd586d0a783e8a4e"
+    },
+    {
+      "path": "web/assets/weapon-trails/7377ec23a8ae4848c9.bin",
+      "bytes": 2751,
+      "sha256": "7377ec23a8ae4848c9c3ca087bc43d1282a652b3e44094c55e29dec196b1c777"
+    },
+    {
+      "path": "web/assets/weapon-trails/7576e1c86fcfccefb5.bin",
+      "bytes": 2219,
+      "sha256": "7576e1c86fcfccefb5cc70d9a423967e95f0881c2873cc581ca843d928976db5"
+    },
+    {
+      "path": "web/assets/weapon-trails/76af32b636eb8f033c.bin",
+      "bytes": 3009,
+      "sha256": "76af32b636eb8f033c5fd953718f78e417a055c1623d38faf3a0b550ae083ea4"
+    },
+    {
+      "path": "web/assets/weapon-trails/7dce6cbee4a6ddb45a.bin",
+      "bytes": 3029,
+      "sha256": "7dce6cbee4a6ddb45ac4462433310e234ff3b75b7b5a555765478f6bb4d9b6ea"
+    },
+    {
+      "path": "web/assets/weapon-trails/7fb8bde6a21db347cb.bin",
+      "bytes": 147340,
+      "sha256": "7fb8bde6a21db347cba90d9e379341df00c8d2c7f78d0a703dad67300857e463"
+    },
+    {
+      "path": "web/assets/weapon-trails/8089c44a008285738b.bin",
+      "bytes": 2151,
+      "sha256": "8089c44a008285738b37324e8d052a8c2d86c87600a1b1c0cd7f9f2bb57f5286"
+    },
+    {
+      "path": "web/assets/weapon-trails/814ff52e3481158446.bin",
+      "bytes": 1906,
+      "sha256": "814ff52e3481158446ab2b69847fab2a6e8a8423aa7a38b60e68670b68183630"
+    },
+    {
+      "path": "web/assets/weapon-trails/81cdc77152b7c1141a.bin",
+      "bytes": 2250,
+      "sha256": "81cdc77152b7c1141a7468c635932b092d7d717639a7af5861a8bb04e82a7d9a"
+    },
+    {
+      "path": "web/assets/weapon-trails/849a9f9764967a1beb.bin",
+      "bytes": 2993,
+      "sha256": "849a9f9764967a1beb5aa4bc0935502c7ed8ccd6064d45efe9e953fa60e1b050"
+    },
+    {
+      "path": "web/assets/weapon-trails/84b62df6cc78656cd9.bin",
+      "bytes": 2668,
+      "sha256": "84b62df6cc78656cd937f8fac26837febd6e195e46776d5317e5c241f29d05b8"
+    },
+    {
+      "path": "web/assets/weapon-trails/87c4be2d2b9f7569b5.bin",
+      "bytes": 2194,
+      "sha256": "87c4be2d2b9f7569b55e0ae8041663b539f1b72f4e61db6d29403ed4f579b0dd"
+    },
+    {
+      "path": "web/assets/weapon-trails/89721a7efbeb0a33c3.bin",
+      "bytes": 3249,
+      "sha256": "89721a7efbeb0a33c3a8599593ea4f46fc44bf1317e398b760e54a3dd68cff94"
+    },
+    {
+      "path": "web/assets/weapon-trails/89a169c4bb445d9987.bin",
+      "bytes": 2820,
+      "sha256": "89a169c4bb445d9987305267cc6b7869020568f996d84ca6c07582046603b49e"
+    },
+    {
+      "path": "web/assets/weapon-trails/8d0206402bb2a3e181.bin",
+      "bytes": 147372,
+      "sha256": "8d0206402bb2a3e18195c8352acc7e1624788f3bfd69b53590367bd251f0a0e0"
+    },
+    {
+      "path": "web/assets/weapon-trails/8f11c1d1e4f6fbdca4.bin",
+      "bytes": 147403,
+      "sha256": "8f11c1d1e4f6fbdca4436780aaecc6739c01506ae2f2b85db7fb304b2fc82fb0"
+    },
+    {
+      "path": "web/assets/weapon-trails/917f5c78380a4832ce.bin",
+      "bytes": 3472,
+      "sha256": "917f5c78380a4832cea1f7eb5de0ca341b6d7c8ad8dce6db94d3fa7dacc923d6"
+    },
+    {
+      "path": "web/assets/weapon-trails/91d3006ba663c7fd11.bin",
+      "bytes": 2189,
+      "sha256": "91d3006ba663c7fd1171be99ccb77a9a9a3aa2f3a36ef603d195cd2096d411fc"
+    },
+    {
+      "path": "web/assets/weapon-trails/9336fb5da0b1eddf34.bin",
+      "bytes": 1824,
+      "sha256": "9336fb5da0b1eddf3436678fcf0e0584ea498efd83f5949608121fe26d7f64fe"
+    },
+    {
+      "path": "web/assets/weapon-trails/93e4586a597bafd4a0.bin",
+      "bytes": 1679,
+      "sha256": "93e4586a597bafd4a03e62babea24ec8b96dd5539c595fd126b7adcc61310d90"
+    },
+    {
+      "path": "web/assets/weapon-trails/94033d9e2ee4453826.bin",
+      "bytes": 3028,
+      "sha256": "94033d9e2ee4453826d548bb083285e72ec690061bf00a01e2a2b83a25cc5024"
+    },
+    {
+      "path": "web/assets/weapon-trails/95e35e14b59dd02148.bin",
+      "bytes": 1651,
+      "sha256": "95e35e14b59dd0214882c6800798e4f066ff8b5f85d80ff8967fcf266065dcf0"
+    },
+    {
+      "path": "web/assets/weapon-trails/96fe3d33041fa077a0.bin",
+      "bytes": 1912,
+      "sha256": "96fe3d33041fa077a0b5138c4bba535f374b27e40df1e1901cbf39ef78293d21"
+    },
+    {
+      "path": "web/assets/weapon-trails/9746e42749b3c89570.bin",
+      "bytes": 2031,
+      "sha256": "9746e42749b3c89570f0a51e56f6449dc393dfcafd4386153d6be974407301df"
+    },
+    {
+      "path": "web/assets/weapon-trails/979224692a244048a5.bin",
+      "bytes": 2796,
+      "sha256": "979224692a244048a521eb72337e21fa6d296d14885cf3c655693bbd4bb27384"
+    },
+    {
+      "path": "web/assets/weapon-trails/9a96fdbbefc2af3148.bin",
+      "bytes": 1461,
+      "sha256": "9a96fdbbefc2af3148af21294ff8cf720fdbfd98b754e055314857b63af17920"
+    },
+    {
+      "path": "web/assets/weapon-trails/9bbe8ed2c2bfa52486.bin",
+      "bytes": 2630,
+      "sha256": "9bbe8ed2c2bfa524862665b1a1245a61368cce790e79cc84e383cd4b0bcc3d8b"
+    },
+    {
+      "path": "web/assets/weapon-trails/9d2ad86819b9081609.bin",
+      "bytes": 3650,
+      "sha256": "9d2ad86819b9081609b16e795e6458642456e711162df1ebc3524961b74e1ec8"
+    },
+    {
+      "path": "web/assets/weapon-trails/9df4e2478134b2b22b.bin",
+      "bytes": 2784,
+      "sha256": "9df4e2478134b2b22be45dc946e128dad56ab9041f582670621c6d4825538f05"
+    },
+    {
+      "path": "web/assets/weapon-trails/9f200d98db92b6971c.bin",
+      "bytes": 147369,
+      "sha256": "9f200d98db92b6971cb213064d7ae6012fefa47ae60d658022b42b250c994536"
+    },
+    {
+      "path": "web/assets/weapon-trails/9f3bdbeeab66fc8e44.bin",
+      "bytes": 3607,
+      "sha256": "9f3bdbeeab66fc8e446068b465cbad20da65e75f07a1547b4d6c169018c43981"
+    },
+    {
+      "path": "web/assets/weapon-trails/a0d509668db3c1fb9a.bin",
+      "bytes": 3248,
+      "sha256": "a0d509668db3c1fb9a7fe4deeb27e081e420a379da7748bf40a4461faac93671"
+    },
+    {
+      "path": "web/assets/weapon-trails/a356304db888e29553.bin",
+      "bytes": 2173,
+      "sha256": "a356304db888e2955322f16452b5dea81dddd70bd33124b7fa1bff70dd7278b5"
+    },
+    {
+      "path": "web/assets/weapon-trails/a3e5cab4a6735bddcd.bin",
+      "bytes": 1555,
+      "sha256": "a3e5cab4a6735bddcd155244545272b3d474f3b219bc18c19ce5925e219cdb34"
+    },
+    {
+      "path": "web/assets/weapon-trails/a4e655155531f2c30b.bin",
+      "bytes": 4201,
+      "sha256": "a4e655155531f2c30bd125f7bc236ada7c61149ad36f98f46ed6743416068b5e"
+    },
+    {
+      "path": "web/assets/weapon-trails/a5db540d8079c226c7.bin",
+      "bytes": 141784,
+      "sha256": "a5db540d8079c226c73638dfde6d4875a886c24a96f532cf1198fff39c584b5d"
+    },
+    {
+      "path": "web/assets/weapon-trails/a61a318e3fc7c53e24.bin",
+      "bytes": 2943,
+      "sha256": "a61a318e3fc7c53e24e8463896cdc3a2a4932ce0128bc7b1dfde30d926cf36dc"
+    },
+    {
+      "path": "web/assets/weapon-trails/a85c06de9f0f622d98.bin",
+      "bytes": 147327,
+      "sha256": "a85c06de9f0f622d986f3c35d0f3e2dd4a4e4031abfc49b1c6c0c3eb50104e9c"
+    },
+    {
+      "path": "web/assets/weapon-trails/aa57c8ef2eb468165d.bin",
+      "bytes": 2169,
+      "sha256": "aa57c8ef2eb468165d2644f5b069b5ea5f4cbfb486c2a423676e996adb25612e"
+    },
+    {
+      "path": "web/assets/weapon-trails/acc1563be2f00911e2.bin",
+      "bytes": 2832,
+      "sha256": "acc1563be2f00911e2dd3a5c4671d08336ad81ac2635030f30230f7376823334"
+    },
+    {
+      "path": "web/assets/weapon-trails/ad5628ee97e6c85252.bin",
+      "bytes": 2032,
+      "sha256": "ad5628ee97e6c85252fd4c40daa8e36031815927a8b87f1861d9c79c92f5d6db"
+    },
+    {
+      "path": "web/assets/weapon-trails/ae96b327c9c072f2f3.bin",
+      "bytes": 3038,
+      "sha256": "ae96b327c9c072f2f37f38a11140a0adc0d42e5b1454f940b6524fac98b8ab19"
+    },
+    {
+      "path": "web/assets/weapon-trails/aec88f7b60aed1544c.bin",
+      "bytes": 3036,
+      "sha256": "aec88f7b60aed1544c2ed299731d8b0d07cea57f1ce8d8615a8debc0ca7650a6"
+    },
+    {
+      "path": "web/assets/weapon-trails/afddde5f3d85d5d88b.bin",
+      "bytes": 1535,
+      "sha256": "afddde5f3d85d5d88bf80a9f8d59ded73574d70cfa05374781be692dd0052ce7"
+    },
+    {
+      "path": "web/assets/weapon-trails/aff8f67911701598ea.bin",
+      "bytes": 147380,
+      "sha256": "aff8f67911701598ea109f142fb37766c0d485db7300d65d4655767b45049d0a"
+    },
+    {
+      "path": "web/assets/weapon-trails/b6c71e1bc1c5ee2246.bin",
+      "bytes": 4146,
+      "sha256": "b6c71e1bc1c5ee22462aae94fc6ed8f2215c3e5fb3c96dbeaaeb3121783dad78"
+    },
+    {
+      "path": "web/assets/weapon-trails/b8bd770f099ee137d9.bin",
+      "bytes": 1478,
+      "sha256": "b8bd770f099ee137d9c515a7e6c268e49b394c5c79be793a38b5d5a18117e1cb"
+    },
+    {
+      "path": "web/assets/weapon-trails/babe171fcfbc519aa2.bin",
+      "bytes": 3279,
+      "sha256": "babe171fcfbc519aa2ce99c9c055334c7f6ff3922840c29bf21d9ad6d8c6d68a"
+    },
+    {
+      "path": "web/assets/weapon-trails/bc3ce77dc86688e2a5.bin",
+      "bytes": 3190,
+      "sha256": "bc3ce77dc86688e2a5b41b2e8303a356e0885c3df377443b1844985a03c3a4f3"
+    },
+    {
+      "path": "web/assets/weapon-trails/be99b0837365ef532b.bin",
+      "bytes": 147364,
+      "sha256": "be99b0837365ef532b2ec9c79f395558eb665c31733b3c854adcdacaacd1e2f5"
+    },
+    {
+      "path": "web/assets/weapon-trails/c154a3200b1a079ecf.bin",
+      "bytes": 147400,
+      "sha256": "c154a3200b1a079ecfcdd7d74cdd2dec66af7b39f113c9420fdab2474035cf65"
+    },
+    {
+      "path": "web/assets/weapon-trails/c680884bddfb95dc21.bin",
+      "bytes": 2810,
+      "sha256": "c680884bddfb95dc2136618618a5f3f3e8ae9aae00261f31fb882162fbe8fb3b"
+    },
+    {
+      "path": "web/assets/weapon-trails/c83bdfd8ca16342fe2.bin",
+      "bytes": 2842,
+      "sha256": "c83bdfd8ca16342fe27fc23fa4e3935ae2f08a8c3fd2d0d9c52746dd66d93476"
+    },
+    {
+      "path": "web/assets/weapon-trails/c9a628d5e597fa9fb0.bin",
+      "bytes": 3010,
+      "sha256": "c9a628d5e597fa9fb0f0113f6546393bbe5178cc771a6f884c760c4132732028"
+    },
+    {
+      "path": "web/assets/weapon-trails/cb28773e97b6b182dd.bin",
+      "bytes": 3480,
+      "sha256": "cb28773e97b6b182dd33aa38105e17599de32ab624c3ca3f9f083bcc6943af9a"
+    },
+    {
+      "path": "web/assets/weapon-trails/cc7d90d5d96079f5f1.bin",
+      "bytes": 3012,
+      "sha256": "cc7d90d5d96079f5f1182538a30442fd04db1925d47977b41021d8621c272a57"
+    },
+    {
+      "path": "web/assets/weapon-trails/cd55455b04a0789b54.bin",
+      "bytes": 1649,
+      "sha256": "cd55455b04a0789b544c672ed94d653c598195919ed1db5e456e152b2e4a350c"
+    },
+    {
+      "path": "web/assets/weapon-trails/ceac66136942999662.bin",
+      "bytes": 1458,
+      "sha256": "ceac66136942999662bb11de2d2e35a7aa2e2450825f0eb9bab5cd3c8d6c7944"
+    },
+    {
+      "path": "web/assets/weapon-trails/cf39922c483306c1ca.bin",
+      "bytes": 3035,
+      "sha256": "cf39922c483306c1ca47aeba3db317ad832d5d206348fc91f7c73be1418235b4"
+    },
+    {
+      "path": "web/assets/weapon-trails/d010a764f51c02ee54.bin",
+      "bytes": 98085,
+      "sha256": "d010a764f51c02ee5499f06f1b49447ea8526773c009367f06669272d4700691"
+    },
+    {
+      "path": "web/assets/weapon-trails/d2d527d587699e3d9b.bin",
+      "bytes": 2029,
+      "sha256": "d2d527d587699e3d9b5a1975ccc036691ff60a2d4780316e1d4626297f8451be"
+    },
+    {
+      "path": "web/assets/weapon-trails/d3f9acdb850e9908da.bin",
+      "bytes": 3276,
+      "sha256": "d3f9acdb850e9908da372fa2d52bf217df28ab79f958bce14374382e051ba683"
+    },
+    {
+      "path": "web/assets/weapon-trails/d6b77e968466c744ea.bin",
+      "bytes": 3028,
+      "sha256": "d6b77e968466c744eae5f49e357eee512cc74e88ced0c87809dfade82f45830a"
+    },
+    {
+      "path": "web/assets/weapon-trails/d85fe6d32d0239d9ee.bin",
+      "bytes": 2679,
+      "sha256": "d85fe6d32d0239d9ee08a9bdbda905df697b92f81140044aed53515613cbc3f0"
+    },
+    {
+      "path": "web/assets/weapon-trails/da47e1d0de4801273c.bin",
+      "bytes": 3253,
+      "sha256": "da47e1d0de4801273c52cfd79e56c141161ff36c070b0059c7b30779a31b4311"
+    },
+    {
+      "path": "web/assets/weapon-trails/ddb3cd0c4e19d9ca5f.bin",
+      "bytes": 1895,
+      "sha256": "ddb3cd0c4e19d9ca5f0150726bbc49761ef3f9fc8d8436bd84f9eaddc987bc4b"
+    },
+    {
+      "path": "web/assets/weapon-trails/ddd62526c5a1b69916.bin",
+      "bytes": 2781,
+      "sha256": "ddd62526c5a1b69916f2ae91228381674cf0fac1ebd0fe3abce48494155de48a"
+    },
+    {
+      "path": "web/assets/weapon-trails/de8c4998683ae90977.bin",
+      "bytes": 2035,
+      "sha256": "de8c4998683ae90977c5b3b4d52bbe65f528bb99379e4fa6b40aad9369c717b5"
+    },
+    {
+      "path": "web/assets/weapon-trails/de92f15e3f8d4eee1e.bin",
+      "bytes": 2596,
+      "sha256": "de92f15e3f8d4eee1e46c4961ea56796cfb7492900e13cf4978220bf19147026"
+    },
+    {
+      "path": "web/assets/weapon-trails/e20147b7668c4fb6e4.bin",
+      "bytes": 1568,
+      "sha256": "e20147b7668c4fb6e41d39eb4c46af4a3c6fa97ebb7b20f9bd1de4f611f74cb1"
+    },
+    {
+      "path": "web/assets/weapon-trails/e2674e0e1e0701009a.bin",
+      "bytes": 1954,
+      "sha256": "e2674e0e1e0701009a15355d8ac987c2e1bc2ff7cb928f85314b2f2fa9b51f84"
+    },
+    {
+      "path": "web/assets/weapon-trails/e3940000f739948393.bin",
+      "bytes": 1642,
+      "sha256": "e3940000f7399483939903068f52237582b2c2f1ef16953e8e6830a83560b51c"
+    },
+    {
+      "path": "web/assets/weapon-trails/e3ba08cc0ba9fd18f3.bin",
+      "bytes": 3032,
+      "sha256": "e3ba08cc0ba9fd18f3f245ecc2dd6f22c13b71eb628cb5a3b5cefb80964d3484"
+    },
+    {
+      "path": "web/assets/weapon-trails/e3efd413f3315ac1be.bin",
+      "bytes": 1482,
+      "sha256": "e3efd413f3315ac1be54d975fc7b22109e1390eb21c79421b37a902489e71e4d"
+    },
+    {
+      "path": "web/assets/weapon-trails/e547f36274af42bed7.bin",
+      "bytes": 2856,
+      "sha256": "e547f36274af42bed792d3f40768d658b000ee64e45f03f9d360bb9afe570210"
+    },
+    {
+      "path": "web/assets/weapon-trails/e869d15120591ba344.bin",
+      "bytes": 2592,
+      "sha256": "e869d15120591ba3447be27eb03d6708d3bcef842a3a11c9b0c77b7d3a5bfbb0"
+    },
+    {
+      "path": "web/assets/weapon-trails/ef12133c90374da360.bin",
+      "bytes": 147410,
+      "sha256": "ef12133c90374da3606475c9c117c11f86e02079bfec83d7cf5d63c85fe094cc"
+    },
+    {
+      "path": "web/assets/weapon-trails/f0c8f06477a2484f6d.bin",
+      "bytes": 98070,
+      "sha256": "f0c8f06477a2484f6d3a608f72895a090011740d38e1551946450065fedaa45a"
+    },
+    {
+      "path": "web/assets/weapon-trails/f28cd4de35589d4322.bin",
+      "bytes": 4201,
+      "sha256": "f28cd4de35589d432267dc55499d5c73b58362762d5058985d6f0e15108f8d62"
+    },
+    {
+      "path": "web/assets/weapon-trails/f31773a8d963dfa5a0.bin",
+      "bytes": 1523,
+      "sha256": "f31773a8d963dfa5a0618310d39beccaec7ca4ca67fc3964305f69ec23221ae0"
+    },
+    {
+      "path": "web/assets/weapon-trails/fb948160fa2b4d78b4.bin",
+      "bytes": 2951,
+      "sha256": "fb948160fa2b4d78b4298d354f7b922ec982aa8e5b734ebff467d1557c12df97"
+    },
+    {
+      "path": "web/assets/weapon-trails/ff3fa3981bab9abe9d.bin",
+      "bytes": 2034,
+      "sha256": "ff3fa3981bab9abe9d62fc17a51faa8f13c314ad1455c44dfa78cbb7998537c7"
     },
     {
       "path": "web/build/BitmapFont-DDKobwi-.js",
@@ -74832,8 +76862,8 @@
     },
     {
       "path": "web/build/main-2n_YvaNQ.js",
-      "bytes": 1411514,
-      "sha256": "961bebb76c08cfb49a804e6c3414e932788016bc5d836e74905acc8a5f8a19b3"
+      "bytes": 1411892,
+      "sha256": "0adcf2fc4fd0cc521690759d18288488ca06fc50f634ae6daa0d85fe5418dfc0"
     },
     {
       "path": "web/build/main-BT36rxL4.css",
@@ -74842,8 +76872,8 @@
     },
     {
       "path": "web/build/soul_linker-BNTKE1pN.js",
-      "bytes": 2854460,
-      "sha256": "4d8d00bcceb9142f628c072c2d8f0dbe14204ce58e6445ad20961014cbfe81f5"
+      "bytes": 2855706,
+      "sha256": "e2514781312fc317bea42c56164150bdc4eaa9aaa9aad1c9cd1dfa2fab1aa4d4"
     },
     {
       "path": "web/build/webworkerAll-CxShr0sz.js",
@@ -75126,14 +77156,29 @@
       "sha256": "1c045c5c23546b95740f7aeeccda2832ec7772d69bbf2941dc70c704f8b1f753"
     },
     {
+      "path": "web/offline/costume-blend.js",
+      "bytes": 5777,
+      "sha256": "efc6c4765734484a86e1ebca8314d993455b43e3f11031704b75d26d9c36c83a"
+    },
+    {
+      "path": "web/offline/costume-draw-data.js",
+      "bytes": 6944,
+      "sha256": "01fa0722525ef95e27e44bab7cf8983534bfc8129bf992dfd7cf2f1237dae3df"
+    },
+    {
       "path": "web/offline/costume-effect-index.js",
       "bytes": 17831,
       "sha256": "f7d7823cd2eb29c28074a36805694da45451162659217145812de08f2ecbbca4"
     },
     {
       "path": "web/offline/costume-effects.js",
-      "bytes": 4862,
-      "sha256": "e297bfc10d9a6e65f2f16c5fe591022034d8c193c73b8736363a4bb637a7a311"
+      "bytes": 8207,
+      "sha256": "96e1fdf9da8096806d21812a4752757d756d3a4e18073d084c61c8738f04b417"
+    },
+    {
+      "path": "web/offline/costume-layer.js",
+      "bytes": 5233,
+      "sha256": "22a48afae3fe1889fdd9be33cb67ee6e4412c2b2ff73eaeb523c3aaeb0630fcd"
     },
     {
       "path": "web/offline/costume-sprite-index.js",
@@ -75157,13 +77202,13 @@
     },
     {
       "path": "web/offline/desktop-wardrobe-index.js",
-      "bytes": 927388,
-      "sha256": "0752f80af8e97950cc3a79cdb63141be268e48700f025754485c8d8750773575"
+      "bytes": 938440,
+      "sha256": "689e44f7c7331a400ce424c0c75b71a7768902deb8b6f03f107dcfa8b849396a"
     },
     {
       "path": "web/offline/desktop-wardrobe.js",
-      "bytes": 7585,
-      "sha256": "d9594cf0824d3b757efa2e1bd102a28574c5b50f9c3029d570bafb6268f0ddf7"
+      "bytes": 15083,
+      "sha256": "7e939a6bf7921f19f2c8757dcca20eed1216d50b7786f2b036e095b43855876e"
     },
     {
       "path": "web/offline/equipment-details.js",
@@ -75197,13 +77242,13 @@
     },
     {
       "path": "web/offline/hand-appearance-data.js",
-      "bytes": 121025,
-      "sha256": "ff73baae683dc908a881c94db5905fb4f5cb2d505d2fb0f750e90c0f3dc80874"
+      "bytes": 149844,
+      "sha256": "ec05f5dfb98dd8ffba76c8ad5de63fa10949f39a066a2d4e0de44241af052f31"
     },
     {
       "path": "web/offline/hand-search-data.js",
-      "bytes": 114529,
-      "sha256": "7be7ee496ca5abc9dc8608f04d8228308c36887cb7157879f94bbbbb0093fd8a"
+      "bytes": 153106,
+      "sha256": "30f7a8a98aad7a51718aee36ba1bade5f7f1c7cbc186995856f124b0c6052b45"
     },
     {
       "path": "web/offline/landscape.css",
@@ -75371,9 +77416,24 @@
       "sha256": "6f4242b11e7ac3d594d30471d377aa324af5b716c8f2a05b114e183752d04a7d"
     },
     {
+      "path": "web/offline/wardrobe-layer-data.js",
+      "bytes": 23213,
+      "sha256": "86785e888004884590ac59d5e361ca871035ca4c9f98c85adadb643edb7ed9f4"
+    },
+    {
       "path": "web/offline/weapon-audio.js",
       "bytes": 3007,
       "sha256": "5e0ba59e9bce538bf38e3c75d230b5fd44c59a96a3ee4df62e17e5d52f9eda00"
+    },
+    {
+      "path": "web/offline/weapon-trail-data.js",
+      "bytes": 52341,
+      "sha256": "82ac18ffc1a93323e1db3d3d8d4fb27e1b3adba71260e8625793d2946d7b9a5f"
+    },
+    {
+      "path": "web/offline/weapon-trails.js",
+      "bytes": 863,
+      "sha256": "626d3b21d5f97002f71a9672ed8e546f5942235196145466c2df88bf6cd853ec"
     },
     {
       "path": "web/splash/endless-tower-mask.svg",
